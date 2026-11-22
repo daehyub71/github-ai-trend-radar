@@ -77,3 +77,12 @@ def test_mentions_geeknews_failed_day_is_partial():
 def test_mentions_parse_past_next_page_is_exact():
     assert parse_past(PAGE, page_no=1)[1] is True
     assert parse_past(PAGE, page_no=2)[1] is False  # page=3 이 없다
+
+
+def test_mentions_hn_overlap_day_counts_in_both_weeks():
+    # D31 — 11-14 글은 11-08 주와 11-14 주 모두에 든다
+    nov14 = 1794614400  # 2026-11-14T00:00Z
+    hits = [{"url": "https://github.com/org/tool", "points": 7, "created_at_i": nov14 + 3600}]
+    c, _ = _client(FakeTransport([("hn.algolia.com", ok({"hits": hits}))]))
+    got, st = hn_mentions(c, "org/tool", [date(2026, 11, 8), date(2026, 11, 14)])
+    assert st == "ok" and got == {date(2026, 11, 8): (1, 7), date(2026, 11, 14): (1, 7)}

@@ -82,3 +82,17 @@ def test_activity_paginates():
     c, _ = _client(t)
     r = collect(c, "tok", "o/r", [W2])
     assert r.weekly[W2].merged_prs == 150 and r.weekly[W2].pr_authors == 2
+
+
+def test_activity_overlap_day_counts_in_both_weeks_across_the_cutover():
+    # D31 — 11-14 하루는 마지막 옛 주(11-08 ~ 11-14)와 첫 새 주(11-14 ~ 11-20)에 겹친다
+    old, new = date(2026, 11, 8), date(2026, 11, 14)
+    prs = [_pr("a", "2026-11-14T05:00:00Z"), _pr("b", "2026-11-20T05:00:00Z"),
+           _pr("c", "2026-11-13T05:00:00Z")]
+    t = FakeTransport([("is%3Apr", ok({"total_count": 3, "items": prs})),
+                       ("is%3Aissue", ok({"total_count": 0, "items": []}))])
+    c, _ = _client(t)
+    r = collect(c, "tok", "o/r", [old, new])
+    assert (r.weekly[old].merged_prs, r.weekly[old].pr_authors) == (2, 2)   # 11-13 · 11-14
+    assert (r.weekly[new].merged_prs, r.weekly[new].pr_authors) == (2, 2)   # 11-14 · 11-20
+    assert "merged:2026-11-08..2026-11-20" in _q(t.requests[0][1])

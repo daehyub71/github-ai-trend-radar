@@ -7,6 +7,7 @@ import base64
 import json
 from datetime import date
 from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
 
 import pytest
 
@@ -245,3 +246,18 @@ def test_evidence_images_repo_meta_homepage_og_and_fetch():
     assert fetch_image(c, "https://tool.dev/vector.svg") is None  # SVG 는 뺀다
     assert fetch_image(c, "https://tool.dev/page.html") is None  # 그림이 아니다
     assert fetch_image(c, "https://tool.dev/missing.png") is None  # 404
+
+
+def test_evidence_hn_window_counts_weeks_across_the_cutover():
+    # D31 — 11-14 주의 12주 창은 08-30 주부터(주 단위). 7일 산술이면 08-29 부터가 된다
+    t = FakeTransport([("/api/v1/search", ok({"hits": []}))])
+    c, _ = _client(t)
+    collect_hn(c, ev.Target(1, "org/tool", date(2026, 11, 14), date(2026, 11, 20), ("종합 1위",)))
+    q = parse_qs(urlsplit(t.requests[0][1]).query)["numericFilters"][0]
+    assert q == f"created_at_i>={_utc(date(2026, 8, 30))},created_at_i<{_utc(date(2026, 11, 21))}"
+
+
+def _utc(d: date) -> int:
+    from datetime import UTC, datetime
+
+    return int(datetime(d.year, d.month, d.day, tzinfo=UTC).timestamp())

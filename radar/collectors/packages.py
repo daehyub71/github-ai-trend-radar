@@ -20,7 +20,7 @@ from urllib.parse import quote
 
 from radar.clients.http import HttpClient
 from radar.collectors.base import FAILED, GH_API, OK, gh_headers, same_repo
-from radar.core.weeks import week_end, week_start
+from radar.core.weeks import contains, week_end
 
 ECOSYSTEMS = ("pypi", "npm")
 ATTRIBUTION = "ecosyste.ms (CC BY-SA 4.0)"
@@ -172,7 +172,7 @@ def weekly_downloads(client: HttpClient, pkg: Package,
                 days[date.fromisoformat(str(x["day"]))] = int(x.get("downloads") or 0)
     out: dict[date, int | None] = {}
     for w in weeks:
-        vals = [n for d, n in days.items() if week_start(d) == w]
+        vals = [n for d, n in days.items() if contains(w, d)]   # D31 — 겹친 11-14 는 두 주 모두에
         out[w] = sum(vals) if vals else None
     return out, OK
 

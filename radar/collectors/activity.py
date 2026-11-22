@@ -14,7 +14,7 @@ from urllib.parse import urlencode
 
 from radar.clients.http import HttpClient
 from radar.collectors.base import FAILED, GH_API, OK, PARTIAL, gh_headers, is_bot, utc_day
-from radar.core.weeks import week_end, week_start
+from radar.core.weeks import week_end, weeks_containing
 
 SEARCH_CAP = 1000
 PER_PAGE = 100
@@ -82,21 +82,22 @@ def collect(client: HttpClient, token: str, full_name: str, weeks: Sequence[date
     except _SearchFailed as e:
         res.status, res.note = FAILED, str(e)
         return res
-    wanted = set(weeks)
     merged: dict[date, int] = dict.fromkeys(weeks, 0)
     authors: dict[date, set[str]] = {w: set() for w in weeks}
     closed: dict[date, int] = dict.fromkeys(weeks, 0)
     for it in prs:
         d = utc_day((it.get("pull_request") or {}).get("merged_at") or it.get("closed_at"))
-        if d is None or is_bot(it.get("user")) or week_start(d) not in wanted:
+        if d is None or is_bot(it.get("user")):
             continue
-        merged[week_start(d)] += 1
-        authors[week_start(d)].add(str((it.get("user") or {}).get("login")))
+        for w in weeks_containing(d, weeks):  # D31 — 겹친 11-14 는 두 주 모두에
+            merged[w] += 1
+            authors[w].add(str((it.get("user") or {}).get("login")))
     for it in issues:
         d = utc_day(it.get("closed_at"))
-        if d is None or is_bot(it.get("user")) or week_start(d) not in wanted:
+        if d is None or is_bot(it.get("user")):
             continue
-        closed[week_start(d)] += 1
+        for w in weeks_containing(d, weeks):
+            closed[w] += 1
     res.weekly = {w: WeekActivity(merged[w], len(authors[w]), closed[w]) for w in weeks}
     if notes:
         res.status, res.note = PARTIAL, "; ".join(notes)

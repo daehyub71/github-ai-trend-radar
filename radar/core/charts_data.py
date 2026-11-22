@@ -13,8 +13,10 @@ pct·contrib·missing·backfilled]), 오래된 주부터. "TOP n" 은 순위 값
 from collections import Counter
 from collections.abc import Mapping, Sequence
 from dataclasses import dataclass
-from datetime import date, timedelta
+from datetime import date
 from typing import Any
+
+from radar.core.weeks import weeks_ago
 
 SIGNALS = ("s1", "s2", "s3", "s4", "s5")
 ATTENTION = ("s1", "s5")
@@ -54,7 +56,7 @@ def rank_series(weeks: Sequence[Mapping[str, Any]], *, top_n: int = 10, n_weeks:
     ranks = [{r["repo_id"]: r["rank"] for r in w["rows"]} for w in win]
     past = {}
     cur = date.fromisoformat(win[-1]["week"])
-    four = (cur - timedelta(weeks=4)).isoformat()
+    four = weeks_ago(cur, 4).isoformat()   # D31 — 주 단위로(날짜 산술 아님)
     for w, rk in zip(win, ranks, strict=True):
         if w["week"] == four:
             past = rk

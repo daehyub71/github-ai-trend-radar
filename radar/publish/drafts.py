@@ -50,7 +50,8 @@ def _kdate(iso: str) -> str:
 
 def _period(f: Mapping[str, Any]) -> str:
     end = date.fromisoformat(f["week_end"])
-    return f"{_kdate(f['week'])} ~ {end.month}월 {end.day}일({WEEKDAYS[end.weekday()]}), UTC 기준"
+    # D31 — 시각 표기는 KST, 신호의 하루 경계만 UTC
+    return f"{_kdate(f['week'])} ~ {end.month}월 {end.day}일({WEEKDAYS[end.weekday()]}), 하루 경계는 UTC 0시(KST 오전 9시)"
 
 
 def _v(x: float | None) -> str:

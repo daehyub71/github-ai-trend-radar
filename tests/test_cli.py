@@ -108,3 +108,22 @@ def test_cli_weekly_check_input_reports_week_already_done(tmp_path, capsys, monk
     monkeypatch.setattr(cli, "_data_dir", lambda: data)
     assert main(["weekly", "--check-input"]) == cli.EXIT_DONE
     assert "이미" in capsys.readouterr().out
+
+
+def test_cli_weekly_after_the_cutover_targets_the_saturday_week(tmp_path, capsys, monkeypatch):
+    # D31 — 11-22(일) 실행은 11-14(토 ~ 11-20 금) 주를 기다린다. 지난주는 11-08
+    from datetime import date
+
+    import radar.cli as cli
+
+    monkeypatch.setattr(cli, "_today", lambda: date(2026, 11, 22))
+    monkeypatch.setattr(cli, "_data_dir", lambda: tmp_path / "data")
+    old = write_tree(tmp_path / "a", [meta(1, "a/a")], {"2026-11-08": [(1, "a/a", 50)]})
+    monkeypatch.setenv("RADAR_STARTREND_DIR", str(old))
+    assert main(["weekly", "--check-input"]) == cli.EXIT_NOT_READY
+    assert "2026-11-14" in capsys.readouterr().err
+    new = write_tree(tmp_path / "b", [meta(1, "a/a")],
+                     {"2026-11-08": [(1, "a/a", 50)], "2026-11-14": [(1, "a/a", 60)]})
+    monkeypatch.setenv("RADAR_STARTREND_DIR", str(new))
+    assert main(["weekly", "--check-input"]) == 0
+    assert "2026-11-14" in capsys.readouterr().out

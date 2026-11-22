@@ -145,3 +145,12 @@ def test_repo_ranks_for_any_repo():
     got = repo_ranks(weeks, 5, n_weeks=12)
     assert len(got) == 12 and got[0] == ("2026-08-16", 40) and got[-1] == ("2026-11-01", 29)
     assert repo_ranks(weeks, 99, n_weeks=12)[0] == ("2026-08-16", None)
+
+
+def test_rank_series_four_weeks_ago_crosses_the_cutover():
+    # D31 — 11-14 주의 4주 전은 10-18(주 단위). 7일 산술이면 10-17 을 찾아 「새로 든 저장소」를 잘못 센다
+    names = ["2026-10-11", "2026-10-18", "2026-10-25", "2026-11-01", "2026-11-08", "2026-11-14"]
+    weeks = [{"week": w, "rows": [_row(1, 2), _row(2, 30 if w == "2026-10-18" else 3)]} for w in names]
+    got = {s.full_name: s for s in rank_series(weeks, top_n=3, n_weeks=12)}
+    assert not got["o/r1"].new_entry          # 4주 전(10-18) 2위
+    assert got["o/r2"].new_entry              # 4주 전(10-18) 30위 — TOP 3 밖에서 들어왔다

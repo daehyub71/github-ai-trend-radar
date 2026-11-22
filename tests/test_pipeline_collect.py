@@ -106,3 +106,18 @@ def test_pipeline_fork_delta_from_weekly_snapshots(tmp_path):
                  now=datetime(2026, 11, 16, 9, tzinfo=UTC))
     rows = {r["full_name"]: r for r in read_csv(tmp_path / "data" / "signals" / "2026-11-08.csv")}
     assert rows["org/tool"]["s2_fork_delta"] == "15"
+
+
+def test_pipeline_previous_week_files_cross_the_cutover(tmp_path):
+    # D31 — 11-14 주의 지난주는 11-08(6일 차이). 7일 산술이면 11-07 을 찾아 지난주 TOP · 포크 증가가 끊긴다
+    from radar.pipeline import FORK_FIELDS, _prev_forks, previous_top
+
+    data = tmp_path / "data"
+    (data / "index").mkdir(parents=True)
+    (data / "index" / "2026-11-08.json").write_text(json.dumps({"top": [2, 1]}), encoding="utf-8")
+    assert previous_top(data, date(2026, 11, 14)) == [2, 1]
+    (data / "meta" / "forks").mkdir(parents=True)
+    (data / "meta" / "forks" / "2026-11-08.csv").write_text(
+        ",".join(FORK_FIELDS) + "\n1,org/tool,40,1,0,ok,2026-11-16T03:00:00+00:00\n", encoding="utf-8")
+    vals, at = _prev_forks(data, date(2026, 11, 14))
+    assert vals == {1: 40} and at == datetime(2026, 11, 16, 3, tzinfo=UTC)

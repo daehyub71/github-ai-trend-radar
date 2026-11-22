@@ -59,3 +59,15 @@ def test_inputs_meta_without_classify_is_contract_error(tmp_path):
 def test_inputs_missing_root_is_contract_error(tmp_path):
     with pytest.raises(ContractError):
         load_ai_repos(tmp_path / "nope")
+
+
+def test_inputs_weeks_accept_both_week_names_and_the_target_week_is_listed(tmp_path):
+    # D31 — star-trend 주 파일 이름은 11-08 주까지 일요일, 11-14 주부터 토요일. 둘 다 받는다
+    from radar.core.weeks import previous_week, target_week
+
+    root = write_tree(tmp_path, [meta(101, "o/ai-one")],
+                      {w: [(101, "o/ai-one", 40)] for w in ("2026-11-01", "2026-11-08", "2026-11-14")})
+    weeks = available_weeks(root)
+    assert weeks == [date(2026, 11, 1), date(2026, 11, 8), date(2026, 11, 14)]
+    today = date(2026, 11, 22)   # 전환 뒤 첫 실행 — 처리할 주는 star-trend 최신 주와 같다
+    assert target_week(today) == weeks[-1] and previous_week(weeks[-1]) == weeks[-2]

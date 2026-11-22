@@ -29,7 +29,7 @@ export function int(v: number | string | null | undefined): string {
   return typeof v === "number" ? v.toLocaleString("ko-KR") : v == null ? "—" : String(v);
 }
 
-/** 2026-11-01 → "2026년 11월 1일(일) ~ 11월 7일(토)" (UTC) */
+/** 2026-11-01 → "2026년 11월 1일(일) ~ 11월 7일(토)", 2026-11-14 → "… 14일(토) ~ 11월 20일(금)" (D31, 요일은 날짜에서) */
 export function weekRange(week: string): string {
   const s = new Date(`${week}T00:00:00Z`);
   const e = new Date(s.getTime() + 6 * 86400000);

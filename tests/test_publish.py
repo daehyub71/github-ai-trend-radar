@@ -486,3 +486,13 @@ def test_publish_angles_end_with_hashtags_of_filled_types():
     tags = _tag_line(drafts.angles_markdown(f, _texts(f), ART))
     assert tags[:5] == list(drafts.SERIES_TAGS) and tags[-7:] == list(drafts.CHANNEL_TAGS)
     assert tags[5:-7] == ["#조용한강자", "#r2"]
+
+
+def test_publish_period_is_saturday_to_friday_with_kst_day_boundary():
+    # D31 — 11-14 주는 토 ~ 금. 시각 표기는 KST — 하루 경계만 UTC 0시(KST 오전 9시)
+    from radar.publish.drafts import _period
+
+    assert _period({"week": "2026-11-14", "week_end": "2026-11-20"}) == (
+        "2026년 11월 14일(토) ~ 11월 20일(금), 하루 경계는 UTC 0시(KST 오전 9시)")
+    old = _period({"week": "2026-11-08", "week_end": "2026-11-14"})
+    assert old.startswith("2026년 11월 8일(일) ~ 11월 14일(토)")

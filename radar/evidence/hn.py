@@ -15,6 +15,7 @@ from urllib.parse import urlencode
 from radar.clients.http import HttpClient
 from radar.clients.transport import TransportError
 from radar.core import evidence as ev
+from radar.core.weeks import weeks_ago
 from radar.evidence.base import SourceError
 
 SEARCH = "https://hn.algolia.com/api/v1/search"
@@ -67,7 +68,7 @@ def _threads(client: HttpClient, story: dict[str, Any]) -> list[ev.Evidence]:
 
 def collect_hn(client: HttpClient, t: ev.Target) -> tuple[list[ev.Evidence], list[dict[str, Any]]]:
     """(근거, 이번 주 글 목록). 검색이 실패하면 SourceError."""
-    since = t.since - timedelta(weeks=WINDOW_WEEKS - 1)
+    since = weeks_ago(t.since, WINDOW_WEEKS - 1)   # D31 — 주 단위로(날짜 산술 아님)
     end = _epoch(t.until + timedelta(days=1))
     params = {"query": f"github.com/{t.full_name}", "restrictSearchableAttributes": "url", "tags": "story",
               "numericFilters": f"created_at_i>={_epoch(since)},created_at_i<{end}", "hitsPerPage": 1000}

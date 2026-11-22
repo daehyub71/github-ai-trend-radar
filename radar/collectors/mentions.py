@@ -15,7 +15,7 @@ from radar.clients.transport import TransportError
 from radar.collectors.base import FAILED, OK, PARTIAL, same_repo
 from radar.core.geeknews import Topic as Topic
 from radar.core.geeknews import parse_past as parse_past
-from radar.core.weeks import week_end, week_start
+from radar.core.weeks import week_end, weeks_containing
 
 HN = "https://hn.algolia.com/api/v1/search"
 GEEKNEWS = "https://news.hada.io"
@@ -38,8 +38,8 @@ def hn_mentions(client: HttpClient, full_name: str,
     for h in body["hits"]:
         if not isinstance(h, dict) or not same_repo(h.get("url"), full_name):
             continue
-        w = week_start(datetime.fromtimestamp(int(h.get("created_at_i") or 0), UTC).date())
-        if w in out:
+        day = datetime.fromtimestamp(int(h.get("created_at_i") or 0), UTC).date()
+        for w in weeks_containing(day, weeks):  # D31 — 겹친 11-14 는 두 주 모두에
             n, p = out[w]
             out[w] = (n + 1, p + int(h.get("points") or 0))
     return out, OK
@@ -49,7 +49,6 @@ def geeknews_index(client: HttpClient, weeks: Sequence[date],
                    max_pages: int = MAX_PAGES) -> tuple[dict[str, dict[date, tuple[int, int]]], str, str]:
     """({저장소: {주: (글 수, 점수 합)}}, 상태, 메모). 창의 날마다 1쪽부터 다음 쪽이 있으면 max_pages 까지."""
     first, last = weeks[0], week_end(weeks[-1]) + timedelta(days=1)
-    wanted = set(weeks)
     idx: dict[str, dict[date, tuple[int, int]]] = {}
     failed: list[str] = []
     seen: set[int] = set()  # 글 ID — 같은 글이 이틀 목록에 걸쳐 나와도 한 번만
@@ -67,13 +66,14 @@ def geeknews_index(client: HttpClient, weeks: Sequence[date],
                 failed.append(f"{day.isoformat()}({e})")
                 break
             for t in topics:
-                w = week_start(t.day)
-                if w not in wanted or t.topic_id in seen:
+                hit = weeks_containing(t.day, weeks)
+                if not hit or t.topic_id in seen:
                     continue
                 seen.add(t.topic_id)
                 per = idx.setdefault(t.repo, {})
-                n, p = per.get(w, (0, 0))
-                per[w] = (n + 1, p + t.points)
+                for w in hit:  # D31 — 겹친 11-14 는 두 주 모두에
+                    n, p = per.get(w, (0, 0))
+                    per[w] = (n + 1, p + t.points)
             if not has_next:
                 break
         day += timedelta(days=1)

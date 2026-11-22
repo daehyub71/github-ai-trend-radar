@@ -14,6 +14,7 @@ from radar.inputs.startrend import ContractError, available_weeks, load_ai_repos
 
 EXIT_NOT_READY = 4  # star-trend 입력이 아직 그 주로 갱신되지 않았다 — 워크플로가 기다렸다 다시 본다
 EXIT_DONE = 5  # 그 주는 이미 끝냈다(공개 데이터에 신호 파일이 있다) — 워크플로가 뒤 단계를 모두 건너뛴다(D26)
+WEEK_HELP = "주 시작일(토요일 — 2026-11-08 주까지는 일요일, D31). 없으면 star-trend 최신 주"
 
 
 def _today() -> date:
@@ -290,24 +291,24 @@ def main(argv: list[str] | None = None) -> int:
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("contract", help="star-trend 입력 계약 점검 (네트워크 없음)")
     col = sub.add_parser("collect", help="주간 신호 수집 (S2~S5)")
-    col.add_argument("--week", help="주 시작일(일요일). 없으면 star-trend 최신 주")
+    col.add_argument("--week", help=WEEK_HELP)
     col.add_argument("--limit", type=int, help="후보 앞 N개만 (시험용)")
     col.add_argument("--dry-run", action="store_true", help="호출 없이 예상치만")
     ix = sub.add_parser("index", help="signals 로 종합 지수 계산 (네트워크 없음)")
-    ix.add_argument("--week", help="주 시작일(일요일). 없으면 star-trend 최신 주")
+    ix.add_argument("--week", help=WEEK_HELP)
     bf = sub.add_parser("backfill", help="12주 소급 (S1·S3·S4·S5, 포크 제외)")
-    bf.add_argument("--anchor", help="이 주 바로 앞 주들을 소급한다(일요일). 없으면 star-trend 최신 주")
+    bf.add_argument("--anchor", help="이 주 바로 앞 주들을 소급한다(주 시작일). 없으면 star-trend 최신 주")
     bf.add_argument("--weeks", type=int, default=12, help="소급할 주 수 (기본 12)")
     bf.add_argument("--dry-run", action="store_true", help="호출 없이 예상치만")
     wk = sub.add_parser("weekly", help="정기 주간 실행 — 지난 완료 주 수집·지수 (Actions 크론)")
     wk.add_argument("--check-input", action="store_true", help="star-trend 입력이 그 주로 갱신됐는지만")
     wk.add_argument("--dry-run", action="store_true", help="호출 없이 예상치만")
     bl = sub.add_parser("blog", help="TOP 10 글·관점 노트 초안 (LLM, 비공개 저장소에만)")
-    bl.add_argument("--week", help="주 시작일(일요일). 없으면 star-trend 최신 주")
+    bl.add_argument("--week", help=WEEK_HELP)
     bl.add_argument("--cap", type=float, default=3.0, help="LLM 비용 상한(달러, D4 $3)")
     bl.add_argument("--dry-run", action="store_true", help="호출 없이 최악 비용만")
     cd = sub.add_parser("cards", help="저장소 해설 — TOP 10 + 관점 저장소 (LLM·웹 검색, 비공개 저장소에만)")
-    cd.add_argument("--week", help="주 시작일(일요일). 없으면 star-trend 최신 주")
+    cd.add_argument("--week", help=WEEK_HELP)
     cd.add_argument("--cap", type=float, default=3.0,
                     help="LLM 비용 상한(달러) — 그 주 초안 비용을 뺀 나머지를 쓴다")
     cd.add_argument("--dry-run", action="store_true", help="호출 없이 대상·예상 호출·비용만")
@@ -316,9 +317,9 @@ def main(argv: list[str] | None = None) -> int:
                     help="LLM 없이 저장소 설명 그림만 고른다(근거 캐시 사용)")
     im = sub.add_parser("images",
                         help="글 그림 — 차트 4종·관점 저장소 카드 PNG (네트워크·LLM 0, 비공개 저장소에만)")
-    im.add_argument("--week", help="주 시작일(일요일). 없으면 star-trend 최신 주")
+    im.add_argument("--week", help=WEEK_HELP)
     no = sub.add_parser("notion", help="초안을 Notion 레이더 DB 에 (상태 '초안'인 페이지만 고친다)")
-    no.add_argument("--week", help="주 시작일(일요일). 없으면 star-trend 최신 주")
+    no.add_argument("--week", help=WEEK_HELP)
     no.add_argument("--setup", metavar="PARENT_PAGE_ID", help="레이더 DB 를 이 페이지 아래에 한 번 만든다")
     sub.add_parser("site", help="사이트 파생 데이터 data/site/ (네트워크 없음)")
     args = ap.parse_args(argv)

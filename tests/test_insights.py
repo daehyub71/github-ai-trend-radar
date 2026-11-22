@@ -182,3 +182,32 @@ def test_mention_counts_week_and_window():
     assert got == {"week": {"hn_stories": 0, "hn_points": 0, "gn_topics": 0, "gn_points": 0},
                    "window": {"weeks": 12, "hn_stories": 1, "hn_points": 1, "gn_topics": 0, "gn_points": 0}}
     assert mention_counts([WeekPoint(week="2026-11-01")], RULES_V1) is None
+
+
+# --- D31: 2026-11-14 주부터 토 ~ 금 — 지난주 · 4주 전 · 창 길이를 주 단위로 센다 ---
+
+# 11-14 주에서 거꾸로 12주 — 11-14 의 앞 주는 11-08(6일 차이)
+CUTOVER_WEEKS = ["2026-08-30", "2026-09-06", "2026-09-13", "2026-09-20", "2026-09-27", "2026-10-04",
+                 "2026-10-11", "2026-10-18", "2026-10-25", "2026-11-01", "2026-11-08", "2026-11-14"]
+
+
+def _remotion_to_cutover() -> list[WeekPoint]:
+    return [WeekPoint(**{**p.__dict__, "week": wk}) for p, wk in zip(_remotion(), CUTOVER_WEEKS, strict=True)]
+
+
+def test_insights_cross_the_cutover_week_by_week():
+    pts = _remotion_to_cutover()
+    got = _by_id(observe(pts, [pts[-1]], RULES_V1))
+    assert got["I2"].big == "4주 평균의 1.46배"
+    assert got["I2"].text == "12주 첫 주(08-30, 1,693,953)의 2.07배. 11-08 주에 한 번에 72% 늘었습니다."
+    assert got["I4"].text == "4주 전 18명, 12주 첫 주 8명 — 기여하는 사람이 늘고 있습니다."
+    assert got["I7"].big == "10위 → 6위"
+    assert got["I7"].text == "12주 최고 6위(이번 주), 최저 38위(09-20 주)."
+
+
+def test_trend_rows_cross_the_cutover():
+    pts = [WeekPoint(**{**p.__dict__, "index": i, "merged_prs": m, "closed_issues": c})
+           for p, i, m, c in zip(_remotion_to_cutover(), IDX, PRS, ISS, strict=True)]
+    rows = {r["key"]: (r["prev"], r["now"], r["avg"]) for r in trend_rows(pts)}
+    assert rows["종합 순위"] == ("10위", "6위", "16위")
+    assert rows["주간 다운로드"] == ("3,529,761", "3,501,735", "2,395,837")

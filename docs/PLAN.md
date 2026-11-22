@@ -1,6 +1,6 @@
 # PLAN.md — github-ai-trend-radar
 
-> **상태: v0.7.11** (2026-11-16). 기준 문서는 `docs/SPEC.md` v0.7.11.
+> **상태: v0.7.12** (2026-11-22). 기준 문서는 `docs/SPEC.md` v0.7.12.
 > PLAN 결정 P1~P6 확정(P5·P6은 2026-11-14 시안 합의 때 이의 없음). 숫자 근거는 `docs/MEASURE.md` §1(M0 실측).
 
 ---
@@ -14,7 +14,7 @@
 | `data/site/categories.json` | 카테고리 이름(16개) | 화면·글의 분류 이름 |
 | `data/weekly/<주>/rankings.json` | 참고만 (축별 상위 15) | 후보 선정에는 쓰지 않는다 |
 
-- 주 이름은 **주 시작일(일요일)**이다. 11-09(월) 실행이 `2026-11-01` 주를 만든다.
+- 주 이름은 **주 시작일**이다 — 2026-11-08 주까지 일요일, **2026-11-14 주부터 토요일**(D31, star-trend 결정 72). 11-09(월) 실행이 `2026-11-01` 주를, 11-22(일) 실행이 `2026-11-14` 주(토 ~ 11-20 금)를 만든다. `available_weeks` 는 두 이름을 모두 받는다.
 - 입력은 star-trend 공개 저장소를 **얕은 클론(sparse checkout: `data/repos`·`data/stars`·`data/site`)** 해서 읽는다. raw URL로 1,992개 파일을 받지 않는다.
 - AI 판정은 **읽는 시점의 판정**을 쓴다. 과거 주를 소급할 때도 지금의 AI 목록으로 거른다(과거에는 판정 전이던 저장소도 포함된다). 이 점을 사이트와 글에 적는다.
 - 계약 테스트: 필드가 없거나 형식이 바뀌면 그 주 실행을 멈춘다(SPEC K1).
@@ -27,7 +27,7 @@
 radar/
   config.py            설정 읽기 (config/settings.toml · weights.toml)
   core/                순수 함수만 — 다른 층을 import 하지 않는다
-    weeks.py             주 경계·기간 계산
+    weeks.py             주 경계·기간 계산 — 전환점 2026-11-14 앞은 일 ~ 토, 뒤는 토 ~ 금(D31). 「지난주 · N주 전」은 여기 함수로만
     candidates.py        후보 선정 (F2)
     normalize.py         로그 → 백분위, S3 합성 (D5)
     index.py             가중 평균·결측 재분배·기여분 (§4-1, D1)
@@ -139,7 +139,7 @@ web/                   (M4) Next.js 정적 사이트 — data/site 를 읽는다
 | **M0** | 기반·실측 | git 저장소(공개)·비공개 저장소 생성, 골격·층 테스트·CI(테스트만), 입력 계약 읽기, **API 실측**: 후보 20개로 S2~S5 호출 수·시간·패키지 연결률·GeekNews 소급 범위 | 테스트 통과, `docs/MEASURE.md`에 실측 기록, P3 확정 |
 | **M1** | 수집기 | S2~S5 수집기, transport(재시도·한도), 녹화 응답 테스트, 상태 기록 | 후보 200 실제 1회 수집 성공, 상태 표 기록 |
 | **M2** | 지수·소급 | normalize·index(결측 재분배·기여분), 관점 유형 선정(`angles.py`), 12주 소급 1회 실행, 신호 간 상관·결측률·유형별 해당 수 실측 | 12주 지수 생성, MEASURE에 상관표·유형별 해당 수, **관점 임계값 조정 확인**, **가중치 v1 유지/v2 제안을 사용자와 확인** |
-| **M3** | 주간 자동 실행 | Actions 워크플로(star-trend 신호로 시작 — D26 · 로컬 맥이 실행 · 대비 예약 월 08:00 UTC(17:00 KST) — D30, 2026-11-18, 입력 대기·재시도, 이미 끝낸 주 건너뜀), 실행 기록, **보안 점검** 뒤 cron 활성화 | 수동 실행 1회 + 첫 예약 실행 성공 |
+| **M3** | 주간 자동 실행 | Actions 워크플로(star-trend 신호로 시작 — D26 · 로컬 맥이 실행 · 대비 예약 일 08:00 UTC(17:00 KST) — D30, 2026-11-18 · 요일은 D31, 2026-11-22, 입력 대기·재시도, 이미 끝낸 주 건너뜀), 실행 기록, **보안 점검** 뒤 cron 활성화 | 수동 실행 1회 + 첫 예약 실행 성공 |
 | **M4** | 사이트 | **DESIGN 시안(Claude Design 캔버스) 합의 →** Next.js 정적 사이트, Vercel 배포, 보안 점검 | 시안 합의 기록, 웹 lint·test·build 통과, 배포 |
 | **M5** | 블로그·Notion | Sonnet 5.5 해설($3 상한), 게이트(숫자·링크·금지 표현), 별도 연재 초안, **관점 글 초안(F9)**, 비공개 저장소 저장, Notion 레이더 DB(글 종류 속성) | 실제 1주 TOP 10 글·관점 글과 Notion 페이지 검토 확인 |
 | **M6** | 운영 관찰 | 연속 3주 자동 실행 관찰, 문제 정리 | 3주 연속 정상 |
@@ -201,6 +201,7 @@ web/                   (M4) Next.js 정적 사이트 — data/site 를 읽는다
 | v0.2 | 2026-11-13 | P1 평문 git · P2 ecosyste.ms · P3 M0 실측 뒤 · P4 urllib 확정 |
 | v0.3 | 2026-11-13 | SPEC v0.3 F9 반영: `core/angles.py`(M2), 관점 글 초안·Notion(M5), 테스트 항목 |
 | v0.4 | 2026-11-13 | M0 실측 반영: S2 소급 제외, S3 12주 한 질의 + 1,000건 초과 시 주별 분할, S4 패키지 파일 연결, P2 수정, P3 확정 |
+| v0.7.12 | 2026-11-22 | D31 — `core/weeks.py` 전환점(`CUTOVER` 2026-11-14): `week_start` · `previous_week` · `weeks_ago` · `weeks_between` · `contains` · `parse_week` 검증이 두 정의를 다룬다. `timedelta(weeks=…)` 산술을 모두 바꿈(pipeline 지난주 TOP · 포크, insights I2 · I4 · I7 · 동향 표 · 창, charts_data 4주 전, hn 근거 창). 수집기는 `contains` 로 주에 넣는다(겹친 하루는 두 주 모두). 대비 크론 `0 8 * * 0` |
 | v0.7.11 | 2026-11-16 | D29 — `drafts.hashtags(words)` = 시리즈 + 그 주 + 채널 태그, `post_tags(facts)` · `angle_tags(facts)` 가 그 주 태그를 사실에서. `post_markdown` · `angles_markdown` 맨 끝 한 줄. |
 | v0.7.10 | 2026-11-16 | D28 보강 — `post_markdown(summary_image=)` 이 그림 아래에 `summary_prompt` 의 라벨 5개를 "그림 라벨(왼쪽부터)" 한 줄로 |
 | v0.7.9 | 2026-11-16 | D28 — `drafts.summary_prompt(facts)` → (프롬프트, 라벨 5). `post_markdown(summary_image=)` · `blog._write` 가 `gen/summary.*` 를 찾는다. 관심 비중은 `core.charts_data.trend_observations` 문장에서 읽는다(형식 결합 테스트) |

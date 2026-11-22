@@ -16,7 +16,9 @@ trend_rows: 저장소 화면 02절 "이번 주 동향" 표 — 지난주 · 이�
 import math
 from collections.abc import Callable, Sequence
 from dataclasses import dataclass
-from datetime import date, timedelta
+from datetime import date
+
+from radar.core.weeks import weeks_ago, weeks_between
 
 
 @dataclass(frozen=True)
@@ -92,14 +94,19 @@ def _side(rank: int, n: int, top_share: float) -> str:
     return ""
 
 
+def _ago(week: date, k: int) -> str:
+    """k 주 전의 주 이름 — 날짜 산술이 아니라 주 단위로(D31 — 11-14 의 앞 주는 11-08)."""
+    return weeks_ago(week, k).isoformat()
+
+
 def _window(points: Sequence[WeekPoint], weeks: int) -> list[WeekPoint]:
     cur = _d(points[-1].week)
-    start = cur - timedelta(weeks=weeks - 1)
+    start = weeks_ago(cur, weeks - 1)
     return sorted((p for p in points if start <= _d(p.week) <= cur), key=lambda p: p.week)
 
 
 def _span(win: Sequence[WeekPoint]) -> int:
-    return (_d(win[-1].week) - _d(win[0].week)).days // 7 + 1
+    return weeks_between(_d(win[0].week), _d(win[-1].week)) + 1
 
 
 def _i1(cur: WeekPoint, pop: Sequence[WeekPoint], r: InsightRules) -> Insight | None:
@@ -129,7 +136,7 @@ def _i2(win: Sequence[WeekPoint], r: InsightRules) -> Insight | None:
         win = [p for p in win if not p.packages or p.packages == cur.packages]
     c = _d(cur.week)
     by = {p.week: p.downloads for p in win if p.downloads is not None}
-    prior = [by[w] for w in ((c - timedelta(weeks=k)).isoformat() for k in range(1, 5)) if w in by]
+    prior = [by[w] for w in (_ago(c, k) for k in range(1, 5)) if w in by]
     if len(prior) < 2:
         return None
     avg = sum(prior) / len(prior)
@@ -137,13 +144,13 @@ def _i2(win: Sequence[WeekPoint], r: InsightRules) -> Insight | None:
         return None
     parts: list[str] = []
     first = next((p for p in win if p.downloads is not None), None)
-    if first is not None and _d(first.week) < c - timedelta(weeks=4) and first.downloads:
+    if first is not None and _d(first.week) < weeks_ago(c, 4) and first.downloads:
         times = cur.downloads / first.downloads
         parts.append(f"{_span(win)}주 첫 주({_md(first.week)}, {_n(first.downloads)})의 {times:.2f}배.")
     best: tuple[float, str] | None = None
     for k in range(4):
-        w = (c - timedelta(weeks=k)).isoformat()
-        pw = (c - timedelta(weeks=k + 1)).isoformat()
+        w = _ago(c, k)
+        pw = _ago(c, k + 1)
         if w in by and pw in by and by[pw] > 0:
             jump = by[w] / by[pw] - 1
             if jump >= r.jump_min and (best is None or jump > best[0]):
@@ -180,11 +187,11 @@ def _i4(win: Sequence[WeekPoint]) -> Insight | None:
     c = _d(cur.week)
     by = {p.week: p.pr_authors for p in win if p.pr_authors is not None}
     refs: list[tuple[str, float]] = []
-    w4 = (c - timedelta(weeks=4)).isoformat()
+    w4 = _ago(c, 4)
     if w4 in by:
         refs.append(("4주 전", by[w4]))
     first = next((p for p in win if p.pr_authors is not None), None)
-    if first is not None and first.pr_authors is not None and _d(first.week) < c - timedelta(weeks=4):
+    if first is not None and first.pr_authors is not None and _d(first.week) < weeks_ago(c, 4):
         refs.append((f"{_span(win)}주 첫 주", first.pr_authors))
     now = cur.pr_authors
     text = ", ".join(f"{label} {_n(v)}명" for label, v in refs)
@@ -247,7 +254,7 @@ def _i7(win: Sequence[WeekPoint]) -> Insight | None:
     if cur.rank is None:
         return None
     ranked = [p for p in win if p.rank is not None]
-    prev_w = (_d(cur.week) - timedelta(weeks=1)).isoformat()
+    prev_w = _ago(_d(cur.week), 1)
     prev = next((p.rank for p in ranked if p.week == prev_w), None)
     big = f"{prev}위 → {cur.rank}위" if prev is not None else f"{cur.rank}위 (처음)"
     if len(ranked) < 2:
@@ -306,8 +313,8 @@ def trend_rows(points: Sequence[WeekPoint]) -> list[dict[str, str]]:
     by = {p.week: p for p in points}
     cur = max(points, key=lambda p: p.week)
     c = _d(cur.week)
-    prev = by.get((c - timedelta(weeks=1)).isoformat())
-    prior = [by[w] for w in ((c - timedelta(weeks=k)).isoformat() for k in range(1, 5)) if w in by]
+    prev = by.get(_ago(c, 1))
+    prior = [by[w] for w in (_ago(c, k) for k in range(1, 5)) if w in by]
     rows: list[dict[str, str]] = []
     for key, get, fmt in TREND:
         now = get(cur)

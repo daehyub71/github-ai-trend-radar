@@ -116,3 +116,13 @@ def test_packages_dependents_from_ecosystems():
     assert dependents(c, Package("pypi", "pkg")) == 12
     c2, _ = _client(FakeTransport([]))
     assert dependents(c2, Package("npm", "x")) is None
+
+
+def test_packages_downloads_new_weeks_are_saturday_to_friday():
+    # D31 — 11-14 주는 토 11-14 ~ 금 11-20. 11-14 는 11-08 주에도 든다
+    data = [{"category": "without_mirrors", "date": d, "downloads": n}
+            for d, n in (("2026-11-13", 1), ("2026-11-14", 10), ("2026-11-20", 100), ("2026-11-21", 1000))]
+    t = FakeTransport([("pypistats.org/api/packages/pkg/overall", ok({"data": data}))])
+    c, _ = _client(t)
+    got, st = weekly_downloads(c, Package("pypi", "pkg"), [date(2026, 11, 8), date(2026, 11, 14)])
+    assert st == "ok" and got == {date(2026, 11, 8): 11, date(2026, 11, 14): 110}

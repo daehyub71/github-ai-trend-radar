@@ -7,7 +7,7 @@ signals·스냅샷·실행 기록 저장. 한 신호가 실패해도 나머지�
 
 import json
 from collections.abc import Mapping, Sequence
-from datetime import UTC, date, datetime, timedelta
+from datetime import UTC, date, datetime
 from pathlib import Path
 from typing import Any
 
@@ -19,6 +19,7 @@ from radar.core.candidates import select_candidates
 from radar.core.index import compute, rank, signal_percentiles
 from radar.core.models import Candidate
 from radar.core.signals import fork_delta_checked
+from radar.core.weeks import previous_week
 from radar.inputs.startrend import load_ai_repos, load_week_stars
 from radar.store import (
     DATA,
@@ -56,7 +57,7 @@ FORK_FIELDS = ("repo_id", "full_name", "forks", "stars", "archived", "status", "
 
 def previous_top(data: Path, week: date) -> list[int]:
     """지난주 index 의 종합 TOP (없으면 빈 목록)."""
-    f = week_path("index", week - timedelta(weeks=1), "json", data)
+    f = week_path("index", previous_week(week), "json", data)   # D31 — 11-14 의 지난주는 11-08
     if not f.exists():
         return []
     top = json.loads(f.read_text(encoding="utf-8")).get("top", [])
@@ -98,7 +99,7 @@ def plan_week(cfg: Config, week: date, *, data: Path = DATA, limit: int | None =
 
 
 def _prev_forks(data: Path, week: date) -> tuple[dict[int, int], datetime | None]:
-    f = week_path("meta/forks", week - timedelta(weeks=1), "csv", data)
+    f = week_path("meta/forks", previous_week(week), "csv", data)
     if not f.exists():
         return {}, None
     rows = read_csv(f)

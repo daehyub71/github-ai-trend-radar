@@ -6,6 +6,10 @@ describe("format", () => {
   it("weekRange 는 UTC 일~토", () => {
     expect(weekRange("2026-11-01")).toBe("2026년 11월 1일(일) ~ 11월 7일(토)");
   });
+  it("weekRange — 2026-11-14 주부터 토~금(D31), 요일은 날짜에서", () => {
+    expect(weekRange("2026-11-14")).toBe("2026년 11월 14일(토) ~ 11월 20일(금)");
+    expect(weekRange("2026-11-08")).toBe("2026년 11월 8일(일) ~ 11월 14일(토)");
+  });
   it("segments 는 값 있는 신호만, 폭 = 기여분", () => {
     const segs = segments({
       pct: { s1: 99.5, s2: null, s3: 94.8, s4: null, s5: 99.0 },
