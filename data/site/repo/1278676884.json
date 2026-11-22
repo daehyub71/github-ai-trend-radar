@@ -1,0 +1,202 @@
+{
+ "category": "평가·관측(LLMOps)",
+ "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+ "full_name": "NVIDIA/SkillEvaluator",
+ "history": [
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 14.01,
+    "s2": 0.0,
+    "s3": 22.69,
+    "s4": 12.47,
+    "s5": 8.42
+   },
+   "index": 57.59,
+   "rank": 66,
+   "week": "2026-11-14"
+  }
+ ],
+ "insights": [
+  {
+   "big": "스타 1개당 다운로드 2회",
+   "id": "I1",
+   "signal": "s4",
+   "text": "패키지가 있는 후보 47개 중 38위 — 다운로드에 비해 관심이 큰 저장소입니다.",
+   "title": "사용 대비 관심"
+  },
+  {
+   "big": "누적 포크 557",
+   "id": "I3",
+   "signal": "s2",
+   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "title": "포크 비율"
+  },
+  {
+   "big": "PR 작성자 11명",
+   "id": "I4",
+   "signal": "s3",
+   "text": "",
+   "title": "기여 폭"
+  },
+  {
+   "big": "1주 언급 0건",
+   "id": "I5",
+   "signal": "s5",
+   "text": "언급 점수 합이 10 미만 — 커뮤니티 화제보다 사용으로 오른 저장소입니다.",
+   "title": "언급"
+  },
+  {
+   "big": "66위 (처음)",
+   "id": "I7",
+   "signal": "index",
+   "text": "",
+   "title": "순위 이동"
+  }
+ ],
+ "insights_version": 1,
+ "language": "Python",
+ "latest": {
+  "backfilled": false,
+  "category": "평가·관측(LLMOps)",
+  "contrib": {
+   "s1": 14.01,
+   "s2": 0.0,
+   "s3": 22.69,
+   "s4": 12.47,
+   "s5": 8.42
+  },
+  "full_name": "NVIDIA/SkillEvaluator",
+  "index": 57.59,
+  "missing": [
+   "s2"
+  ],
+  "pct": {
+   "s1": 79.4,
+   "s2": null,
+   "s3": 77.14,
+   "s4": 35.33,
+   "s5": 47.74
+  },
+  "prev_rank": null,
+  "rank": 66,
+  "raw": {
+   "s1_stars_gain": 3141,
+   "s2_fork_delta": null,
+   "s2_forks": 557,
+   "s3_closed_issues": 22,
+   "s3_merged_prs": 233,
+   "s3_pr_authors": 11,
+   "s4_dependents": 0,
+   "s4_downloads": 5661,
+   "s4_packages": "pypi:skillevaluator",
+   "s5_gn_points": 0,
+   "s5_gn_topics": 0,
+   "s5_hn_points": 0,
+   "s5_hn_stories": 0
+  },
+  "repo_id": 1278676884,
+  "star_rank": 42,
+  "status": {
+   "s2_status": "ok",
+   "s3_status": "ok",
+   "s4_status": "ok",
+   "s5_status": "ok"
+  },
+  "week": "2026-11-14"
+ },
+ "mentions": {
+  "week": {
+   "gn_points": 0,
+   "gn_topics": 0,
+   "hn_points": 0,
+   "hn_stories": 0
+  },
+  "window": {
+   "gn_points": 0,
+   "gn_topics": 0,
+   "hn_points": 0,
+   "hn_stories": 0,
+   "weeks": 1
+  }
+ },
+ "repo_id": 1278676884,
+ "topics": [
+  "agent-evaluation",
+  "agent-plugins",
+  "agent-security",
+  "agent-skills",
+  "agentic-ai",
+  "benchmark",
+  "ci-templates",
+  "claude-code",
+  "codex",
+  "evaluate",
+  "evaluation",
+  "harness",
+  "plugin",
+  "plugin-evaluation",
+  "security-scanner",
+  "skill-eval",
+  "skill-evaluation",
+  "skill-evaluator",
+  "skill-gap-analysis",
+  "skills"
+ ],
+ "trend": [
+  {
+   "avg": "—",
+   "key": "종합 순위",
+   "now": "66위",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "지수",
+   "now": "57.6",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "스타 증가",
+   "now": "3,141",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "주간 다운로드",
+   "now": "5,661",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "머지 PR",
+   "now": "233",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "PR 작성자",
+   "now": "11",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "닫힌 이슈",
+   "now": "22",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "HN·GeekNews 글",
+   "now": "0",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "포크 (누적)",
+   "now": "557",
+   "prev": "—"
+  }
+ ]
+}

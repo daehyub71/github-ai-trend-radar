@@ -28,65 +28,85 @@
    "index": 48.52,
    "rank": 106,
    "week": "2026-10-25"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 1.03,
+    "s2": 0.0,
+    "s3": 8.07,
+    "s4": 0.0,
+    "s5": 13.02
+   },
+   "index": 22.12,
+   "rank": 192,
+   "week": "2026-11-14"
   }
  ],
  "insights": [
   {
-   "big": "PR 작성자 2명",
+   "big": "누적 포크 3,224",
+   "id": "I3",
+   "signal": "s2",
+   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "title": "포크 비율"
+  },
+  {
+   "big": "PR 작성자 0명",
    "id": "I4",
    "signal": "s3",
-   "text": "",
+   "text": "4주 전 0명.",
    "title": "기여 폭"
   },
   {
-   "big": "2주 언급 0건",
+   "big": "5주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "198위 → 106위",
+   "big": "192위 (처음)",
    "id": "I7",
    "signal": "index",
-   "text": "2주 최고 106위(이번 주), 최저 198위(10-18 주).",
+   "text": "5주 최고 106위(10-25 주), 최저 198위(10-18 주).",
    "title": "순위 이동"
   }
  ],
  "insights_version": 1,
  "language": "HTML",
  "latest": {
-  "backfilled": true,
+  "backfilled": false,
   "category": "에이전트 스킬·프롬프트",
   "contrib": {
-   "s1": 17.27,
+   "s1": 1.03,
    "s2": 0.0,
-   "s3": 18.3,
+   "s3": 8.07,
    "s4": 0.0,
-   "s5": 12.95
+   "s5": 13.02
   },
   "full_name": "alchaincyf/huashu-design",
-  "index": 48.52,
+  "index": 22.12,
   "missing": [
    "s2",
    "s4"
   ],
   "pct": {
-   "s1": 63.32,
+   "s1": 3.77,
    "s2": null,
-   "s3": 40.27,
+   "s3": 17.76,
    "s4": null,
-   "s5": 47.49
+   "s5": 47.74
   },
-  "prev_rank": 198,
-  "rank": 106,
+  "prev_rank": null,
+  "rank": 192,
   "raw": {
-   "s1_stars_gain": 2220,
+   "s1_stars_gain": 577,
    "s2_fork_delta": null,
-   "s2_forks": null,
-   "s3_closed_issues": 2,
-   "s3_merged_prs": 2,
-   "s3_pr_authors": 2,
+   "s2_forks": 3224,
+   "s3_closed_issues": 1,
+   "s3_merged_prs": 0,
+   "s3_pr_authors": 0,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -96,14 +116,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1215145625,
-  "star_rank": 74,
+  "star_rank": 192,
   "status": {
-   "s2_status": "none",
+   "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-10-25"
+  "week": "2026-11-14"
  },
  "mentions": {
   "week": {
@@ -117,7 +137,7 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 2
+   "weeks": 5
   }
  },
  "repo_id": 1215145625,
@@ -135,46 +155,52 @@
  ],
  "trend": [
   {
-   "avg": "—",
+   "avg": "152위",
    "key": "종합 순위",
-   "now": "106위",
-   "prev": "198위"
+   "now": "192위",
+   "prev": "—"
   },
   {
-   "avg": "—",
+   "avg": "35.4",
    "key": "지수",
-   "now": "48.5",
-   "prev": "22.4"
+   "now": "22.1",
+   "prev": "—"
   },
   {
-   "avg": "—",
+   "avg": "1,580",
    "key": "스타 증가",
-   "now": "2,220",
-   "prev": "939"
+   "now": "577",
+   "prev": "—"
   },
   {
-   "avg": "—",
+   "avg": "1",
    "key": "머지 PR",
-   "now": "2",
-   "prev": "0"
+   "now": "0",
+   "prev": "—"
   },
   {
-   "avg": "—",
+   "avg": "1",
    "key": "PR 작성자",
-   "now": "2",
-   "prev": "0"
+   "now": "0",
+   "prev": "—"
   },
   {
-   "avg": "—",
+   "avg": "1",
    "key": "닫힌 이슈",
-   "now": "2",
-   "prev": "0"
+   "now": "1",
+   "prev": "—"
   },
   {
-   "avg": "—",
+   "avg": "0",
    "key": "HN·GeekNews 글",
    "now": "0",
-   "prev": "0"
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "포크 (누적)",
+   "now": "3,224",
+   "prev": "—"
   }
  ]
 }

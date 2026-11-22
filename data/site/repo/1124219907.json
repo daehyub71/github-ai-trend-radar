@@ -132,21 +132,34 @@
    "index": 51.23,
    "rank": 95,
    "week": "2026-11-08"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 14.86,
+    "s2": 14.68,
+    "s3": 30.87,
+    "s4": 0.0,
+    "s5": 10.23
+   },
+   "index": 70.64,
+   "rank": 18,
+   "week": "2026-11-14"
   }
  ],
  "insights": [
   {
-   "big": "누적 포크 7,217",
+   "big": "스타 100개당 포크 9.0개",
    "id": "I3",
    "signal": "s2",
-   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "text": "포크 증가가 있는 후보 163개 중 72위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 0명",
+   "big": "PR 작성자 41명",
    "id": "I4",
    "signal": "s3",
-   "text": "12주 첫 주 22명 — 기여하는 사람이 줄었습니다.",
+   "text": "4주 전 16명, 12주 첫 주 15명 — 기여하는 사람이 늘고 있습니다.",
    "title": "기여 폭"
   },
   {
@@ -157,7 +170,7 @@
    "title": "언급"
   },
   {
-   "big": "16위 → 95위",
+   "big": "95위 → 18위",
    "id": "I7",
    "signal": "index",
    "text": "12주 최고 13위(10-25 주), 최저 122위(09-13 주).",
@@ -170,34 +183,33 @@
   "backfilled": false,
   "category": "AI 앱·서비스",
   "contrib": {
-   "s1": 21.11,
-   "s2": 0.0,
-   "s3": 17.59,
+   "s1": 14.86,
+   "s2": 14.68,
+   "s3": 30.87,
    "s4": 0.0,
-   "s5": 12.54
+   "s5": 10.23
   },
   "full_name": "HKUDS/DeepTutor",
-  "index": 51.23,
+  "index": 70.64,
   "missing": [
-   "s2",
    "s4"
   ],
   "pct": {
-   "s1": 77.39,
-   "s2": null,
-   "s3": 38.69,
+   "s1": 69.35,
+   "s2": 68.52,
+   "s3": 86.43,
    "s4": null,
-   "s5": 45.98
+   "s5": 47.74
   },
-  "prev_rank": 16,
-  "rank": 95,
+  "prev_rank": 95,
+  "rank": 18,
   "raw": {
-   "s1_stars_gain": 2873,
-   "s2_fork_delta": null,
-   "s2_forks": 7217,
-   "s3_closed_issues": 103,
-   "s3_merged_prs": 0,
-   "s3_pr_authors": 0,
+   "s1_stars_gain": 2204,
+   "s2_fork_delta": 199,
+   "s2_forks": 7416,
+   "s3_closed_issues": 97,
+   "s3_merged_prs": 108,
+   "s3_pr_authors": 41,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -207,14 +219,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1124219907,
-  "star_rank": 46,
+  "star_rank": 62,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-08"
+  "week": "2026-11-14"
  },
  "mentions": {
   "week": {
@@ -245,40 +257,40 @@
  ],
  "trend": [
   {
-   "avg": "35위",
+   "avg": "50위",
    "key": "종합 순위",
-   "now": "95위",
-   "prev": "16위"
+   "now": "18위",
+   "prev": "95위"
   },
   {
-   "avg": "67.8",
+   "avg": "63.6",
    "key": "지수",
-   "now": "51.2",
-   "prev": "72.9"
+   "now": "70.6",
+   "prev": "51.2"
   },
   {
-   "avg": "5,049",
+   "avg": "4,505",
    "key": "스타 증가",
-   "now": "2,873",
-   "prev": "3,487"
+   "now": "2,204",
+   "prev": "2,873"
   },
   {
-   "avg": "106",
+   "avg": "80",
    "key": "머지 PR",
-   "now": "0",
-   "prev": "115"
+   "now": "108",
+   "prev": "0"
   },
   {
-   "avg": "41",
+   "avg": "31",
    "key": "PR 작성자",
-   "now": "0",
-   "prev": "41"
+   "now": "41",
+   "prev": "0"
   },
   {
-   "avg": "41",
+   "avg": "56",
    "key": "닫힌 이슈",
-   "now": "103",
-   "prev": "38"
+   "now": "97",
+   "prev": "103"
   },
   {
    "avg": "0",
@@ -287,10 +299,16 @@
    "prev": "0"
   },
   {
-   "avg": "—",
+   "avg": "7,173",
    "key": "포크 (누적)",
-   "now": "7,217",
-   "prev": "7,129"
+   "now": "7,416",
+   "prev": "7,217"
+  },
+  {
+   "avg": "—",
+   "key": "포크 증가",
+   "now": "199",
+   "prev": "—"
   }
  ]
 }

@@ -1,0 +1,202 @@
+{
+ "category": "코딩 에이전트·IDE",
+ "description": "Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, Ruby and Java.",
+ "full_name": "erkamyaman/rust-anything",
+ "history": [
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 16.76,
+    "s2": 0.0,
+    "s3": 22.93,
+    "s4": 11.32,
+    "s5": 17.14
+   },
+   "index": 68.15,
+   "rank": 28,
+   "week": "2026-11-14"
+  }
+ ],
+ "insights": [
+  {
+   "big": "스타 1개당 다운로드 0회",
+   "id": "I1",
+   "signal": "s4",
+   "text": "패키지가 있는 후보 47개 중 43위 — 다운로드에 비해 관심이 큰 저장소입니다.",
+   "title": "사용 대비 관심"
+  },
+  {
+   "big": "누적 포크 605",
+   "id": "I3",
+   "signal": "s2",
+   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "title": "포크 비율"
+  },
+  {
+   "big": "PR 작성자 15명",
+   "id": "I4",
+   "signal": "s3",
+   "text": "",
+   "title": "기여 폭"
+  },
+  {
+   "big": "언급 점수의 100.0%가 글 하나",
+   "id": "I5",
+   "signal": "s5",
+   "text": "글 하나가 이번 주 언급 신호를 만들었습니다.",
+   "title": "언급"
+  },
+  {
+   "big": "28위 (처음)",
+   "id": "I7",
+   "signal": "index",
+   "text": "",
+   "title": "순위 이동"
+  }
+ ],
+ "insights_version": 1,
+ "language": "Rust",
+ "latest": {
+  "backfilled": false,
+  "category": "코딩 에이전트·IDE",
+  "contrib": {
+   "s1": 16.76,
+   "s2": 0.0,
+   "s3": 22.93,
+   "s4": 11.32,
+   "s5": 17.14
+  },
+  "full_name": "erkamyaman/rust-anything",
+  "index": 68.15,
+  "missing": [
+   "s2"
+  ],
+  "pct": {
+   "s1": 94.97,
+   "s2": null,
+   "s3": 77.97,
+   "s4": 32.07,
+   "s5": 97.11
+  },
+  "prev_rank": null,
+  "rank": 28,
+  "raw": {
+   "s1_stars_gain": 6879,
+   "s2_fork_delta": null,
+   "s2_forks": 605,
+   "s3_closed_issues": 53,
+   "s3_merged_prs": 60,
+   "s3_pr_authors": 15,
+   "s4_dependents": 0,
+   "s4_downloads": 3364,
+   "s4_packages": "npm:rust-anything",
+   "s5_gn_points": 0,
+   "s5_gn_topics": 0,
+   "s5_hn_points": 1,
+   "s5_hn_stories": 1
+  },
+  "repo_id": 1459971684,
+  "star_rank": 11,
+  "status": {
+   "s2_status": "ok",
+   "s3_status": "ok",
+   "s4_status": "ok",
+   "s5_status": "ok"
+  },
+  "week": "2026-11-14"
+ },
+ "mentions": {
+  "week": {
+   "gn_points": 0,
+   "gn_topics": 0,
+   "hn_points": 1,
+   "hn_stories": 1
+  },
+  "window": {
+   "gn_points": 0,
+   "gn_topics": 0,
+   "hn_points": 1,
+   "hn_stories": 1,
+   "weeks": 1
+  }
+ },
+ "repo_id": 1459971684,
+ "topics": [
+  "agent-skills",
+  "claude-code",
+  "cli",
+  "code-migration",
+  "codex",
+  "ffi",
+  "golang",
+  "java",
+  "javascript",
+  "mcp",
+  "migration",
+  "napi",
+  "performance",
+  "porting",
+  "pyo3",
+  "python",
+  "rewrite",
+  "ruby",
+  "rust",
+  "typescript"
+ ],
+ "trend": [
+  {
+   "avg": "—",
+   "key": "종합 순위",
+   "now": "28위",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "지수",
+   "now": "68.2",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "스타 증가",
+   "now": "6,879",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "주간 다운로드",
+   "now": "3,364",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "머지 PR",
+   "now": "60",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "PR 작성자",
+   "now": "15",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "닫힌 이슈",
+   "now": "53",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "HN·GeekNews 글",
+   "now": "1",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "포크 (누적)",
+   "now": "605",
+   "prev": "—"
+  }
+ ]
+}

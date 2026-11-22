@@ -41,35 +41,48 @@
    "index": 76.1,
    "rank": 10,
    "week": "2026-11-08"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 20.46,
+    "s2": 19.44,
+    "s3": 23.93,
+    "s4": 0.0,
+    "s5": 10.23
+   },
+   "index": 74.06,
+   "rank": 12,
+   "week": "2026-11-14"
   }
  ],
  "insights": [
   {
-   "big": "누적 포크 2,418",
+   "big": "스타 100개당 포크 6.0개",
    "id": "I3",
    "signal": "s2",
-   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "text": "포크 증가가 있는 후보 163개 중 114위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 9명",
+   "big": "PR 작성자 7명",
    "id": "I4",
    "signal": "s3",
-   "text": "8주 첫 주 5명 — 기여하는 사람이 늘고 있습니다.",
+   "text": "9주 첫 주 5명 — 기여하는 사람이 늘고 있습니다.",
    "title": "기여 폭"
   },
   {
-   "big": "언급 점수의 100.0%가 글 하나",
+   "big": "이번 주 언급 0건",
    "id": "I5",
    "signal": "s5",
-   "text": "글 하나가 이번 주 언급 신호를 만들었습니다.",
+   "text": "9주 동안 글 2건 · 14점 — 이번 주는 조용했습니다.",
    "title": "언급"
   },
   {
-   "big": "10위 (처음)",
+   "big": "10위 → 12위",
    "id": "I7",
    "signal": "index",
-   "text": "8주 최고 10위(이번 주), 최저 41위(09-27 주).",
+   "text": "9주 최고 10위(11-08 주), 최저 41위(09-27 주).",
    "title": "순위 이동"
   }
  ],
@@ -79,56 +92,55 @@
   "backfilled": false,
   "category": "MCP 서버·도구",
   "contrib": {
-   "s1": 18.5,
-   "s2": 0.0,
-   "s3": 31.22,
+   "s1": 20.46,
+   "s2": 19.44,
+   "s3": 23.93,
    "s4": 0.0,
-   "s5": 26.38
+   "s5": 10.23
   },
   "full_name": "dream-num/univer",
-  "index": 76.1,
+  "index": 74.06,
   "missing": [
-   "s2",
    "s4"
   ],
   "pct": {
-   "s1": 67.84,
-   "s2": null,
-   "s3": 68.68,
+   "s1": 95.48,
+   "s2": 90.74,
+   "s3": 67.0,
    "s4": null,
-   "s5": 96.73
+   "s5": 47.74
   },
-  "prev_rank": null,
-  "rank": 10,
+  "prev_rank": 10,
+  "rank": 12,
   "raw": {
-   "s1_stars_gain": 2219,
-   "s2_fork_delta": null,
-   "s2_forks": 2418,
-   "s3_closed_issues": 16,
-   "s3_merged_prs": 46,
-   "s3_pr_authors": 9,
+   "s1_stars_gain": 6962,
+   "s2_fork_delta": 420,
+   "s2_forks": 2838,
+   "s3_closed_issues": 13,
+   "s3_merged_prs": 76,
+   "s3_pr_authors": 7,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
-   "s5_gn_points": 13,
-   "s5_gn_topics": 1,
+   "s5_gn_points": 0,
+   "s5_gn_topics": 0,
    "s5_hn_points": 0,
    "s5_hn_stories": 0
   },
   "repo_id": 543101941,
-  "star_rank": 65,
+  "star_rank": 10,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-08"
+  "week": "2026-11-14"
  },
  "mentions": {
   "week": {
-   "gn_points": 13,
-   "gn_topics": 1,
+   "gn_points": 0,
+   "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0
   },
@@ -137,7 +149,7 @@
    "gn_topics": 1,
    "hn_points": 1,
    "hn_stories": 1,
-   "weeks": 8
+   "weeks": 9
   }
  },
  "repo_id": 543101941,
@@ -166,49 +178,55 @@
   {
    "avg": "—",
    "key": "종합 순위",
-   "now": "10위",
-   "prev": "—"
+   "now": "12위",
+   "prev": "10위"
   },
   {
    "avg": "—",
    "key": "지수",
-   "now": "76.1",
-   "prev": "—"
+   "now": "74.1",
+   "prev": "76.1"
   },
   {
    "avg": "—",
    "key": "스타 증가",
-   "now": "2,219",
-   "prev": "—"
+   "now": "6,962",
+   "prev": "2,219"
   },
   {
    "avg": "—",
    "key": "머지 PR",
-   "now": "46",
-   "prev": "—"
+   "now": "76",
+   "prev": "46"
   },
   {
    "avg": "—",
    "key": "PR 작성자",
-   "now": "9",
-   "prev": "—"
+   "now": "7",
+   "prev": "9"
   },
   {
    "avg": "—",
    "key": "닫힌 이슈",
-   "now": "16",
-   "prev": "—"
+   "now": "13",
+   "prev": "16"
   },
   {
    "avg": "—",
    "key": "HN·GeekNews 글",
-   "now": "1",
-   "prev": "—"
+   "now": "0",
+   "prev": "1"
   },
   {
    "avg": "—",
    "key": "포크 (누적)",
-   "now": "2,418",
+   "now": "2,838",
+   "prev": "2,418"
+  },
+  {
+   "avg": "—",
+   "key": "포크 증가",
+   "now": "420",
    "prev": "—"
   }
  ]

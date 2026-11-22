@@ -1,0 +1,50 @@
+{
+ "calls": {
+  "ecosystems": 49,
+  "geeknews": 24,
+  "gh_rest": 257,
+  "gh_search": 632,
+  "hn": 200,
+  "npm": 38,
+  "npm_registry": 38,
+  "pypi": 20,
+  "pypistats": 11
+ },
+ "candidates": 200,
+ "finished_at": "2026-11-22T07:50:53+00:00",
+ "geeknews": "ok",
+ "notes": [
+  "morluto/rea S3: is:pr is:merged merged 2026-11-14 주 1,942건 — Search 상한 1,000건까지만 셌다",
+  "pingdotgg/t3code S3: is:pr is:merged merged 2026-11-14 주 1,643건 — Search 상한 1,000건까지만 셌다; is:issue is:closed closed 2026-11-14 주 1,222건 — Search 상한 1,000건까지만 셌다",
+  "tangency-labs/solidcraft S3: is:pr is:merged merged 2026-11-14 주 1,480건 — Search 상한 1,000건까지만 셌다; is:issue is:closed closed 2026-11-14 주 1,078건 — Search 상한 1,000건까지만 셌다",
+  "anthropics/claude-code S3: is:issue is:closed closed 2026-11-14 주 2,850건 — Search 상한 1,000건까지만 셌다",
+  "openclaw/openclaw S3: is:pr is:merged merged 2026-11-14 주 2,376건 — Search 상한 1,000건까지만 셌다",
+  "awesome-dsh-plugin/awesome-dsh-plugin S3: is:pr is:merged merged 2026-11-14 주 2,089건 — Search 상한 1,000건까지만 셌다"
+ ],
+ "sources": {
+  "s2": {
+   "failed": 0,
+   "ok": 200,
+   "partial": 0
+  },
+  "s3": {
+   "failed": 0,
+   "ok": 194,
+   "partial": 6
+  },
+  "s4": {
+   "failed": 0,
+   "none": 153,
+   "ok": 47,
+   "partial": 0
+  },
+  "s5": {
+   "failed": 0,
+   "ok": 200,
+   "partial": 0
+  }
+ },
+ "started_at": "2026-11-22T07:15:34+00:00",
+ "status": "partial",
+ "week": "2026-11-14"
+}

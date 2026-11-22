@@ -312,6 +312,12 @@
   "packages": [],
   "status": "ok"
  },
+ "1079356098": {
+  "checked": "2026-11-22",
+  "full_name": "tradermonty/claude-trading-skills",
+  "packages": [],
+  "status": "ok"
+ },
  "1079456184": {
   "checked": "2026-11-13",
   "full_name": "K-Dense-AI/scientific-agent-skills",
@@ -553,6 +559,17 @@
   "checked": "2026-11-13",
   "full_name": "wafer-ai/gpu-perf-engineering-resources",
   "packages": [],
+  "status": "ok"
+ },
+ "1133141258": {
+  "checked": "2026-11-22",
+  "full_name": "Tracer-Cloud/opensre",
+  "packages": [
+   [
+    "pypi",
+    "opensre"
+   ]
+  ],
   "status": "ok"
  },
  "1133707766": {
@@ -1464,6 +1481,12 @@
   "packages": [],
   "status": "ok"
  },
+ "1206531299": {
+  "checked": "2026-11-22",
+  "full_name": "heartleo/zlib",
+  "packages": [],
+  "status": "ok"
+ },
  "1207091162": {
   "checked": "2026-11-13",
   "full_name": "yizhiyanhua-ai/fireworks-tech-graph",
@@ -1759,6 +1782,12 @@
   "packages": [],
   "status": "ok"
  },
+ "1229774092": {
+  "checked": "2026-11-22",
+  "full_name": "elementalsouls/Claude-BugHunter",
+  "packages": [],
+  "status": "ok"
+ },
  "1230751102": {
   "checked": "2026-11-13",
   "full_name": "BigPizzaV3/CodexPlusPlus",
@@ -1774,6 +1803,12 @@
  "1232493406": {
   "checked": "2026-11-13",
   "full_name": "PrimeIntellect-ai/prime-agent",
+  "packages": [],
+  "status": "ok"
+ },
+ "1235403234": {
+  "checked": "2026-11-22",
+  "full_name": "nexu-io/openmotion",
   "packages": [],
   "status": "ok"
  },
@@ -2078,6 +2113,17 @@
   "checked": "2026-11-13",
   "full_name": "bilawalsidhu/gods-eye-view",
   "packages": [],
+  "status": "ok"
+ },
+ "1278676884": {
+  "checked": "2026-11-22",
+  "full_name": "NVIDIA/SkillEvaluator",
+  "packages": [
+   [
+    "pypi",
+    "skillevaluator"
+   ]
+  ],
   "status": "ok"
  },
  "1278883735": {
@@ -3042,6 +3088,17 @@
   "packages": [],
   "status": "ok"
  },
+ "1356077516": {
+  "checked": "2026-11-22",
+  "full_name": "kajisho5/ffmpeg-skill",
+  "packages": [
+   [
+    "npm",
+    "ffmpeg-skill"
+   ]
+  ],
+  "status": "ok"
+ },
  "1356159928": {
   "checked": "2026-11-13",
   "full_name": "Albert-Weasker/niubigeo",
@@ -3300,6 +3357,12 @@
  "1385946301": {
   "checked": "2026-11-13",
   "full_name": "Niko1221/Strata",
+  "packages": [],
+  "status": "ok"
+ },
+ "1387586059": {
+  "checked": "2026-11-22",
+  "full_name": "n8n-io/nod",
   "packages": [],
   "status": "ok"
  },
@@ -3591,6 +3654,17 @@
   "packages": [],
   "status": "ok"
  },
+ "1413849053": {
+  "checked": "2026-11-22",
+  "full_name": "helloHub1212/dsh-windows-mcp",
+  "packages": [
+   [
+    "npm",
+    "dsh-windows-mcp"
+   ]
+  ],
+  "status": "ok"
+ },
  "1415214046": {
   "checked": "2026-11-13",
   "full_name": "zhuyansen/new-term-radar",
@@ -3605,6 +3679,12 @@
  "1416442720": {
   "checked": "2026-11-13",
   "full_name": "microsoft/TokenEconomizer",
+  "packages": [],
+  "status": "ok"
+ },
+ "1419708427": {
+  "checked": "2026-11-22",
+  "full_name": "EL4CTEO/blender-skills",
   "packages": [],
   "status": "ok"
  },
@@ -3714,9 +3794,21 @@
   "packages": [],
   "status": "ok"
  },
+ "1434992606": {
+  "checked": "2026-11-22",
+  "full_name": "toyxyz/toyxyz_RGBMocap",
+  "packages": [],
+  "status": "ok"
+ },
  "1435695423": {
   "checked": "2026-11-13",
   "full_name": "anhao/ai-pose-gallery-zh",
+  "packages": [],
+  "status": "ok"
+ },
+ "1437869585": {
+  "checked": "2026-11-22",
+  "full_name": "mdiri-ai/SoduWork",
   "packages": [],
   "status": "ok"
  },
@@ -3756,6 +3848,12 @@
   "packages": [],
   "status": "ok"
  },
+ "1440971520": {
+  "checked": "2026-11-22",
+  "full_name": "Lee-xeo/Claude-Cage",
+  "packages": [],
+  "status": "ok"
+ },
  "1444005452": {
   "checked": "2026-11-16",
   "full_name": "Sandflow-ai/sand3d",
@@ -3777,6 +3875,35 @@
   "checked": "2026-11-16",
   "full_name": "janestreet/agent_skills",
   "packages": [],
+  "status": "ok"
+ },
+ "1453132706": {
+  "checked": "2026-11-22",
+  "full_name": "FrigadeHQ/yogurt",
+  "packages": [],
+  "status": "ok"
+ },
+ "1453517867": {
+  "checked": "2026-11-22",
+  "full_name": "apex-compute/ANR",
+  "packages": [],
+  "status": "ok"
+ },
+ "1455006582": {
+  "checked": "2026-11-22",
+  "full_name": "deepseek-ai/chat-demo",
+  "packages": [],
+  "status": "ok"
+ },
+ "1459971684": {
+  "checked": "2026-11-22",
+  "full_name": "erkamyaman/rust-anything",
+  "packages": [
+   [
+    "npm",
+    "rust-anything"
+   ]
+  ],
   "status": "ok"
  },
  "155220641": {
@@ -3861,6 +3988,12 @@
  "476507964": {
   "checked": "2026-11-13",
   "full_name": "storytold/artcraft",
+  "packages": [],
+  "status": "ok"
+ },
+ "519859998": {
+  "checked": "2026-11-22",
+  "full_name": "toeverything/AFFiNE",
   "packages": [],
   "status": "ok"
  },
@@ -4112,6 +4245,12 @@
  "834369920": {
   "checked": "2026-11-13",
   "full_name": "jingyaogong/minimind",
+  "packages": [],
+  "status": "ok"
+ },
+ "838253246": {
+  "checked": "2026-11-22",
+  "full_name": "microsoft/BitNet",
   "packages": [],
   "status": "ok"
  },

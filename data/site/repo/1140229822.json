@@ -145,21 +145,34 @@
    "index": 33.58,
    "rank": 165,
    "week": "2026-11-08"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 12.06,
+    "s2": 16.14,
+    "s3": 19.2,
+    "s4": 0.0,
+    "s5": 10.23
+   },
+   "index": 57.63,
+   "rank": 65,
+   "week": "2026-11-14"
   }
  ],
  "insights": [
   {
-   "big": "누적 포크 1,747",
+   "big": "스타 100개당 포크 13.9개",
    "id": "I3",
    "signal": "s2",
-   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "text": "포크 증가가 있는 후보 163개 중 28위 — 직접 고쳐 쓰려는 수요가 큰 편입니다.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 3명",
+   "big": "PR 작성자 6명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 10명, 12주 첫 주 3명.",
+   "text": "4주 전 9명, 12주 첫 주 5명.",
    "title": "기여 폭"
   },
   {
@@ -170,10 +183,10 @@
    "title": "언급"
   },
   {
-   "big": "159위 → 165위",
+   "big": "165위 → 65위",
    "id": "I7",
    "signal": "index",
-   "text": "12주 최고 76위(10-11 주), 최저 165위(이번 주).",
+   "text": "12주 최고 65위(이번 주), 최저 165위(11-08 주).",
    "title": "순위 이동"
   }
  ],
@@ -183,34 +196,33 @@
   "backfilled": false,
   "category": "MCP 서버·도구",
   "contrib": {
-   "s1": 1.85,
-   "s2": 0.0,
-   "s3": 19.19,
+   "s1": 12.06,
+   "s2": 16.14,
+   "s3": 19.2,
    "s4": 0.0,
-   "s5": 12.54
+   "s5": 10.23
   },
   "full_name": "cursor/plugins",
-  "index": 33.58,
+  "index": 57.63,
   "missing": [
-   "s2",
    "s4"
   ],
   "pct": {
-   "s1": 6.78,
-   "s2": null,
-   "s3": 42.21,
+   "s1": 56.28,
+   "s2": 75.31,
+   "s3": 53.77,
    "s4": null,
-   "s5": 45.98
+   "s5": 47.74
   },
-  "prev_rank": 159,
-  "rank": 165,
+  "prev_rank": 165,
+  "rank": 65,
   "raw": {
-   "s1_stars_gain": 705,
-   "s2_fork_delta": null,
-   "s2_forks": 1747,
-   "s3_closed_issues": 1,
-   "s3_merged_prs": 17,
-   "s3_pr_authors": 3,
+   "s1_stars_gain": 1716,
+   "s2_fork_delta": 239,
+   "s2_forks": 1986,
+   "s3_closed_issues": 4,
+   "s3_merged_prs": 24,
+   "s3_pr_authors": 6,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -220,14 +232,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1140229822,
-  "star_rank": 186,
+  "star_rank": 88,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-08"
+  "week": "2026-11-14"
  },
  "mentions": {
   "week": {
@@ -248,40 +260,40 @@
  "topics": [],
  "trend": [
   {
-   "avg": "108위",
+   "avg": "138위",
    "key": "종합 순위",
-   "now": "165위",
-   "prev": "159위"
+   "now": "65위",
+   "prev": "165위"
   },
   {
-   "avg": "47.7",
+   "avg": "40.6",
    "key": "지수",
-   "now": "33.6",
-   "prev": "37.5"
+   "now": "57.6",
+   "prev": "33.6"
   },
   {
-   "avg": "1,326",
+   "avg": "1,007",
    "key": "스타 증가",
-   "now": "705",
-   "prev": "803"
+   "now": "1,716",
+   "prev": "705"
   },
   {
-   "avg": "39",
+   "avg": "26",
    "key": "머지 PR",
-   "now": "17",
-   "prev": "8"
+   "now": "24",
+   "prev": "17"
   },
   {
-   "avg": "8",
+   "avg": "6",
    "key": "PR 작성자",
-   "now": "3",
-   "prev": "5"
+   "now": "6",
+   "prev": "3"
   },
   {
-   "avg": "4",
+   "avg": "2",
    "key": "닫힌 이슈",
-   "now": "1",
-   "prev": "5"
+   "now": "4",
+   "prev": "1"
   },
   {
    "avg": "0",
@@ -290,10 +302,16 @@
    "prev": "0"
   },
   {
-   "avg": "—",
+   "avg": "1,723",
    "key": "포크 (누적)",
-   "now": "1,747",
-   "prev": "1,699"
+   "now": "1,986",
+   "prev": "1,747"
+  },
+  {
+   "avg": "—",
+   "key": "포크 증가",
+   "now": "239",
+   "prev": "—"
   }
  ]
 }

@@ -2,6 +2,13 @@
  {
   "backfilled": false,
   "candidates": 200,
+  "issue": 3,
+  "top1": "BaaRai/ARTEX",
+  "week": "2026-11-14"
+ },
+ {
+  "backfilled": false,
+  "candidates": 200,
   "issue": 2,
   "top1": "meta/astryx",
   "week": "2026-11-08"

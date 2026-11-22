@@ -1,6 +1,6 @@
 {
  "category": "코딩 에이전트·IDE",
- "description": "Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.",
+ "description": "Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code). Run any coding agent with your own subscription. Available on desktop, mobile and remote runtime.",
  "full_name": "stablyai/orca",
  "history": [
   {
@@ -184,21 +184,34 @@
    "index": 81.02,
    "rank": 5,
    "week": "2026-11-08"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 20.57,
+    "s2": 19.71,
+    "s3": 34.76,
+    "s4": 0.0,
+    "s5": 10.23
+   },
+   "index": 85.26,
+   "rank": 3,
+   "week": "2026-11-14"
   }
  ],
  "insights": [
   {
-   "big": "누적 포크 7,991",
+   "big": "스타 100개당 포크 6.3개",
    "id": "I3",
    "signal": "s2",
-   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "text": "포크 증가가 있는 후보 163개 중 107위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 32명",
+   "big": "PR 작성자 85명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 13명, 12주 첫 주 15명 — 기여하는 사람이 늘고 있습니다.",
+   "text": "4주 전 29명, 12주 첫 주 24명 — 기여하는 사람이 늘고 있습니다.",
    "title": "기여 폭"
   },
   {
@@ -209,10 +222,10 @@
    "title": "언급"
   },
   {
-   "big": "5위 → 5위",
+   "big": "5위 → 3위",
    "id": "I7",
    "signal": "index",
-   "text": "12주 최고 5위(이번 주), 최저 10위(10-11 주).",
+   "text": "12주 최고 3위(이번 주), 최저 10위(10-11 주).",
    "title": "순위 이동"
   }
  ],
@@ -222,34 +235,33 @@
   "backfilled": false,
   "category": "코딩 에이전트·IDE",
   "contrib": {
-   "s1": 25.77,
-   "s2": 0.0,
-   "s3": 42.71,
+   "s1": 20.57,
+   "s2": 19.71,
+   "s3": 34.76,
    "s4": 0.0,
-   "s5": 12.54
+   "s5": 10.23
   },
   "full_name": "stablyai/orca",
-  "index": 81.02,
+  "index": 85.26,
   "missing": [
-   "s2",
    "s4"
   ],
   "pct": {
-   "s1": 94.47,
-   "s2": null,
-   "s3": 93.97,
+   "s1": 95.98,
+   "s2": 91.98,
+   "s3": 97.32,
    "s4": null,
-   "s5": 45.98
+   "s5": 47.74
   },
   "prev_rank": 5,
-  "rank": 5,
+  "rank": 3,
   "raw": {
-   "s1_stars_gain": 6674,
-   "s2_fork_delta": null,
-   "s2_forks": 7991,
-   "s3_closed_issues": 448,
-   "s3_merged_prs": 984,
-   "s3_pr_authors": 32,
+   "s1_stars_gain": 7000,
+   "s2_fork_delta": 442,
+   "s2_forks": 8433,
+   "s3_closed_issues": 697,
+   "s3_merged_prs": 803,
+   "s3_pr_authors": 85,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -259,14 +271,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1183888342,
-  "star_rank": 12,
+  "star_rank": 9,
   "status": {
    "s2_status": "ok",
-   "s3_status": "partial",
+   "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-08"
+  "week": "2026-11-14"
  },
  "mentions": {
   "week": {
@@ -285,6 +297,7 @@
  },
  "repo_id": 1183888342,
  "topics": [
+  "ade",
   "agent-ide",
   "ai-agents",
   "automation",
@@ -301,47 +314,46 @@
   "orchestration",
   "pi",
   "runtime",
-  "swarm",
   "terminal",
   "worktrees",
   "yc-backed"
  ],
  "trend": [
   {
-   "avg": "6위",
+   "avg": "5위",
    "key": "종합 순위",
-   "now": "5위",
+   "now": "3위",
    "prev": "5위"
   },
   {
-   "avg": "81.0",
+   "avg": "81.4",
    "key": "지수",
-   "now": "81.0",
-   "prev": "81.3"
+   "now": "85.3",
+   "prev": "81.0"
   },
   {
-   "avg": "7,555",
+   "avg": "7,598",
    "key": "스타 증가",
-   "now": "6,674",
-   "prev": "7,107"
+   "now": "7,000",
+   "prev": "6,674"
   },
   {
-   "avg": "999",
+   "avg": "995",
    "key": "머지 PR",
-   "now": "984",
-   "prev": "995"
+   "now": "803",
+   "prev": "984"
   },
   {
-   "avg": "25",
+   "avg": "30",
    "key": "PR 작성자",
-   "now": "32",
-   "prev": "35"
+   "now": "85",
+   "prev": "32"
   },
   {
-   "avg": "591",
+   "avg": "592",
    "key": "닫힌 이슈",
-   "now": "448",
-   "prev": "469"
+   "now": "697",
+   "prev": "448"
   },
   {
    "avg": "0",
@@ -350,10 +362,16 @@
    "prev": "0"
   },
   {
-   "avg": "—",
+   "avg": "7,901",
    "key": "포크 (누적)",
-   "now": "7,991",
-   "prev": "7,811"
+   "now": "8,433",
+   "prev": "7,991"
+  },
+  {
+   "avg": "—",
+   "key": "포크 증가",
+   "now": "442",
+   "prev": "—"
   }
  ]
 }

@@ -28,62 +28,82 @@
    "index": 25.39,
    "rank": 188,
    "week": "2026-10-25"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 1.92,
+    "s2": 0.0,
+    "s3": 5.6,
+    "s4": 0.0,
+    "s5": 13.02
+   },
+   "index": 20.53,
+   "rank": 196,
+   "week": "2026-11-14"
   }
  ],
  "insights": [
   {
+   "big": "누적 포크 1,444",
+   "id": "I3",
+   "signal": "s2",
+   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "title": "포크 비율"
+  },
+  {
    "big": "PR 작성자 0명",
    "id": "I4",
    "signal": "s3",
-   "text": "6주 첫 주 0명.",
+   "text": "9주 첫 주 0명.",
    "title": "기여 폭"
   },
   {
-   "big": "6주 언급 0건",
+   "big": "9주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "188위 (처음)",
+   "big": "196위 (처음)",
    "id": "I7",
    "signal": "index",
-   "text": "6주 최고 175위(09-20 주), 최저 188위(이번 주).",
+   "text": "9주 최고 175위(09-20 주), 최저 196위(이번 주).",
    "title": "순위 이동"
   }
  ],
  "insights_version": 1,
  "language": "Python",
  "latest": {
-  "backfilled": true,
+  "backfilled": false,
   "category": "에이전트 스킬·프롬프트",
   "contrib": {
-   "s1": 6.17,
+   "s1": 1.92,
    "s2": 0.0,
-   "s3": 6.27,
+   "s3": 5.6,
    "s4": 0.0,
-   "s5": 12.95
+   "s5": 13.02
   },
   "full_name": "op7418/Humanizer-zh",
-  "index": 25.39,
+  "index": 20.53,
   "missing": [
    "s2",
    "s4"
   ],
   "pct": {
-   "s1": 22.61,
+   "s1": 7.04,
    "s2": null,
-   "s3": 13.79,
+   "s3": 12.31,
    "s4": null,
-   "s5": 47.49
+   "s5": 47.74
   },
   "prev_rank": null,
-  "rank": 188,
+  "rank": 196,
   "raw": {
-   "s1_stars_gain": 943,
+   "s1_stars_gain": 680,
    "s2_fork_delta": null,
-   "s2_forks": null,
+   "s2_forks": 1444,
    "s3_closed_issues": 0,
    "s3_merged_prs": 0,
    "s3_pr_authors": 0,
@@ -96,14 +116,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1137212306,
-  "star_rank": 155,
+  "star_rank": 186,
   "status": {
-   "s2_status": "none",
+   "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-10-25"
+  "week": "2026-11-14"
  },
  "mentions": {
   "week": {
@@ -117,7 +137,7 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 6
+   "weeks": 9
   }
  },
  "repo_id": 1137212306,
@@ -126,19 +146,19 @@
   {
    "avg": "—",
    "key": "종합 순위",
-   "now": "188위",
+   "now": "196위",
    "prev": "—"
   },
   {
    "avg": "—",
    "key": "지수",
-   "now": "25.4",
+   "now": "20.5",
    "prev": "—"
   },
   {
    "avg": "—",
    "key": "스타 증가",
-   "now": "943",
+   "now": "680",
    "prev": "—"
   },
   {
@@ -163,6 +183,12 @@
    "avg": "—",
    "key": "HN·GeekNews 글",
    "now": "0",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "포크 (누적)",
+   "now": "1,444",
    "prev": "—"
   }
  ]

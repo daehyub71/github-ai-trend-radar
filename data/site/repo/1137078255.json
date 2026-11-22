@@ -145,25 +145,38 @@
    "index": 47.54,
    "rank": 113,
    "week": "2026-11-01"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 2.04,
+    "s2": 0.0,
+    "s3": 19.12,
+    "s4": 19.76,
+    "s5": 8.42
+   },
+   "index": 49.34,
+   "rank": 100,
+   "week": "2026-11-14"
   }
  ],
  "insights": [
   {
-   "big": "스타 1개당 다운로드 170회",
+   "big": "스타 1개당 다운로드 225회",
    "id": "I1",
    "signal": "s4",
-   "text": "패키지가 있는 후보 47개 중 13위.",
+   "text": "패키지가 있는 후보 47개 중 12위.",
    "title": "사용 대비 관심"
   },
   {
-   "big": "4주 평균의 1.30배",
+   "big": "4주 평균의 1.20배",
    "id": "I2",
    "signal": "s4",
-   "text": "12주 첫 주(08-16, 97,324)의 1.75배. 10-25 주에 한 번에 49% 늘었습니다.",
+   "text": "12주 첫 주(08-30, 111,739)의 1.55배. 10-25 주에 한 번에 49% 늘었습니다.",
    "title": "다운로드 추세"
   },
   {
-   "big": "누적 포크 5,165",
+   "big": "누적 포크 5,213",
    "id": "I3",
    "signal": "s2",
    "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
@@ -173,7 +186,7 @@
    "big": "PR 작성자 1명",
    "id": "I4",
    "signal": "s3",
-   "text": "12주 첫 주 3명 — 기여하는 사람이 줄었습니다.",
+   "text": "4주 전 2명, 12주 첫 주 1명.",
    "title": "기여 폭"
   },
   {
@@ -184,7 +197,7 @@
    "title": "언급"
   },
   {
-   "big": "85위 → 113위",
+   "big": "100위 (처음)",
    "id": "I7",
    "signal": "index",
    "text": "12주 최고 31위(09-27 주), 최저 134위(09-20 주).",
@@ -197,35 +210,35 @@
   "backfilled": false,
   "category": "MCP 서버·도구",
   "contrib": {
-   "s1": 3.9,
+   "s1": 2.04,
    "s2": 0.0,
-   "s3": 14.93,
-   "s4": 20.33,
-   "s5": 8.38
+   "s3": 19.12,
+   "s4": 19.76,
+   "s5": 8.42
   },
   "full_name": "colbymchenry/codegraph",
-  "index": 47.54,
+  "index": 49.34,
   "missing": [
    "s2"
   ],
   "pct": {
-   "s1": 22.11,
+   "s1": 11.56,
    "s2": null,
-   "s3": 50.75,
-   "s4": 57.61,
-   "s5": 47.49
+   "s3": 64.99,
+   "s4": 55.98,
+   "s5": 47.74
   },
-  "prev_rank": 85,
-  "rank": 113,
+  "prev_rank": null,
+  "rank": 100,
   "raw": {
-   "s1_stars_gain": 1004,
+   "s1_stars_gain": 772,
    "s2_fork_delta": null,
-   "s2_forks": 5165,
-   "s3_closed_issues": 7,
-   "s3_merged_prs": 36,
+   "s2_forks": 5213,
+   "s3_closed_issues": 85,
+   "s3_merged_prs": 95,
    "s3_pr_authors": 1,
    "s4_dependents": 0,
-   "s4_downloads": 170631,
+   "s4_downloads": 173431,
    "s4_packages": "npm:@colbymchenry/codegraph",
    "s5_gn_points": 0,
    "s5_gn_topics": 0,
@@ -233,14 +246,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1137078255,
-  "star_rank": 156,
+  "star_rank": 177,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "ok",
    "s5_status": "ok"
   },
-  "week": "2026-11-01"
+  "week": "2026-11-14"
  },
  "mentions": {
   "week": {
@@ -261,57 +274,57 @@
  "topics": [],
  "trend": [
   {
-   "avg": "80위",
+   "avg": "91위",
    "key": "종합 순위",
-   "now": "113위",
-   "prev": "85위"
+   "now": "100위",
+   "prev": "—"
   },
   {
-   "avg": "54.3",
+   "avg": "52.0",
    "key": "지수",
-   "now": "47.5",
-   "prev": "54.1"
+   "now": "49.3",
+   "prev": "—"
   },
   {
-   "avg": "942",
+   "avg": "962",
    "key": "스타 증가",
-   "now": "1,004",
-   "prev": "923"
+   "now": "772",
+   "prev": "—"
   },
   {
-   "avg": "131,609",
+   "avg": "144,616",
    "key": "주간 다운로드",
-   "now": "170,631",
-   "prev": "157,669"
+   "now": "173,431",
+   "prev": "—"
   },
   {
-   "avg": "171",
+   "avg": "126",
    "key": "머지 PR",
-   "now": "36",
-   "prev": "127"
+   "now": "95",
+   "prev": "—"
   },
   {
-   "avg": "2",
+   "avg": "1",
    "key": "PR 작성자",
    "now": "1",
-   "prev": "1"
+   "prev": "—"
   },
   {
-   "avg": "58",
+   "avg": "41",
    "key": "닫힌 이슈",
-   "now": "7",
-   "prev": "37"
+   "now": "85",
+   "prev": "—"
   },
   {
    "avg": "0",
    "key": "HN·GeekNews 글",
    "now": "0",
-   "prev": "0"
+   "prev": "—"
   },
   {
    "avg": "—",
    "key": "포크 (누적)",
-   "now": "5,165",
+   "now": "5,213",
    "prev": "—"
   }
  ]
