@@ -9,13 +9,13 @@
 | M0 기반·실측 | ██████████ | 100% | 10/10 | ✅ 2026-11-13 |
 | M1 수집기 | ██████████ | 100% | 8/8 | ✅ 2026-11-13 |
 | M2 지수·소급 | ██████████ | 100% | 9/9 | ✅ 2026-11-14 (사전 위임 → 사용자 확인 11-14) |
-| M3 주간 자동 실행 | ██████░░░░ | 62% | 5/8 | 🔄 11-16 손 실행 · D26 star-trend 신호 코드 ✅ — 토큰 등록(사용자) · 11-23 확인 · **T3-9 주 정의 토~금(D31) 진행 중** |
+| M3 주간 자동 실행 | ████████░░ | 75% | 6/8 | 🔄 11-16 손 실행 · D26 star-trend 신호 코드 ✅ — 토큰 등록(사용자) · 11-23 확인 · **T3-9 주 정의 토~금(D31) ✅ 11-22 — 크론 커밋은 11-22 손 실행 뒤 push** |
 | M4 사이트 | ██████████ | 100% | 7/7 | ✅ 2026-11-14 (시안 사전 위임 → 사용자 확인 11-14) |
 | M5 블로그·Notion | █████████░ | 89% | 8/9 | 🔄 사용자 검토 대기 |
 | M6 운영 관찰 | ░░░░░░░░░░ | 0% | 0/3 | 🔜 |
 | M7 저장소 해설 | ██████████ | 100% | 11/11 | ✅ 2026-11-14 |
 | M8 글 그림 | █████████░ | 94% | 16/17 | 🔄 T8-9 — 2회 그림 Notion 반영 ✅ · CI 그림 단계 고침, 다음 실행 확인 · 사용자 검토 |
-| **전체** | █████████░ | **90%** | **74/82** | |
+| **전체** | █████████░ | **91%** | **75/82** | |
 
 ---
 
@@ -65,7 +65,7 @@
 - [ ] T3-6 첫 예약 실행 성공 확인 — 2026-11-16 사용자 요청으로 cron 을 월 05:00 UTC(14:00 KST)로 바꾸고 11-08 주는 손으로 실행. 첫 예약 실행은 11-23
 - [ ] T3-7 **끝나면 바로 시작(D26)** — 코드 ✅ 2026-11-16: star-trend 워크플로 맨 끝 신호 단계(star-trend 결정 70) · `weekly --check-input` 이미 끝낸 주 종료 코드 5 · 뒤 단계 `env.GO` · 체크아웃 `ref: main` · 대기 5분 × 24. 테스트 먼저 (`test_cli_weekly_check_input_reports_week_already_done` · `test_weekly_waits_in_short_steps_and_skips_a_week_already_done`). 남은 것: ① 사용자 — 세분화 토큰(이 저장소 하나 · Actions 읽기·쓰기) → star-trend Secret `RADAR_DISPATCH_TOKEN` ② 11-23 신호로 시작했는지 · 14:00 예약 실행이 건너뛰었는지 확인
 - [ ] T3-8 **로컬 맥이 실행, 예약은 대비(D30)** — 코드 ✅ 2026-11-18: 크론 `0 8 * * 1`(17:00 KST). 테스트 `test_weekly_schedule_is_a_fallback_at_17_kst` 먼저. 로컬 점검(계약 · 입력 확인 · 예상 호출 수) 통과. 남은 것: ① 11-23 로컬 첫 실행 확인 ② 같은 날 17:00 예약 실행이 건너뛰는지(종료 코드 5) 확인 ③ 두세 주 뒤 예약 끄기 — **D31(11-22)로 일요일**: 로컬은 star-trend 일 07:00 KST 실행에 이어서, 예약은 일 08:00 UTC(17:00 KST). 첫 확인은 11-29(일)
-- [~] T3-9 **주 정의 토~금(D31, star-trend 결정 72, 2026-11-22 사용자)** — **①~⑥ · ⑧ ✅ 2026-11-22**: 테스트 22개 먼저(weeks 10 · 입력 계약 1 · CLI 1 · pipeline 1 · insights 2 · charts_data 1 · 수집기 3 · hn 근거 창 1 · 글 기간 1 · 웹 1) → pytest 247 · ruff · mypy · 웹 test(43)/lint 통과 · `contract` 통과(최신 11-08) · 오늘(11-22 UTC) 대상 주 11-14 · 지난주 11-08 — `weekly --check-input` 은 star-trend 11-14 주를 기다린다(종료 코드 4, 정상). `target_week` 은 그 주가 오늘 전에 끝났을 때만 고른다(전환점 당일 11-14 → 11-01 그대로). 글 기간 줄은 「하루 경계는 UTC 0시(KST 오전 9시)」. 남은 것: ⑦ 크론(별도 커밋) · 2026-11-14 주부터 토~금(이름은 시작 토요일), 11-08 주까지는 일~토 그대로(11-14 하루 겹침), 옛 주 파일은 그대로. 할 일: ① SPEC D31 · §4 · F1 · D6, PLAN ② `core/weeks.py` 전환점 — `week_start` · `previous_week` · `weeks_ago` · `weeks_between` · `weeks_back` · `target_week` · `contains` · `parse_week` 검증 ③ `timedelta(weeks=…)` 산술 교체 — pipeline(지난주 TOP · 포크), insights(창 · I2 · I4 · I7 · 동향 표), charts_data(4주 전), evidence/hn(근거 창) ④ 수집기(PR·이슈 · 다운로드 · HN · GeekNews)는 `contains` 로 주에 넣기 ⑤ CLI 도움말 ⑥ star-trend 주 이름 목록(`available_weeks`)과 맞물림 · 전환 주의 지난주 11-08 테스트 ⑦ 대비 크론 `0 8 * * 0`(일 08:00 UTC = 17:00 KST) — **별도 커밋, push 는 사용자가 손 실행 뒤** ⑧ 테스트 먼저 · pytest · ruff · mypy · contract
+- [x] T3-9 **주 정의 토~금(D31, star-trend 결정 72, 2026-11-22 사용자)** — **✅ 2026-11-22** · ⑦ 크론 `0 8 * * 0`(일 08:00 UTC = 17:00 KST)은 별도 커밋 — 11-22 손 실행이 끝난 뒤 push, 테스트 `test_weekly_schedule_is_a_fallback_at_17_kst` 먼저 · **①~⑥ · ⑧**: 테스트 22개 먼저(weeks 10 · 입력 계약 1 · CLI 1 · pipeline 1 · insights 2 · charts_data 1 · 수집기 3 · hn 근거 창 1 · 글 기간 1 · 웹 1) → pytest 247 · ruff · mypy · 웹 test(43)/lint 통과 · `contract` 통과(최신 11-08) · 오늘(11-22 UTC) 대상 주 11-14 · 지난주 11-08 — `weekly --check-input` 은 star-trend 11-14 주를 기다린다(종료 코드 4, 정상). `target_week` 은 그 주가 오늘 전에 끝났을 때만 고른다(전환점 당일 11-14 → 11-01 그대로). 글 기간 줄은 「하루 경계는 UTC 0시(KST 오전 9시)」 · 2026-11-14 주부터 토~금(이름은 시작 토요일), 11-08 주까지는 일~토 그대로(11-14 하루 겹침), 옛 주 파일은 그대로. 할 일: ① SPEC D31 · §4 · F1 · D6, PLAN ② `core/weeks.py` 전환점 — `week_start` · `previous_week` · `weeks_ago` · `weeks_between` · `weeks_back` · `target_week` · `contains` · `parse_week` 검증 ③ `timedelta(weeks=…)` 산술 교체 — pipeline(지난주 TOP · 포크), insights(창 · I2 · I4 · I7 · 동향 표), charts_data(4주 전), evidence/hn(근거 창) ④ 수집기(PR·이슈 · 다운로드 · HN · GeekNews)는 `contains` 로 주에 넣기 ⑤ CLI 도움말 ⑥ star-trend 주 이름 목록(`available_weeks`)과 맞물림 · 전환 주의 지난주 11-08 테스트 ⑦ 대비 크론 `0 8 * * 0`(일 08:00 UTC = 17:00 KST) — **별도 커밋, push 는 사용자가 손 실행 뒤** ⑧ 테스트 먼저 · pytest · ruff · mypy · contract
 
 ## M4 사이트
 
