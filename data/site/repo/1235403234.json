@@ -15,35 +15,48 @@
    "index": 67.44,
    "rank": 32,
    "week": "2026-11-14"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 16.93,
+    "s2": 15.58,
+    "s3": 20.27,
+    "s4": 0.0,
+    "s5": 10.5
+   },
+   "index": 63.28,
+   "rank": 42,
+   "week": "2026-11-21"
   }
  ],
  "insights": [
   {
-   "big": "누적 포크 1,452",
+   "big": "스타 100개당 포크 9.9개",
    "id": "I3",
    "signal": "s2",
-   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "text": "포크 증가가 있는 후보 166개 중 85위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 17명",
+   "big": "PR 작성자 13명",
    "id": "I4",
    "signal": "s3",
    "text": "",
    "title": "기여 폭"
   },
   {
-   "big": "1주 언급 0건",
+   "big": "2주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "32위 (처음)",
+   "big": "32위 → 42위",
    "id": "I7",
    "signal": "index",
-   "text": "",
+   "text": "2주 최고 32위(11-14 주), 최저 42위(이번 주).",
    "title": "순위 이동"
   }
  ],
@@ -53,34 +66,33 @@
   "backfilled": false,
   "category": "AI 앱·서비스",
   "contrib": {
-   "s1": 24.53,
-   "s2": 0.0,
-   "s3": 29.88,
+   "s1": 16.93,
+   "s2": 15.58,
+   "s3": 20.27,
    "s4": 0.0,
-   "s5": 13.02
+   "s5": 10.5
   },
   "full_name": "nexu-io/openmotion",
-  "index": 67.44,
+  "index": 63.28,
   "missing": [
-   "s2",
    "s4"
   ],
   "pct": {
-   "s1": 89.95,
-   "s2": null,
-   "s3": 65.75,
+   "s1": 79.0,
+   "s2": 72.73,
+   "s3": 56.75,
    "s4": null,
-   "s5": 47.74
+   "s5": 49.0
   },
-  "prev_rank": null,
-  "rank": 32,
+  "prev_rank": 32,
+  "rank": 42,
   "raw": {
-   "s1_stars_gain": 4401,
-   "s2_fork_delta": null,
-   "s2_forks": 1452,
-   "s3_closed_issues": 1,
-   "s3_merged_prs": 193,
-   "s3_pr_authors": 17,
+   "s1_stars_gain": 2813,
+   "s2_fork_delta": 278,
+   "s2_forks": 1730,
+   "s3_closed_issues": 0,
+   "s3_merged_prs": 96,
+   "s3_pr_authors": 13,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -90,14 +102,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1235403234,
-  "star_rank": 21,
+  "star_rank": 43,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-14"
+  "week": "2026-11-21"
  },
  "mentions": {
   "week": {
@@ -111,7 +123,7 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 1
+   "weeks": 2
   }
  },
  "repo_id": 1235403234,
@@ -141,49 +153,55 @@
   {
    "avg": "—",
    "key": "종합 순위",
-   "now": "32위",
-   "prev": "—"
+   "now": "42위",
+   "prev": "32위"
   },
   {
    "avg": "—",
    "key": "지수",
-   "now": "67.4",
-   "prev": "—"
+   "now": "63.3",
+   "prev": "67.4"
   },
   {
    "avg": "—",
    "key": "스타 증가",
-   "now": "4,401",
-   "prev": "—"
+   "now": "2,813",
+   "prev": "4,401"
   },
   {
    "avg": "—",
    "key": "머지 PR",
-   "now": "193",
-   "prev": "—"
+   "now": "96",
+   "prev": "193"
   },
   {
    "avg": "—",
    "key": "PR 작성자",
-   "now": "17",
-   "prev": "—"
+   "now": "13",
+   "prev": "17"
   },
   {
    "avg": "—",
    "key": "닫힌 이슈",
-   "now": "1",
-   "prev": "—"
+   "now": "0",
+   "prev": "1"
   },
   {
    "avg": "—",
    "key": "HN·GeekNews 글",
    "now": "0",
-   "prev": "—"
+   "prev": "0"
   },
   {
    "avg": "—",
    "key": "포크 (누적)",
-   "now": "1,452",
+   "now": "1,730",
+   "prev": "1,452"
+  },
+  {
+   "avg": "—",
+   "key": "포크 증가",
+   "now": "278",
    "prev": "—"
   }
  ]

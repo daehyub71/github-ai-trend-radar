@@ -1,0 +1,488 @@
+{
+ "angles": {
+  "A": {
+   "items": [
+    {
+     "evidence": {
+      "s1": 12.75,
+      "use": 82.02,
+      "use_basis": "s3·s4"
+     },
+     "full_name": "openclaw/openclaw",
+     "repo_id": 1103012935
+    },
+    {
+     "evidence": {
+      "s1": 24.0,
+      "use": 85.27,
+      "use_basis": "s3·s4"
+     },
+     "full_name": "n8n-io/n8n",
+     "repo_id": 193215554
+    }
+   ],
+   "status": "ok"
+  },
+  "B": {
+   "items": [
+    {
+     "evidence": {
+      "s1": 91.0,
+      "s5": 49.0,
+      "use": 13.58
+     },
+     "full_name": "XinaTian/MROffice",
+     "repo_id": 1453006141
+    },
+    {
+     "evidence": {
+      "s1": 25.5,
+      "s5": 100.0,
+      "use": 26.75
+     },
+     "full_name": "openai/math",
+     "repo_id": 1407950271
+    }
+   ],
+   "status": "ok"
+  },
+  "C": {
+   "items": [],
+   "status": "ok"
+  },
+  "D": {
+   "items": [
+    {
+     "evidence": {
+      "attention_share": [
+       55.8,
+       31.8
+      ],
+      "use_share": [
+       44.2,
+       68.2
+      ]
+     },
+     "full_name": "ruvnet/RuView",
+     "repo_id": 997737944
+    }
+   ],
+   "status": "ok"
+  }
+ },
+ "backfilled": false,
+ "by_signal": {
+  "s1": [
+   {
+    "full_name": "pingdotgg/t3code",
+    "pct": 100.0,
+    "repo_id": 1153130349
+   },
+   {
+    "full_name": "stablyai/orca",
+    "pct": 99.5,
+    "repo_id": 1183888342
+   },
+   {
+    "full_name": "elementalsouls/Claude-BugHunter",
+    "pct": 99.0,
+    "repo_id": 1229774092
+   },
+   {
+    "full_name": "morluto/rea",
+    "pct": 98.5,
+    "repo_id": 1209966933
+   },
+   {
+    "full_name": "BaaRai/ARTEX",
+    "pct": 98.0,
+    "repo_id": 1410961834
+   }
+  ],
+  "s2": [
+   {
+    "full_name": "BaaRai/ARTEX",
+    "pct": 100.0,
+    "repo_id": 1410961834
+   },
+   {
+    "full_name": "pingdotgg/t3code",
+    "pct": 99.39,
+    "repo_id": 1153130349
+   },
+   {
+    "full_name": "morluto/rea",
+    "pct": 98.79,
+    "repo_id": 1209966933
+   },
+   {
+    "full_name": "elementalsouls/Claude-BugHunter",
+    "pct": 98.18,
+    "repo_id": 1229774092
+   },
+   {
+    "full_name": "ZhuLinsen/daily_stock_analysis",
+    "pct": 97.58,
+    "repo_id": 1131513930
+   }
+  ],
+  "s3": [
+   {
+    "full_name": "pingdotgg/t3code",
+    "pct": 99.5,
+    "repo_id": 1153130349
+   },
+   {
+    "full_name": "tangency-labs/solidcraft",
+    "pct": 99.42,
+    "repo_id": 1409246014
+   },
+   {
+    "full_name": "stablyai/orca",
+    "pct": 97.83,
+    "repo_id": 1183888342
+   },
+   {
+    "full_name": "NousResearch/hermes-agent",
+    "pct": 96.83,
+    "repo_id": 1024554267
+   },
+   {
+    "full_name": "openclaw/openclaw",
+    "pct": 96.08,
+    "repo_id": 1103012935
+   }
+  ],
+  "s4": [
+   {
+    "full_name": "remotion-dev/remotion",
+    "pct": 96.15,
+    "repo_id": 274495425
+   },
+   {
+    "full_name": "vercel-labs/skills",
+    "pct": 94.87,
+    "repo_id": 1134543109
+   },
+   {
+    "full_name": "n8n-io/n8n",
+    "pct": 78.21,
+    "repo_id": 193215554
+   },
+   {
+    "full_name": "anthropics/claude-code",
+    "pct": 73.08,
+    "repo_id": 937253475
+   },
+   {
+    "full_name": "microsoft/markitdown",
+    "pct": 71.79,
+    "repo_id": 888092115
+   }
+  ],
+  "s5": [
+   {
+    "full_name": "openai/math",
+    "pct": 100.0,
+    "repo_id": 1407950271
+   },
+   {
+    "full_name": "pingdotgg/t3code",
+    "pct": 99.25,
+    "repo_id": 1153130349
+   },
+   {
+    "full_name": "ersinkoc/phonebox",
+    "pct": 99.0,
+    "repo_id": 1449548089
+   },
+   {
+    "full_name": "wangzan101/Mika",
+    "pct": 98.75,
+    "repo_id": 1438540053
+   },
+   {
+    "full_name": "stablyai/orca",
+    "pct": 49.0,
+    "repo_id": 1183888342
+   }
+  ]
+ },
+ "issue": 4,
+ "stats": {
+  "candidates": 201,
+  "star_top_in_index_top": 4,
+  "with_packages": 40
+ },
+ "top10": [
+  {
+   "category": "코딩 에이전트·IDE",
+   "contrib": {
+    "s1": 21.43,
+    "s2": 21.3,
+    "s3": 35.54,
+    "s4": 0.0,
+    "s5": 21.27
+   },
+   "full_name": "pingdotgg/t3code",
+   "index": 99.53,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 100.0,
+    "s2": 99.39,
+    "s3": 99.5,
+    "s4": null,
+    "s5": 99.25
+   },
+   "prev_rank": 2,
+   "rank": 1,
+   "repo_id": 1153130349,
+   "star_rank": 1
+  },
+  {
+   "category": "AI 앱·서비스",
+   "contrib": {
+    "s1": 23.32,
+    "s2": 0.0,
+    "s3": 41.06,
+    "s4": 0.0,
+    "s5": 27.0
+   },
+   "full_name": "ersinkoc/phonebox",
+   "index": 91.38,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 85.5,
+    "s2": null,
+    "s3": 90.33,
+    "s4": null,
+    "s5": 99.0
+   },
+   "prev_rank": null,
+   "rank": 2,
+   "repo_id": 1449548089,
+   "star_rank": 30
+  },
+  {
+   "category": "코딩 에이전트·IDE",
+   "contrib": {
+    "s1": 21.32,
+    "s2": 20.65,
+    "s3": 34.94,
+    "s4": 0.0,
+    "s5": 10.5
+   },
+   "full_name": "stablyai/orca",
+   "index": 87.41,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 99.5,
+    "s2": 96.36,
+    "s3": 97.83,
+    "s4": null,
+    "s5": 49.0
+   },
+   "prev_rank": 3,
+   "rank": 3,
+   "repo_id": 1183888342,
+   "star_rank": 2
+  },
+  {
+   "category": "에이전트 프레임워크",
+   "contrib": {
+    "s1": 21.0,
+    "s2": 21.43,
+    "s3": 29.7,
+    "s4": 0.0,
+    "s5": 10.5
+   },
+   "full_name": "BaaRai/ARTEX",
+   "index": 82.63,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 98.0,
+    "s2": 100.0,
+    "s3": 83.17,
+    "s4": null,
+    "s5": 49.0
+   },
+   "prev_rank": 1,
+   "rank": 4,
+   "repo_id": 1410961834,
+   "star_rank": 5
+  },
+  {
+   "category": "코딩 에이전트·IDE",
+   "contrib": {
+    "s1": 20.25,
+    "s2": 20.78,
+    "s3": 29.29,
+    "s4": 0.0,
+    "s5": 10.5
+   },
+   "full_name": "storytold/craft-anything",
+   "index": 80.81,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 94.5,
+    "s2": 96.97,
+    "s3": 82.0,
+    "s4": null,
+    "s5": 49.0
+   },
+   "prev_rank": 4,
+   "rank": 5,
+   "repo_id": 1440956372,
+   "star_rank": 12
+  },
+  {
+   "category": "AI 앱·서비스",
+   "contrib": {
+    "s1": 13.93,
+    "s2": 20.52,
+    "s3": 34.58,
+    "s4": 0.0,
+    "s5": 10.5
+   },
+   "full_name": "NousResearch/hermes-agent",
+   "index": 79.53,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 65.0,
+    "s2": 95.76,
+    "s3": 96.83,
+    "s4": null,
+    "s5": 49.0
+   },
+   "prev_rank": 5,
+   "rank": 6,
+   "repo_id": 1024554267,
+   "star_rank": 71
+  },
+  {
+   "category": "MCP 서버·도구",
+   "contrib": {
+    "s1": 14.78,
+    "s2": 14.82,
+    "s3": 23.75,
+    "s4": 17.69,
+    "s5": 7.35
+   },
+   "full_name": "morluto/rea",
+   "index": 78.39,
+   "missing": [],
+   "pct": {
+    "s1": 98.5,
+    "s2": 98.79,
+    "s3": 95.0,
+    "s4": 58.97,
+    "s5": 49.0
+   },
+   "prev_rank": 6,
+   "rank": 7,
+   "repo_id": 1209966933,
+   "star_rank": 4
+  },
+  {
+   "category": "RAG·검색",
+   "contrib": {
+    "s1": 23.05,
+    "s2": 0.0,
+    "s3": 41.86,
+    "s4": 0.0,
+    "s5": 13.36
+   },
+   "full_name": "xerj-org/xerj",
+   "index": 78.27,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 84.5,
+    "s2": null,
+    "s3": 92.08,
+    "s4": null,
+    "s5": 49.0
+   },
+   "prev_rank": null,
+   "rank": 8,
+   "repo_id": 1284653133,
+   "star_rank": 32
+  },
+  {
+   "category": "에이전트 프레임워크",
+   "contrib": {
+    "s1": 17.04,
+    "s2": 17.53,
+    "s3": 32.68,
+    "s4": 0.0,
+    "s5": 10.5
+   },
+   "full_name": "mdiri-ai/SoduWork",
+   "index": 77.75,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 79.5,
+    "s2": 81.82,
+    "s3": 91.5,
+    "s4": null,
+    "s5": 49.0
+   },
+   "prev_rank": 7,
+   "rank": 9,
+   "repo_id": 1437869585,
+   "star_rank": 42
+  },
+  {
+   "category": "멀티모달(이미지·음성·영상)",
+   "contrib": {
+    "s1": 18.96,
+    "s2": 19.22,
+    "s3": 28.3,
+    "s4": 0.0,
+    "s5": 10.5
+   },
+   "full_name": "debpalash/VoiceStudio",
+   "index": 76.99,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 88.5,
+    "s2": 89.7,
+    "s3": 79.25,
+    "s4": null,
+    "s5": 49.0
+   },
+   "prev_rank": 9,
+   "rank": 10,
+   "repo_id": 1206390571,
+   "star_rank": 24
+  }
+ ],
+ "week": "2026-11-21",
+ "weights": {
+  "s1": 15,
+  "s2": 15,
+  "s3": 25,
+  "s4": 30,
+  "s5": 15
+ },
+ "weights_version": 1
+}

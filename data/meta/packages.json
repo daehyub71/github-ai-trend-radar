@@ -247,6 +247,12 @@
   "packages": [],
   "status": "ok"
  },
+ "1063641074": {
+  "checked": "2026-11-29",
+  "full_name": "a2ui-project/a2ui",
+  "packages": [],
+  "status": "ok"
+ },
  "1065059442": {
   "checked": "2026-11-13",
   "full_name": "KeygraphHQ/shannon",
@@ -402,6 +408,12 @@
  "1104332987": {
   "checked": "2026-11-13",
   "full_name": "666ghj/MiroFish",
+  "packages": [],
+  "status": "ok"
+ },
+ "1104535633": {
+  "checked": "2026-11-29",
+  "full_name": "lbjlaq/Antigravity-Manager",
   "packages": [],
   "status": "ok"
  },
@@ -673,6 +685,12 @@
  "1138946494": {
   "checked": "2026-11-13",
   "full_name": "irinabuht12-oss/marketing-skills",
+  "packages": [],
+  "status": "ok"
+ },
+ "1139727427": {
+  "checked": "2026-11-29",
+  "full_name": "rustrak/rustrak",
   "packages": [],
   "status": "ok"
  },
@@ -1900,6 +1918,12 @@
   "packages": [],
   "status": "ok"
  },
+ "1248716248": {
+  "checked": "2026-11-29",
+  "full_name": "antigravity-cn-community/Antigravity-Chinese-Localization",
+  "packages": [],
+  "status": "ok"
+ },
  "1248769131": {
   "checked": "2026-11-13",
   "full_name": "luolangaga/tubatools",
@@ -1927,6 +1951,12 @@
  "1251775733": {
   "checked": "2026-11-13",
   "full_name": "helloianneo/ian-xiaohei-illustrations",
+  "packages": [],
+  "status": "ok"
+ },
+ "1253114461": {
+  "checked": "2026-11-29",
+  "full_name": "qqxpee/antigravity2-cn",
   "packages": [],
   "status": "ok"
  },
@@ -1984,6 +2014,12 @@
  "1260962896": {
   "checked": "2026-11-13",
   "full_name": "tigerless-labs/cost-xray",
+  "packages": [],
+  "status": "ok"
+ },
+ "1261204838": {
+  "checked": "2026-11-29",
+  "full_name": "mjmirza/app-store-compliance",
   "packages": [],
   "status": "ok"
  },
@@ -2649,6 +2685,12 @@
   "packages": [],
   "status": "ok"
  },
+ "1330417082": {
+  "checked": "2026-11-29",
+  "full_name": "WhiteTowerAI/ohmygame",
+  "packages": [],
+  "status": "ok"
+ },
  "1330702515": {
   "checked": "2026-11-13",
   "full_name": "vercel-labs/fx",
@@ -2825,6 +2867,12 @@
  "1334897143": {
   "checked": "2026-11-13",
   "full_name": "EvoMap/AutoResearch",
+  "packages": [],
+  "status": "ok"
+ },
+ "1334904197": {
+  "checked": "2026-11-29",
+  "full_name": "lixiaoxiao9888-create/manju-laoli-skill",
   "packages": [],
   "status": "ok"
  },
@@ -3747,6 +3795,12 @@
   "packages": [],
   "status": "ok"
  },
+ "1424671157": {
+  "checked": "2026-11-29",
+  "full_name": "shinyobjectz/raea",
+  "packages": [],
+  "status": "ok"
+ },
  "1426240325": {
   "checked": "2026-11-13",
   "full_name": "JoasASantos/REA-Prompts",
@@ -3854,6 +3908,12 @@
   "packages": [],
   "status": "ok"
  },
+ "1441526188": {
+  "checked": "2026-11-29",
+  "full_name": "mromidev/claude-animated-shorts",
+  "packages": [],
+  "status": "ok"
+ },
  "1444005452": {
   "checked": "2026-11-16",
   "full_name": "Sandflow-ai/sand3d",
@@ -3877,6 +3937,24 @@
   "packages": [],
   "status": "ok"
  },
+ "1449548089": {
+  "checked": "2026-11-29",
+  "full_name": "ersinkoc/phonebox",
+  "packages": [],
+  "status": "ok"
+ },
+ "1452175380": {
+  "checked": "2026-11-29",
+  "full_name": "simplexai-labs/linger",
+  "packages": [],
+  "status": "ok"
+ },
+ "1453006141": {
+  "checked": "2026-11-29",
+  "full_name": "XinaTian/MROffice",
+  "packages": [],
+  "status": "ok"
+ },
  "1453132706": {
   "checked": "2026-11-22",
   "full_name": "FrigadeHQ/yogurt",
@@ -3895,6 +3973,12 @@
   "packages": [],
   "status": "ok"
  },
+ "1455066549": {
+  "checked": "2026-11-29",
+  "full_name": "ZiChuanLan/freebie-radar",
+  "packages": [],
+  "status": "ok"
+ },
  "1459971684": {
   "checked": "2026-11-22",
   "full_name": "erkamyaman/rust-anything",
@@ -3904,6 +3988,18 @@
     "rust-anything"
    ]
   ],
+  "status": "ok"
+ },
+ "1460417668": {
+  "checked": "2026-11-29",
+  "full_name": "sybil-solutions/inference-optimisation-skill",
+  "packages": [],
+  "status": "ok"
+ },
+ "1463963309": {
+  "checked": "2026-11-29",
+  "full_name": "iamajmeena/neonclipping",
+  "packages": [],
   "status": "ok"
  },
  "155220641": {

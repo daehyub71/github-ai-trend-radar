@@ -41,35 +41,48 @@
    "index": 54.99,
    "rank": 77,
    "week": "2026-11-14"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 13.71,
+    "s2": 8.18,
+    "s3": 20.24,
+    "s4": 0.0,
+    "s5": 10.5
+   },
+   "index": 52.63,
+   "rank": 87,
+   "week": "2026-11-21"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 4.4개",
+   "big": "스타 100개당 포크 7.2개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 163개 중 140위.",
+   "text": "포크 증가가 있는 후보 166개 중 129위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 4명",
+   "big": "PR 작성자 5명",
    "id": "I4",
    "signal": "s3",
    "text": "",
    "title": "기여 폭"
   },
   {
-   "big": "3주 HN 2건 · 2점",
+   "big": "4주 HN 2건 · 2점",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "4위 → 77위",
+   "big": "77위 → 87위",
    "id": "I7",
    "signal": "index",
-   "text": "3주 최고 4위(11-08 주), 최저 77위(이번 주).",
+   "text": "4주 최고 4위(11-08 주), 최저 87위(이번 주).",
    "title": "순위 이동"
   }
  ],
@@ -79,33 +92,33 @@
   "backfilled": false,
   "category": "에이전트 스킬·프롬프트",
   "contrib": {
-   "s1": 16.69,
-   "s2": 10.12,
-   "s3": 17.95,
+   "s1": 13.71,
+   "s2": 8.18,
+   "s3": 20.24,
    "s4": 0.0,
-   "s5": 10.23
+   "s5": 10.5
   },
   "full_name": "google/elephant-goldfish-model",
-  "index": 54.99,
+  "index": 52.63,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 77.89,
-   "s2": 47.22,
-   "s3": 50.25,
+   "s1": 64.0,
+   "s2": 38.18,
+   "s3": 56.67,
    "s4": null,
-   "s5": 47.74
+   "s5": 49.0
   },
-  "prev_rank": 4,
-  "rank": 77,
+  "prev_rank": 77,
+  "rank": 87,
   "raw": {
-   "s1_stars_gain": 3036,
-   "s2_fork_delta": 135,
-   "s2_forks": 1617,
-   "s3_closed_issues": 8,
-   "s3_merged_prs": 9,
-   "s3_pr_authors": 4,
+   "s1_stars_gain": 1736,
+   "s2_fork_delta": 125,
+   "s2_forks": 1742,
+   "s3_closed_issues": 13,
+   "s3_merged_prs": 13,
+   "s3_pr_authors": 5,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -115,14 +128,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1368596582,
-  "star_rank": 45,
+  "star_rank": 73,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-14"
+  "week": "2026-11-21"
  },
  "mentions": {
   "week": {
@@ -136,7 +149,7 @@
    "gn_topics": 0,
    "hn_points": 2,
    "hn_stories": 2,
-   "weeks": 3
+   "weeks": 4
   }
  },
  "repo_id": 1368596582,
@@ -160,58 +173,58 @@
  ],
  "trend": [
   {
-   "avg": "4위",
+   "avg": "28위",
    "key": "종합 순위",
-   "now": "77위",
-   "prev": "4위"
+   "now": "87위",
+   "prev": "77위"
   },
   {
-   "avg": "82.0",
+   "avg": "73.0",
    "key": "지수",
-   "now": "55.0",
-   "prev": "81.8"
+   "now": "52.6",
+   "prev": "55.0"
   },
   {
-   "avg": "5,663",
+   "avg": "4,787",
    "key": "스타 증가",
-   "now": "3,036",
-   "prev": "5,162"
+   "now": "1,736",
+   "prev": "3,036"
   },
   {
-   "avg": "42",
+   "avg": "31",
    "key": "머지 PR",
-   "now": "9",
-   "prev": "38"
+   "now": "13",
+   "prev": "9"
+  },
+  {
+   "avg": "9",
+   "key": "PR 작성자",
+   "now": "5",
+   "prev": "4"
   },
   {
    "avg": "12",
-   "key": "PR 작성자",
-   "now": "4",
-   "prev": "12"
-  },
-  {
-   "avg": "14",
    "key": "닫힌 이슈",
-   "now": "8",
-   "prev": "15"
+   "now": "13",
+   "prev": "8"
   },
   {
    "avg": "1",
    "key": "HN·GeekNews 글",
    "now": "0",
-   "prev": "1"
+   "prev": "0"
   },
   {
-   "avg": "1,419",
+   "avg": "1,485",
    "key": "포크 (누적)",
-   "now": "1,617",
-   "prev": "1,482"
+   "now": "1,742",
+   "prev": "1,617"
   },
   {
    "avg": "—",
    "key": "포크 증가",
-   "now": "135",
-   "prev": "—"
+   "now": "125",
+   "prev": "135"
   }
  ]
 }

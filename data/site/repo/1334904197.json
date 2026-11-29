@@ -1,0 +1,180 @@
+{
+ "category": "에이전트 스킬·프롬프트",
+ "description": "🎬 漫剧老李 · AIGC 短剧/漫剧全流程 Skill（V8.2.0-SLIM）｜1 总控 + 10 子技能 · 四层纵深：五道锁 + I 画风锁 → 剧本 → 资产 → 文武三轨分镜 → 七段式投喂 → C1~C41 质检。53 份规则库 · 场景五宫格 · 站位方案 C+/C++ · 三大打戏引擎 · Seedance 2.5/2.0 · 素材形态 M0/M1/M2（不持有图）。测试版，二次修改整合开源内容。",
+ "full_name": "lixiaoxiao9888-create/manju-laoli-skill",
+ "history": [
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 10.23,
+    "s2": 0.0,
+    "s3": 6.17,
+    "s4": 0.0,
+    "s5": 13.36
+   },
+   "index": 29.77,
+   "rank": 176,
+   "week": "2026-11-21"
+  }
+ ],
+ "insights": [
+  {
+   "big": "누적 포크 423",
+   "id": "I3",
+   "signal": "s2",
+   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "title": "포크 비율"
+  },
+  {
+   "big": "PR 작성자 0명",
+   "id": "I4",
+   "signal": "s3",
+   "text": "",
+   "title": "기여 폭"
+  },
+  {
+   "big": "1주 언급 0건",
+   "id": "I5",
+   "signal": "s5",
+   "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
+   "title": "언급"
+  },
+  {
+   "big": "176위 (처음)",
+   "id": "I7",
+   "signal": "index",
+   "text": "",
+   "title": "순위 이동"
+  }
+ ],
+ "insights_version": 1,
+ "language": "Python",
+ "latest": {
+  "backfilled": false,
+  "category": "에이전트 스킬·프롬프트",
+  "contrib": {
+   "s1": 10.23,
+   "s2": 0.0,
+   "s3": 6.17,
+   "s4": 0.0,
+   "s5": 13.36
+  },
+  "full_name": "lixiaoxiao9888-create/manju-laoli-skill",
+  "index": 29.77,
+  "missing": [
+   "s2",
+   "s4"
+  ],
+  "pct": {
+   "s1": 37.5,
+   "s2": null,
+   "s3": 13.58,
+   "s4": null,
+   "s5": 49.0
+  },
+  "prev_rank": null,
+  "rank": 176,
+  "raw": {
+   "s1_stars_gain": 1166,
+   "s2_fork_delta": null,
+   "s2_forks": 423,
+   "s3_closed_issues": 0,
+   "s3_merged_prs": 0,
+   "s3_pr_authors": 0,
+   "s4_dependents": null,
+   "s4_downloads": null,
+   "s4_packages": null,
+   "s5_gn_points": 0,
+   "s5_gn_topics": 0,
+   "s5_hn_points": 0,
+   "s5_hn_stories": 0
+  },
+  "repo_id": 1334904197,
+  "star_rank": 126,
+  "status": {
+   "s2_status": "ok",
+   "s3_status": "ok",
+   "s4_status": "none",
+   "s5_status": "ok"
+  },
+  "week": "2026-11-21"
+ },
+ "mentions": {
+  "week": {
+   "gn_points": 0,
+   "gn_topics": 0,
+   "hn_points": 0,
+   "hn_stories": 0
+  },
+  "window": {
+   "gn_points": 0,
+   "gn_topics": 0,
+   "hn_points": 0,
+   "hn_stories": 0,
+   "weeks": 1
+  }
+ },
+ "repo_id": 1334904197,
+ "topics": [
+  "ai",
+  "ai-agent",
+  "ai-video",
+  "llm",
+  "openclaw",
+  "prompt-engineering",
+  "screenplay",
+  "seedance",
+  "short-drama",
+  "storyboard"
+ ],
+ "trend": [
+  {
+   "avg": "—",
+   "key": "종합 순위",
+   "now": "176위",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "지수",
+   "now": "29.8",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "스타 증가",
+   "now": "1,166",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "머지 PR",
+   "now": "0",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "PR 작성자",
+   "now": "0",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "닫힌 이슈",
+   "now": "0",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "HN·GeekNews 글",
+   "now": "0",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "포크 (누적)",
+   "now": "423",
+   "prev": "—"
+  }
+ ]
+}

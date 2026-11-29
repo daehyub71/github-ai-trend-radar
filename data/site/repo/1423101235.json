@@ -67,35 +67,48 @@
    "index": 75.9,
    "rank": 10,
    "week": "2026-11-14"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 13.5,
+    "s2": 15.13,
+    "s3": 27.5,
+    "s4": 0.0,
+    "s5": 10.5
+   },
+   "index": 66.63,
+   "rank": 27,
+   "week": "2026-11-21"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 10.5개",
+   "big": "스타 100개당 포크 15.5개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 163개 중 57위.",
+   "text": "포크 증가가 있는 후보 166개 중 33위 — 직접 고쳐 쓰려는 수요가 큰 편입니다.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 119명",
+   "big": "PR 작성자 69명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 474명 — 기여하는 사람이 줄었습니다.",
+   "text": "4주 전 428명, 6주 첫 주 474명 — 기여하는 사람이 줄었습니다.",
    "title": "기여 폭"
   },
   {
    "big": "이번 주 언급 0건",
    "id": "I5",
    "signal": "s5",
-   "text": "5주 동안 글 6건 · 18점 — 이번 주는 조용했습니다.",
+   "text": "6주 동안 글 6건 · 18점 — 이번 주는 조용했습니다.",
    "title": "언급"
   },
   {
-   "big": "2위 → 10위",
+   "big": "10위 → 27위",
    "id": "I7",
    "signal": "index",
-   "text": "5주 최고 1위(10-25 주), 최저 10위(이번 주).",
+   "text": "6주 최고 1위(10-25 주), 최저 27위(이번 주).",
    "title": "순위 이동"
   }
  ],
@@ -105,33 +118,33 @@
   "backfilled": false,
   "category": "에이전트 스킬·프롬프트",
   "contrib": {
-   "s1": 15.83,
-   "s2": 16.4,
-   "s3": 33.44,
+   "s1": 13.5,
+   "s2": 15.13,
+   "s3": 27.5,
    "s4": 0.0,
-   "s5": 10.23
+   "s5": 10.5
   },
   "full_name": "Gathin23/cleanyourtv",
-  "index": 75.9,
+  "index": 66.63,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 73.87,
-   "s2": 76.54,
-   "s3": 93.63,
+   "s1": 63.0,
+   "s2": 70.61,
+   "s3": 77.0,
    "s4": null,
-   "s5": 47.74
+   "s5": 49.0
   },
-  "prev_rank": 2,
-  "rank": 10,
+  "prev_rank": 10,
+  "rank": 27,
   "raw": {
-   "s1_stars_gain": 2452,
-   "s2_fork_delta": 257,
-   "s2_forks": 7889,
-   "s3_closed_issues": 137,
-   "s3_merged_prs": 297,
-   "s3_pr_authors": 119,
+   "s1_stars_gain": 1705,
+   "s2_fork_delta": 265,
+   "s2_forks": 8154,
+   "s3_closed_issues": 6,
+   "s3_merged_prs": 180,
+   "s3_pr_authors": 69,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -141,14 +154,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1423101235,
-  "star_rank": 53,
+  "star_rank": 75,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-14"
+  "week": "2026-11-21"
  },
  "mentions": {
   "week": {
@@ -162,7 +175,7 @@
    "gn_topics": 1,
    "hn_points": 13,
    "hn_stories": 5,
-   "weeks": 5
+   "weeks": 6
   }
  },
  "repo_id": 1423101235,
@@ -187,58 +200,58 @@
  ],
  "trend": [
   {
-   "avg": "3위",
+   "avg": "5위",
    "key": "종합 순위",
-   "now": "10위",
-   "prev": "2위"
+   "now": "27위",
+   "prev": "10위"
   },
   {
-   "avg": "90.6",
+   "avg": "85.2",
    "key": "지수",
-   "now": "75.9",
-   "prev": "88.9"
+   "now": "66.6",
+   "prev": "75.9"
   },
   {
-   "avg": "14,462",
+   "avg": "7,070",
    "key": "스타 증가",
-   "now": "2,452",
-   "prev": "4,047"
+   "now": "1,705",
+   "prev": "2,452"
   },
   {
-   "avg": "604",
+   "avg": "447",
    "key": "머지 PR",
-   "now": "297",
-   "prev": "248"
+   "now": "180",
+   "prev": "297"
   },
   {
-   "avg": "307",
+   "avg": "218",
    "key": "PR 작성자",
-   "now": "119",
-   "prev": "104"
+   "now": "69",
+   "prev": "119"
   },
   {
-   "avg": "109",
+   "avg": "114",
    "key": "닫힌 이슈",
-   "now": "137",
-   "prev": "55"
+   "now": "6",
+   "prev": "137"
   },
   {
-   "avg": "2",
+   "avg": "1",
    "key": "HN·GeekNews 글",
    "now": "0",
-   "prev": "1"
+   "prev": "0"
   },
   {
-   "avg": "7,496",
+   "avg": "7,627",
    "key": "포크 (누적)",
-   "now": "7,889",
-   "prev": "7,632"
+   "now": "8,154",
+   "prev": "7,889"
   },
   {
    "avg": "—",
    "key": "포크 증가",
-   "now": "257",
-   "prev": "—"
+   "now": "265",
+   "prev": "257"
   }
  ]
 }

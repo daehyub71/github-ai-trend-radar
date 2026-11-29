@@ -119,21 +119,34 @@
    "index": 46.4,
    "rank": 115,
    "week": "2026-11-14"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 4.18,
+    "s2": 6.62,
+    "s3": 21.99,
+    "s4": 0.0,
+    "s5": 10.5
+   },
+   "index": 43.3,
+   "rank": 133,
+   "week": "2026-11-21"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 7.2개",
+   "big": "스타 100개당 포크 11.8개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 163개 중 91위.",
+   "text": "포크 증가가 있는 후보 166개 중 62위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 10명",
+   "big": "PR 작성자 8명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 6명, 12주 첫 주 4명 — 기여하는 사람이 늘고 있습니다.",
+   "text": "4주 전 22명, 12주 첫 주 6명.",
    "title": "기여 폭"
   },
   {
@@ -144,10 +157,10 @@
    "title": "언급"
   },
   {
-   "big": "64위 → 115위",
+   "big": "115위 → 133위",
    "id": "I7",
    "signal": "index",
-   "text": "12주 최고 33위(10-25 주), 최저 133위(10-18 주).",
+   "text": "12주 최고 33위(10-25 주), 최저 133위(이번 주).",
    "title": "순위 이동"
   }
  ],
@@ -157,33 +170,33 @@
   "backfilled": false,
   "category": "평가·관측(LLMOps)",
   "contrib": {
-   "s1": 7.86,
-   "s2": 6.08,
-   "s3": 22.22,
+   "s1": 4.18,
+   "s2": 6.62,
+   "s3": 21.99,
    "s4": 0.0,
-   "s5": 10.23
+   "s5": 10.5
   },
   "full_name": "NVIDIA/SkillSpector",
-  "index": 46.4,
+  "index": 43.3,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 36.68,
-   "s2": 28.4,
-   "s3": 62.23,
+   "s1": 19.5,
+   "s2": 30.91,
+   "s3": 61.58,
    "s4": null,
-   "s5": 47.74
+   "s5": 49.0
   },
-  "prev_rank": 64,
-  "rank": 115,
+  "prev_rank": 115,
+  "rank": 133,
   "raw": {
-   "s1_stars_gain": 1185,
-   "s2_fork_delta": 85,
-   "s2_forks": 2419,
-   "s3_closed_issues": 11,
-   "s3_merged_prs": 18,
-   "s3_pr_authors": 10,
+   "s1_stars_gain": 889,
+   "s2_fork_delta": 105,
+   "s2_forks": 2524,
+   "s3_closed_issues": 10,
+   "s3_merged_prs": 22,
+   "s3_pr_authors": 8,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -193,14 +206,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1187630119,
-  "star_rank": 127,
+  "star_rank": 162,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-14"
+  "week": "2026-11-21"
  },
  "mentions": {
   "week": {
@@ -233,40 +246,40 @@
  ],
  "trend": [
   {
-   "avg": "76위",
+   "avg": "71위",
    "key": "종합 순위",
-   "now": "115위",
-   "prev": "64위"
+   "now": "133위",
+   "prev": "115위"
   },
   {
-   "avg": "55.0",
+   "avg": "56.0",
    "key": "지수",
-   "now": "46.4",
-   "prev": "57.7"
+   "now": "43.3",
+   "prev": "46.4"
   },
   {
-   "avg": "1,433",
+   "avg": "1,485",
    "key": "스타 증가",
-   "now": "1,185",
-   "prev": "1,285"
+   "now": "889",
+   "prev": "1,185"
   },
   {
    "avg": "43",
    "key": "머지 PR",
-   "now": "18",
-   "prev": "56"
+   "now": "22",
+   "prev": "18"
   },
   {
-   "avg": "17",
+   "avg": "18",
    "key": "PR 작성자",
-   "now": "10",
-   "prev": "22"
+   "now": "8",
+   "prev": "10"
   },
   {
-   "avg": "22",
+   "avg": "23",
    "key": "닫힌 이슈",
-   "now": "11",
-   "prev": "25"
+   "now": "10",
+   "prev": "11"
   },
   {
    "avg": "0",
@@ -275,16 +288,16 @@
    "prev": "0"
   },
   {
-   "avg": "2,303",
+   "avg": "2,342",
    "key": "포크 (누적)",
-   "now": "2,419",
-   "prev": "2,334"
+   "now": "2,524",
+   "prev": "2,419"
   },
   {
    "avg": "—",
    "key": "포크 증가",
-   "now": "85",
-   "prev": "—"
+   "now": "105",
+   "prev": "85"
   }
  ]
 }

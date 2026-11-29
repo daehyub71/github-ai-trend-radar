@@ -15,35 +15,48 @@
    "index": 41.0,
    "rank": 129,
    "week": "2026-11-14"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 9.0,
+    "s2": 8.18,
+    "s3": 19.23,
+    "s4": 0.0,
+    "s5": 10.5
+   },
+   "index": 46.91,
+   "rank": 109,
+   "week": "2026-11-21"
   }
  ],
  "insights": [
   {
-   "big": "누적 포크 397",
+   "big": "스타 100개당 포크 9.9개",
    "id": "I3",
    "signal": "s2",
-   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "text": "포크 증가가 있는 후보 166개 중 83위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 1명",
+   "big": "PR 작성자 5명",
    "id": "I4",
    "signal": "s3",
    "text": "",
    "title": "기여 폭"
   },
   {
-   "big": "1주 언급 0건",
+   "big": "2주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "129위 (처음)",
+   "big": "129위 → 109위",
    "id": "I7",
    "signal": "index",
-   "text": "",
+   "text": "2주 최고 109위(이번 주), 최저 129위(11-14 주).",
    "title": "순위 이동"
   }
  ],
@@ -53,34 +66,33 @@
   "backfilled": false,
   "category": "멀티모달(이미지·음성·영상)",
   "contrib": {
-   "s1": 10.28,
-   "s2": 0.0,
-   "s3": 17.7,
+   "s1": 9.0,
+   "s2": 8.18,
+   "s3": 19.23,
    "s4": 0.0,
-   "s5": 13.02
+   "s5": 10.5
   },
   "full_name": "toyxyz/toyxyz_RGBMocap",
-  "index": 41.0,
+  "index": 46.91,
   "missing": [
-   "s2",
    "s4"
   ],
   "pct": {
-   "s1": 37.69,
-   "s2": null,
-   "s3": 38.94,
+   "s1": 42.0,
+   "s2": 38.18,
+   "s3": 53.83,
    "s4": null,
-   "s5": 47.74
+   "s5": 49.0
   },
-  "prev_rank": null,
-  "rank": 129,
+  "prev_rank": 129,
+  "rank": 109,
   "raw": {
-   "s1_stars_gain": 1205,
-   "s2_fork_delta": null,
-   "s2_forks": 397,
-   "s3_closed_issues": 11,
-   "s3_merged_prs": 1,
-   "s3_pr_authors": 1,
+   "s1_stars_gain": 1257,
+   "s2_fork_delta": 125,
+   "s2_forks": 522,
+   "s3_closed_issues": 12,
+   "s3_merged_prs": 7,
+   "s3_pr_authors": 5,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -90,14 +102,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1434992606,
-  "star_rank": 125,
+  "star_rank": 117,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-14"
+  "week": "2026-11-21"
  },
  "mentions": {
   "week": {
@@ -111,7 +123,7 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 1
+   "weeks": 2
   }
  },
  "repo_id": 1434992606,
@@ -120,49 +132,55 @@
   {
    "avg": "—",
    "key": "종합 순위",
-   "now": "129위",
-   "prev": "—"
+   "now": "109위",
+   "prev": "129위"
   },
   {
    "avg": "—",
    "key": "지수",
-   "now": "41.0",
-   "prev": "—"
+   "now": "46.9",
+   "prev": "41.0"
   },
   {
    "avg": "—",
    "key": "스타 증가",
-   "now": "1,205",
-   "prev": "—"
+   "now": "1,257",
+   "prev": "1,205"
   },
   {
    "avg": "—",
    "key": "머지 PR",
-   "now": "1",
-   "prev": "—"
+   "now": "7",
+   "prev": "1"
   },
   {
    "avg": "—",
    "key": "PR 작성자",
-   "now": "1",
-   "prev": "—"
+   "now": "5",
+   "prev": "1"
   },
   {
    "avg": "—",
    "key": "닫힌 이슈",
-   "now": "11",
-   "prev": "—"
+   "now": "12",
+   "prev": "11"
   },
   {
    "avg": "—",
    "key": "HN·GeekNews 글",
    "now": "0",
-   "prev": "—"
+   "prev": "0"
   },
   {
    "avg": "—",
    "key": "포크 (누적)",
-   "now": "397",
+   "now": "522",
+   "prev": "397"
+  },
+  {
+   "avg": "—",
+   "key": "포크 증가",
+   "now": "125",
    "prev": "—"
   }
  ]

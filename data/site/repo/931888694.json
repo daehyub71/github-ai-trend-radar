@@ -80,35 +80,48 @@
    "index": 35.21,
    "rank": 161,
    "week": "2026-11-14"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 7.23,
+    "s2": 6.3,
+    "s3": 20.62,
+    "s4": 0.0,
+    "s5": 10.5
+   },
+   "index": 44.66,
+   "rank": 124,
+   "week": "2026-11-21"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 7.8개",
+   "big": "스타 100개당 포크 9.0개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 163개 중 87위.",
+   "text": "포크 증가가 있는 후보 166개 중 97위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 3명",
+   "big": "PR 작성자 6명",
    "id": "I4",
    "signal": "s3",
-   "text": "7주 첫 주 6명 — 기여하는 사람이 줄었습니다.",
+   "text": "4주 전 2명, 8주 첫 주 6명.",
    "title": "기여 폭"
   },
   {
-   "big": "7주 언급 0건",
+   "big": "8주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "102위 → 161위",
+   "big": "161위 → 124위",
    "id": "I7",
    "signal": "index",
-   "text": "7주 최고 43위(11-01 주), 최저 161위(이번 주).",
+   "text": "8주 최고 43위(11-01 주), 최저 161위(11-14 주).",
    "title": "순위 이동"
   }
  ],
@@ -118,33 +131,33 @@
   "backfilled": false,
   "category": "멀티모달(이미지·음성·영상)",
   "contrib": {
-   "s1": 2.8,
-   "s2": 3.57,
-   "s3": 18.6,
+   "s1": 7.23,
+   "s2": 6.3,
+   "s3": 20.62,
    "s4": 0.0,
-   "s5": 10.23
+   "s5": 10.5
   },
   "full_name": "cjpais/Handy",
-  "index": 35.21,
+  "index": 44.66,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 13.07,
-   "s2": 16.67,
-   "s3": 52.09,
+   "s1": 33.75,
+   "s2": 29.39,
+   "s3": 57.75,
    "s4": null,
-   "s5": 47.74
+   "s5": 49.0
   },
-  "prev_rank": 102,
-  "rank": 161,
+  "prev_rank": 161,
+  "rank": 124,
   "raw": {
-   "s1_stars_gain": 791,
-   "s2_fork_delta": 62,
-   "s2_forks": 3739,
-   "s3_closed_issues": 21,
-   "s3_merged_prs": 6,
-   "s3_pr_authors": 3,
+   "s1_stars_gain": 1132,
+   "s2_fork_delta": 102,
+   "s2_forks": 3841,
+   "s3_closed_issues": 15,
+   "s3_merged_prs": 12,
+   "s3_pr_authors": 6,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -154,14 +167,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 931888694,
-  "star_rank": 174,
+  "star_rank": 134,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-14"
+  "week": "2026-11-21"
  },
  "mentions": {
   "week": {
@@ -175,7 +188,7 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 7
+   "weeks": 8
   }
  },
  "repo_id": 931888694,
@@ -187,40 +200,40 @@
  ],
  "trend": [
   {
-   "avg": "86위",
+   "avg": "105위",
    "key": "종합 순위",
-   "now": "161위",
-   "prev": "102위"
+   "now": "124위",
+   "prev": "161위"
   },
   {
-   "avg": "52.2",
+   "avg": "47.9",
    "key": "지수",
-   "now": "35.2",
-   "prev": "48.8"
+   "now": "44.7",
+   "prev": "35.2"
   },
   {
-   "avg": "1,444",
+   "avg": "1,281",
    "key": "스타 증가",
-   "now": "791",
-   "prev": "861"
+   "now": "1,132",
+   "prev": "791"
   },
   {
-   "avg": "16",
+   "avg": "14",
    "key": "머지 PR",
-   "now": "6",
-   "prev": "23"
+   "now": "12",
+   "prev": "6"
   },
   {
-   "avg": "7",
+   "avg": "6",
    "key": "PR 작성자",
-   "now": "3",
-   "prev": "7"
+   "now": "6",
+   "prev": "3"
   },
   {
-   "avg": "27",
+   "avg": "25",
    "key": "닫힌 이슈",
-   "now": "21",
-   "prev": "56"
+   "now": "15",
+   "prev": "21"
   },
   {
    "avg": "0",
@@ -229,16 +242,16 @@
    "prev": "0"
   },
   {
-   "avg": "3,656",
+   "avg": "3,684",
    "key": "포크 (누적)",
-   "now": "3,739",
-   "prev": "3,677"
+   "now": "3,841",
+   "prev": "3,739"
   },
   {
    "avg": "—",
    "key": "포크 증가",
-   "now": "62",
-   "prev": "—"
+   "now": "102",
+   "prev": "62"
   }
  ]
 }
