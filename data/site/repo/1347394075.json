@@ -1,0 +1,190 @@
+{
+ "category": "학습·파인튜닝",
+ "description": "Halo is an open-source framework built by White Circle for training large language and multimodal models",
+ "full_name": "whitecircle/halo",
+ "history": [
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 9.87,
+    "s2": 0.0,
+    "s3": 37.16,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "index": 59.91,
+   "rank": 48,
+   "week": "2026-11-28"
+  }
+ ],
+ "insights": [
+  {
+   "big": "누적 포크 870",
+   "id": "I3",
+   "signal": "s2",
+   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "title": "포크 비율"
+  },
+  {
+   "big": "PR 작성자 17명",
+   "id": "I4",
+   "signal": "s3",
+   "text": "",
+   "title": "기여 폭"
+  },
+  {
+   "big": "1주 언급 0건",
+   "id": "I5",
+   "signal": "s5",
+   "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
+   "title": "언급"
+  },
+  {
+   "big": "48위 (처음)",
+   "id": "I7",
+   "signal": "index",
+   "text": "",
+   "title": "순위 이동"
+  }
+ ],
+ "insights_version": 1,
+ "language": "Python",
+ "latest": {
+  "backfilled": false,
+  "category": "학습·파인튜닝",
+  "contrib": {
+   "s1": 9.87,
+   "s2": 0.0,
+   "s3": 37.16,
+   "s4": 0.0,
+   "s5": 12.88
+  },
+  "full_name": "whitecircle/halo",
+  "index": 59.91,
+  "missing": [
+   "s2",
+   "s4"
+  ],
+  "pct": {
+   "s1": 36.18,
+   "s2": null,
+   "s3": 81.74,
+   "s4": null,
+   "s5": 47.24
+  },
+  "prev_rank": null,
+  "rank": 48,
+  "raw": {
+   "s1_stars_gain": 1157,
+   "s2_fork_delta": null,
+   "s2_forks": 870,
+   "s3_closed_issues": 65,
+   "s3_merged_prs": 88,
+   "s3_pr_authors": 17,
+   "s4_dependents": null,
+   "s4_downloads": null,
+   "s4_packages": null,
+   "s5_gn_points": 0,
+   "s5_gn_topics": 0,
+   "s5_hn_points": 0,
+   "s5_hn_stories": 0
+  },
+  "repo_id": 1347394075,
+  "star_rank": 128,
+  "status": {
+   "s2_status": "ok",
+   "s3_status": "ok",
+   "s4_status": "none",
+   "s5_status": "ok"
+  },
+  "week": "2026-11-28"
+ },
+ "mentions": {
+  "week": {
+   "gn_points": 0,
+   "gn_topics": 0,
+   "hn_points": 0,
+   "hn_stories": 0
+  },
+  "window": {
+   "gn_points": 0,
+   "gn_topics": 0,
+   "hn_points": 0,
+   "hn_stories": 0,
+   "weeks": 1
+  }
+ },
+ "repo_id": 1347394075,
+ "topics": [
+  "agent",
+  "async-rl",
+  "distributed-training",
+  "fine-tuning",
+  "grpo",
+  "large-language-models",
+  "llm",
+  "lora",
+  "model-parallelism",
+  "moe",
+  "multimodal",
+  "peft",
+  "post-training",
+  "pytorch",
+  "qlora",
+  "quantization",
+  "reinforcement-learning",
+  "rlhf",
+  "transformers",
+  "vllm"
+ ],
+ "trend": [
+  {
+   "avg": "—",
+   "key": "종합 순위",
+   "now": "48위",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "지수",
+   "now": "59.9",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "스타 증가",
+   "now": "1,157",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "머지 PR",
+   "now": "88",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "PR 작성자",
+   "now": "17",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "닫힌 이슈",
+   "now": "65",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "HN·GeekNews 글",
+   "now": "0",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "포크 (누적)",
+   "now": "870",
+   "prev": "—"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "category": "AI 앱·서비스",
- "description": null,
+ "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
  "full_name": "ZiChuanLan/freebie-radar",
  "history": [
   {
@@ -48,7 +48,7 @@
   }
  ],
  "insights_version": 1,
- "language": null,
+ "language": "TypeScript",
  "latest": {
   "backfilled": false,
   "category": "AI 앱·서비스",

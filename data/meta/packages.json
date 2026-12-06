@@ -435,6 +435,12 @@
   "packages": [],
   "status": "ok"
  },
+ "1117298172": {
+  "checked": "2026-12-05",
+  "full_name": "chirpz-ai/pandaprobe",
+  "packages": [],
+  "status": "ok"
+ },
  "1118085970": {
   "checked": "2026-11-13",
   "full_name": "opensandbox-group/OpenSandbox",
@@ -753,6 +759,12 @@
   "packages": [],
   "status": "ok"
  },
+ "1143767804": {
+  "checked": "2026-12-05",
+  "full_name": "zarazhangrui/frontend-slides",
+  "packages": [],
+  "status": "ok"
+ },
  "1144520675": {
   "checked": "2026-11-13",
   "full_name": "Alishahryar1/free-claude-code",
@@ -931,6 +943,21 @@
   ],
   "status": "ok"
  },
+ "1163834030": {
+  "checked": "2026-12-05",
+  "full_name": "CloakHQ/CloakBrowser",
+  "packages": [
+   [
+    "pypi",
+    "cloakbrowser"
+   ],
+   [
+    "npm",
+    "cloakbrowser"
+   ]
+  ],
+  "status": "ok"
+ },
  "1164477708": {
   "checked": "2026-11-13",
   "full_name": "mksglu/context-mode",
@@ -1030,6 +1057,12 @@
  "1168753718": {
   "checked": "2026-11-13",
   "full_name": "every-app/open-seo",
+  "packages": [],
+  "status": "ok"
+ },
+ "1168827461": {
+  "checked": "2026-12-05",
+  "full_name": "dickwu/apple-design-skill",
   "packages": [],
   "status": "ok"
  },
@@ -1798,6 +1831,17 @@
   "checked": "2026-11-13",
   "full_name": "WenyuChiou/awesome-agentic-ai-zh",
   "packages": [],
+  "status": "ok"
+ },
+ "1229492049": {
+  "checked": "2026-12-05",
+  "full_name": "KevRojo/Dulus",
+  "packages": [
+   [
+    "pypi",
+    "dulus"
+   ]
+  ],
   "status": "ok"
  },
  "1229774092": {
@@ -3053,6 +3097,12 @@
   "packages": [],
   "status": "ok"
  },
+ "1347394075": {
+  "checked": "2026-12-05",
+  "full_name": "whitecircle/halo",
+  "packages": [],
+  "status": "ok"
+ },
  "1348577064": {
   "checked": "2026-11-13",
   "full_name": "sapientinc/PRAXIST",
@@ -3807,6 +3857,12 @@
   "packages": [],
   "status": "ok"
  },
+ "1426842914": {
+  "checked": "2026-12-05",
+  "full_name": "google-gemini/demolab",
+  "packages": [],
+  "status": "ok"
+ },
  "1427126014": {
   "checked": "2026-11-13",
   "full_name": "Jakeschincariol/day-trader-skill",
@@ -3914,6 +3970,12 @@
   "packages": [],
   "status": "ok"
  },
+ "1442385098": {
+  "checked": "2026-12-05",
+  "full_name": "expo/exact",
+  "packages": [],
+  "status": "ok"
+ },
  "1444005452": {
   "checked": "2026-11-16",
   "full_name": "Sandflow-ai/sand3d",
@@ -3979,6 +4041,12 @@
   "packages": [],
   "status": "ok"
  },
+ "1459487673": {
+  "checked": "2026-12-05",
+  "full_name": "robbietilton/Editroom",
+  "packages": [],
+  "status": "ok"
+ },
  "1459971684": {
   "checked": "2026-11-22",
   "full_name": "erkamyaman/rust-anything",
@@ -3996,10 +4064,90 @@
   "packages": [],
   "status": "ok"
  },
+ "1460598165": {
+  "checked": "2026-12-05",
+  "full_name": "WhiteBr1ck/agy-powertools",
+  "packages": [],
+  "status": "ok"
+ },
+ "1460834967": {
+  "checked": "2026-12-05",
+  "full_name": "RMvdesi/obsidian-prism",
+  "packages": [],
+  "status": "ok"
+ },
+ "1463683138": {
+  "checked": "2026-12-05",
+  "full_name": "INK-Q/agy-fast",
+  "packages": [
+   [
+    "npm",
+    "agy-fast"
+   ]
+  ],
+  "status": "ok"
+ },
  "1463963309": {
   "checked": "2026-11-29",
   "full_name": "iamajmeena/neonclipping",
   "packages": [],
+  "status": "ok"
+ },
+ "1466035287": {
+  "checked": "2026-12-05",
+  "full_name": "xikhar/papercraft",
+  "packages": [],
+  "status": "ok"
+ },
+ "1466635339": {
+  "checked": "2026-12-05",
+  "full_name": "EL4CTEO/fast-anything",
+  "packages": [
+   [
+    "npm",
+    "@el4cteo/fast-anything"
+   ]
+  ],
+  "status": "ok"
+ },
+ "1468649172": {
+  "checked": "2026-12-05",
+  "full_name": "DeadInternetStudios/100x-engineer-skill",
+  "packages": [],
+  "status": "ok"
+ },
+ "1471422729": {
+  "checked": "2026-12-05",
+  "full_name": "alesha-pro/llm.asm",
+  "packages": [],
+  "status": "ok"
+ },
+ "1471624301": {
+  "checked": "2026-12-05",
+  "full_name": "nexu-io/opengame",
+  "packages": [],
+  "status": "ok"
+ },
+ "1473500322": {
+  "checked": "2026-12-05",
+  "full_name": "gary23w/f-ck_data_brokers",
+  "packages": [
+   [
+    "pypi",
+    "fuck-data-brokers"
+   ]
+  ],
+  "status": "ok"
+ },
+ "1481116531": {
+  "checked": "2026-12-05",
+  "full_name": "wrong-nebula/forma",
+  "packages": [
+   [
+    "npm",
+    "forma-3d"
+   ]
+  ],
   "status": "ok"
  },
  "155220641": {
@@ -4061,6 +4209,12 @@
  "344190478": {
   "checked": "2026-11-13",
   "full_name": "microsoft/AI-For-Beginners",
+  "packages": [],
+  "status": "ok"
+ },
+ "430744346": {
+  "checked": "2026-12-05",
+  "full_name": "dmtrKovalenko/fframes",
   "packages": [],
   "status": "ok"
  },

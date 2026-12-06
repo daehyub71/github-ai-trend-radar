@@ -1,0 +1,492 @@
+{
+ "angles": {
+  "A": {
+   "items": [
+    {
+     "evidence": {
+      "s1": 5.03,
+      "use": 91.12,
+      "use_basis": "s2·s3"
+     },
+     "full_name": "expo/exact",
+     "repo_id": 1442385098
+    },
+    {
+     "evidence": {
+      "s1": 7.54,
+      "use": 81.81,
+      "use_basis": "s3·s4"
+     },
+     "full_name": "openclaw/openclaw",
+     "repo_id": 1103012935
+    },
+    {
+     "evidence": {
+      "s1": 24.12,
+      "use": 85.7,
+      "use_basis": "s3·s4"
+     },
+     "full_name": "n8n-io/n8n",
+     "repo_id": 193215554
+    },
+    {
+     "evidence": {
+      "s1": 36.18,
+      "use": 81.74,
+      "use_basis": "s2·s3"
+     },
+     "full_name": "whitecircle/halo",
+     "repo_id": 1347394075
+    },
+    {
+     "evidence": {
+      "s1": 41.21,
+      "use": 85.84,
+      "use_basis": "s3·s4"
+     },
+     "full_name": "vercel-labs/skills",
+     "repo_id": 1134543109
+    }
+   ],
+   "status": "ok"
+  },
+  "B": {
+   "items": [],
+   "status": "ok"
+  },
+  "C": {
+   "items": [
+    {
+     "evidence": {
+      "index": [
+       48.42,
+       53.83,
+       62.02,
+       67.79,
+       70.99
+      ]
+     },
+     "full_name": "mattpocock/skills",
+     "repo_id": 1148788086
+    }
+   ],
+   "status": "ok"
+  },
+  "D": {
+   "items": [],
+   "status": "ok"
+  }
+ },
+ "backfilled": false,
+ "by_signal": {
+  "s1": [
+   {
+    "full_name": "stablyai/orca",
+    "pct": 100.0,
+    "repo_id": 1183888342
+   },
+   {
+    "full_name": "elementalsouls/Claude-BugHunter",
+    "pct": 99.5,
+    "repo_id": 1229774092
+   },
+   {
+    "full_name": "morluto/rea",
+    "pct": 98.99,
+    "repo_id": 1209966933
+   },
+   {
+    "full_name": "BaaRai/ARTEX",
+    "pct": 98.49,
+    "repo_id": 1410961834
+   },
+   {
+    "full_name": "wrong-nebula/forma",
+    "pct": 97.99,
+    "repo_id": 1481116531
+   }
+  ],
+  "s2": [
+   {
+    "full_name": "p-e-w/heretic",
+    "pct": 100.0,
+    "repo_id": 1061041576
+   },
+   {
+    "full_name": "BaaRai/ARTEX",
+    "pct": 99.39,
+    "repo_id": 1410961834
+   },
+   {
+    "full_name": "morluto/rea",
+    "pct": 98.78,
+    "repo_id": 1209966933
+   },
+   {
+    "full_name": "stablyai/orca",
+    "pct": 98.17,
+    "repo_id": 1183888342
+   },
+   {
+    "full_name": "pingdotgg/t3code",
+    "pct": 97.56,
+    "repo_id": 1153130349
+   }
+  ],
+  "s3": [
+   {
+    "full_name": "NousResearch/hermes-agent",
+    "pct": 99.25,
+    "repo_id": 1024554267
+   },
+   {
+    "full_name": "tangency-labs/solidcraft",
+    "pct": 99.08,
+    "repo_id": 1409246014
+   },
+   {
+    "full_name": "pingdotgg/t3code",
+    "pct": 97.99,
+    "repo_id": 1153130349
+   },
+   {
+    "full_name": "stablyai/orca",
+    "pct": 97.82,
+    "repo_id": 1183888342
+   },
+   {
+    "full_name": "storytold/photocraft",
+    "pct": 96.65,
+    "repo_id": 1398080271
+   }
+  ],
+  "s4": [
+   {
+    "full_name": "remotion-dev/remotion",
+    "pct": 95.35,
+    "repo_id": 274495425
+   },
+   {
+    "full_name": "vercel-labs/skills",
+    "pct": 94.13,
+    "repo_id": 1134543109
+   },
+   {
+    "full_name": "n8n-io/n8n",
+    "pct": 80.2,
+    "repo_id": 193215554
+   },
+   {
+    "full_name": "openai/codex",
+    "pct": 73.21,
+    "repo_id": 965415649
+   },
+   {
+    "full_name": "anthropics/claude-code",
+    "pct": 72.05,
+    "repo_id": 937253475
+   }
+  ],
+  "s5": [
+   {
+    "full_name": "p-e-w/heretic",
+    "pct": 99.5,
+    "repo_id": 1061041576
+   },
+   {
+    "full_name": "alesha-pro/llm.asm",
+    "pct": 99.25,
+    "repo_id": 1471422729
+   },
+   {
+    "full_name": "erkamyaman/rust-anything",
+    "pct": 98.99,
+    "repo_id": 1459971684
+   },
+   {
+    "full_name": "wrong-nebula/forma",
+    "pct": 98.37,
+    "repo_id": 1481116531
+   },
+   {
+    "full_name": "earendil-works/pi",
+    "pct": 97.99,
+    "repo_id": 1035029907
+   }
+  ]
+ },
+ "issue": 5,
+ "stats": {
+  "candidates": 200,
+  "star_top_in_index_top": 4,
+  "with_packages": 44
+ },
+ "top10": [
+  {
+   "category": "코딩 에이전트·IDE",
+   "contrib": {
+    "s1": 21.43,
+    "s2": 21.04,
+    "s3": 34.94,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "stablyai/orca",
+   "index": 87.52,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 100.0,
+    "s2": 98.17,
+    "s3": 97.82,
+    "s4": null,
+    "s5": 47.24
+   },
+   "prev_rank": 3,
+   "rank": 1,
+   "repo_id": 1183888342,
+   "star_rank": 1
+  },
+  {
+   "category": "코딩 에이전트·IDE",
+   "contrib": {
+    "s1": 20.89,
+    "s2": 20.91,
+    "s3": 35.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "pingdotgg/t3code",
+   "index": 86.91,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 97.49,
+    "s2": 97.56,
+    "s3": 97.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "prev_rank": 1,
+   "rank": 2,
+   "repo_id": 1153130349,
+   "star_rank": 6
+  },
+  {
+   "category": "추론·서빙",
+   "contrib": {
+    "s1": 23.3,
+    "s2": 0.0,
+    "s3": 35.67,
+    "s4": 0.0,
+    "s5": 27.07
+   },
+   "full_name": "alesha-pro/llm.asm",
+   "index": 86.04,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 85.43,
+    "s2": null,
+    "s3": 78.48,
+    "s4": null,
+    "s5": 99.25
+   },
+   "prev_rank": null,
+   "rank": 3,
+   "repo_id": 1471422729,
+   "star_rank": 30
+  },
+  {
+   "category": "에이전트 프레임워크",
+   "contrib": {
+    "s1": 21.11,
+    "s2": 21.3,
+    "s3": 30.84,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "BaaRai/ARTEX",
+   "index": 83.36,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 98.49,
+    "s2": 99.39,
+    "s3": 86.35,
+    "s4": null,
+    "s5": 47.24
+   },
+   "prev_rank": 4,
+   "rank": 4,
+   "repo_id": 1410961834,
+   "star_rank": 4
+  },
+  {
+   "category": "AI 앱·서비스",
+   "contrib": {
+    "s1": 14.32,
+    "s2": 20.25,
+    "s3": 35.45,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "NousResearch/hermes-agent",
+   "index": 80.14,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 66.83,
+    "s2": 94.51,
+    "s3": 99.25,
+    "s4": null,
+    "s5": 47.24
+   },
+   "prev_rank": 6,
+   "rank": 5,
+   "repo_id": 1024554267,
+   "star_rank": 67
+  },
+  {
+   "category": "코딩 에이전트·IDE",
+   "contrib": {
+    "s1": 18.95,
+    "s2": 20.78,
+    "s3": 29.1,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "storytold/craft-anything",
+   "index": 78.95,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 88.44,
+    "s2": 96.95,
+    "s3": 81.49,
+    "s4": null,
+    "s5": 47.24
+   },
+   "prev_rank": 5,
+   "rank": 6,
+   "repo_id": 1440956372,
+   "star_rank": 24
+  },
+  {
+   "category": "AI 앱·서비스",
+   "contrib": {
+    "s1": 19.38,
+    "s2": 16.72,
+    "s3": 31.35,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "ersinkoc/phonebox",
+   "index": 77.58,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 90.45,
+    "s2": 78.05,
+    "s3": 87.77,
+    "s4": null,
+    "s5": 47.24
+   },
+   "prev_rank": 2,
+   "rank": 7,
+   "repo_id": 1449548089,
+   "star_rank": 20
+  },
+  {
+   "category": "MCP 서버·도구",
+   "contrib": {
+    "s1": 14.85,
+    "s2": 14.82,
+    "s3": 22.17,
+    "s4": 17.78,
+    "s5": 7.09
+   },
+   "full_name": "morluto/rea",
+   "index": 76.7,
+   "missing": [],
+   "pct": {
+    "s1": 98.99,
+    "s2": 98.78,
+    "s3": 88.69,
+    "s4": 59.26,
+    "s5": 47.24
+   },
+   "prev_rank": 7,
+   "rank": 8,
+   "repo_id": 1209966933,
+   "star_rank": 3
+  },
+  {
+   "category": "MCP 서버·도구",
+   "contrib": {
+    "s1": 13.72,
+    "s2": 13.63,
+    "s3": 20.81,
+    "s4": 19.52,
+    "s5": 7.09
+   },
+   "full_name": "heygen-com/hyperframes",
+   "index": 74.77,
+   "missing": [],
+   "pct": {
+    "s1": 91.46,
+    "s2": 90.85,
+    "s3": 83.25,
+    "s4": 65.07,
+    "s5": 47.24
+   },
+   "prev_rank": 15,
+   "rank": 9,
+   "repo_id": 1177402105,
+   "star_rank": 18
+  },
+  {
+   "category": "에이전트 스킬·프롬프트",
+   "contrib": {
+    "s1": 19.49,
+    "s2": 20.38,
+    "s3": 24.68,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "mvanhorn/last30days-skill",
+   "index": 74.67,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 90.95,
+    "s2": 95.12,
+    "s3": 69.1,
+    "s4": null,
+    "s5": 47.24
+   },
+   "prev_rank": 11,
+   "rank": 10,
+   "repo_id": 1140843380,
+   "star_rank": 19
+  }
+ ],
+ "week": "2026-11-28",
+ "weights": {
+  "s1": 15,
+  "s2": 15,
+  "s3": 25,
+  "s4": 30,
+  "s5": 15
+ },
+ "weights_version": 1
+}

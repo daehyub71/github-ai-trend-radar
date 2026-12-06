@@ -1,6 +1,13 @@
 [
  {
   "backfilled": false,
+  "candidates": 200,
+  "issue": 5,
+  "top1": "stablyai/orca",
+  "week": "2026-11-28"
+ },
+ {
+  "backfilled": false,
   "candidates": 201,
   "issue": 4,
   "top1": "pingdotgg/t3code",

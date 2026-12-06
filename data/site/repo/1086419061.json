@@ -1,7 +1,7 @@
 {
  "category": "벡터DB·메모리",
  "description": "Hindsight: Agent Memory That Learns",
- "full_name": "vectorize-io/hindsight",
+ "full_name": "hindsightai/hindsight",
  "history": [
   {
    "backfilled": true,
@@ -197,35 +197,48 @@
    "index": 52.31,
    "rank": 89,
    "week": "2026-11-21"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 9.15,
+    "s2": 1.96,
+    "s3": 25.04,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "index": 46.27,
+   "rank": 115,
+   "week": "2026-11-28"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 1.3개",
+   "big": "스타 100개당 포크 4.4개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 166개 중 162위.",
+   "text": "포크 증가가 있는 후보 165개 중 152위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 5명",
+   "big": "PR 작성자 3명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 3명, 12주 첫 주 16명.",
+   "text": "4주 전 2명, 11주 첫 주 37명.",
    "title": "기여 폭"
   },
   {
-   "big": "12주 HN 1건 · 2점",
+   "big": "11주 HN 1건 · 2점",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "107위 → 89위",
+   "big": "89위 → 115위",
    "id": "I7",
    "signal": "index",
-   "text": "12주 최고 2위(10-04 주), 최저 107위(11-14 주).",
+   "text": "11주 최고 2위(10-04 주), 최저 115위(이번 주).",
    "title": "순위 이동"
   }
  ],
@@ -235,33 +248,33 @@
   "backfilled": false,
   "category": "벡터DB·메모리",
   "contrib": {
-   "s1": 13.39,
-   "s2": 0.65,
-   "s3": 27.77,
+   "s1": 9.15,
+   "s2": 1.96,
+   "s3": 25.04,
    "s4": 0.0,
-   "s5": 10.5
+   "s5": 10.12
   },
-  "full_name": "vectorize-io/hindsight",
-  "index": 52.31,
+  "full_name": "hindsightai/hindsight",
+  "index": 46.27,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 62.5,
-   "s2": 3.03,
-   "s3": 77.75,
+   "s1": 42.71,
+   "s2": 9.15,
+   "s3": 70.1,
    "s4": null,
-   "s5": 49.0
+   "s5": 47.24
   },
-  "prev_rank": 107,
-  "rank": 89,
+  "prev_rank": 89,
+  "rank": 115,
   "raw": {
-   "s1_stars_gain": 1702,
-   "s2_fork_delta": 22,
-   "s2_forks": 7419,
-   "s3_closed_issues": 208,
-   "s3_merged_prs": 140,
-   "s3_pr_authors": 5,
+   "s1_stars_gain": 1277,
+   "s2_fork_delta": 56,
+   "s2_forks": 7475,
+   "s3_closed_issues": 104,
+   "s3_merged_prs": 97,
+   "s3_pr_authors": 3,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -271,14 +284,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1086419061,
-  "star_rank": 76,
+  "star_rank": 115,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-21"
+  "week": "2026-11-28"
  },
  "mentions": {
   "week": {
@@ -292,7 +305,7 @@
    "gn_topics": 0,
    "hn_points": 2,
    "hn_stories": 1,
-   "weeks": 12
+   "weeks": 11
   }
  },
  "repo_id": 1086419061,
@@ -304,40 +317,40 @@
  ],
  "trend": [
   {
-   "avg": "61위",
+   "avg": "76위",
    "key": "종합 순위",
-   "now": "89위",
-   "prev": "107위"
+   "now": "115위",
+   "prev": "89위"
   },
   {
-   "avg": "58.4",
+   "avg": "54.8",
    "key": "지수",
-   "now": "52.3",
-   "prev": "48.1"
+   "now": "46.3",
+   "prev": "52.3"
   },
   {
-   "avg": "2,352",
+   "avg": "1,872",
    "key": "스타 증가",
-   "now": "1,702",
-   "prev": "1,462"
+   "now": "1,277",
+   "prev": "1,702"
   },
   {
-   "avg": "73",
+   "avg": "88",
    "key": "머지 PR",
-   "now": "140",
-   "prev": "92"
+   "now": "97",
+   "prev": "140"
   },
   {
-   "avg": "3",
+   "avg": "4",
    "key": "PR 작성자",
-   "now": "5",
+   "now": "3",
    "prev": "5"
   },
   {
-   "avg": "68",
+   "avg": "104",
    "key": "닫힌 이슈",
-   "now": "208",
-   "prev": "90"
+   "now": "104",
+   "prev": "208"
   },
   {
    "avg": "0",
@@ -346,16 +359,16 @@
    "prev": "0"
   },
   {
-   "avg": "7,374",
+   "avg": "7,385",
    "key": "포크 (누적)",
-   "now": "7,419",
-   "prev": "7,397"
+   "now": "7,475",
+   "prev": "7,419"
   },
   {
-   "avg": "—",
+   "avg": "25",
    "key": "포크 증가",
-   "now": "22",
-   "prev": "28"
+   "now": "56",
+   "prev": "22"
   }
  ]
 }

@@ -158,35 +158,48 @@
    "index": 61.67,
    "rank": 49,
    "week": "2026-11-21"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 6.35,
+    "s2": 8.1,
+    "s3": 28.51,
+    "s4": 0.0,
+    "s5": 20.54
+   },
+   "index": 63.5,
+   "rank": 39,
+   "week": "2026-11-28"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 11.9개",
+   "big": "스타 100개당 포크 12.2개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 166개 중 61위.",
+   "text": "포크 증가가 있는 후보 165개 중 63위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 24명",
+   "big": "PR 작성자 22명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 36명, 12주 첫 주 19명.",
+   "text": "4주 전 41명, 12주 첫 주 24명 — 기여하는 사람이 줄었습니다.",
    "title": "기여 폭"
   },
   {
-   "big": "12주 언급 0건",
+   "big": "언급 점수의 100.0%가 글 하나",
    "id": "I5",
    "signal": "s5",
-   "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
+   "text": "글 하나가 이번 주 언급 신호를 만들었습니다.",
    "title": "언급"
   },
   {
-   "big": "76위 → 49위",
+   "big": "49위 → 39위",
    "id": "I7",
    "signal": "index",
-   "text": "12주 최고 49위(이번 주), 최저 76위(11-14 주).",
+   "text": "12주 최고 39위(이번 주), 최저 76위(11-14 주).",
    "title": "순위 이동"
   }
  ],
@@ -196,63 +209,63 @@
   "backfilled": false,
   "category": "코딩 에이전트·IDE",
   "contrib": {
-   "s1": 9.86,
-   "s2": 10.0,
-   "s3": 31.31,
+   "s1": 6.35,
+   "s2": 8.1,
+   "s3": 28.51,
    "s4": 0.0,
-   "s5": 10.5
+   "s5": 20.54
   },
   "full_name": "multica-ai/multica",
-  "index": 61.67,
+  "index": 63.5,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 46.0,
-   "s2": 46.67,
-   "s3": 87.67,
+   "s1": 29.65,
+   "s2": 37.8,
+   "s3": 79.82,
    "s4": null,
-   "s5": 49.0
+   "s5": 95.85
   },
-  "prev_rank": 76,
-  "rank": 49,
+  "prev_rank": 49,
+  "rank": 39,
   "raw": {
-   "s1_stars_gain": 1291,
-   "s2_fork_delta": 154,
-   "s2_forks": 7672,
-   "s3_closed_issues": 68,
-   "s3_merged_prs": 358,
-   "s3_pr_authors": 24,
+   "s1_stars_gain": 1041,
+   "s2_fork_delta": 127,
+   "s2_forks": 7799,
+   "s3_closed_issues": 33,
+   "s3_merged_prs": 124,
+   "s3_pr_authors": 22,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
    "s5_gn_points": 0,
    "s5_gn_topics": 0,
-   "s5_hn_points": 0,
-   "s5_hn_stories": 0
+   "s5_hn_points": 1,
+   "s5_hn_stories": 1
   },
   "repo_id": 1133707766,
-  "star_rank": 109,
+  "star_rank": 141,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-21"
+  "week": "2026-11-28"
  },
  "mentions": {
   "week": {
    "gn_points": 0,
    "gn_topics": 0,
-   "hn_points": 0,
-   "hn_stories": 0
+   "hn_points": 1,
+   "hn_stories": 1
   },
   "window": {
    "gn_points": 0,
    "gn_topics": 0,
-   "hn_points": 0,
-   "hn_stories": 0,
+   "hn_points": 1,
+   "hn_stories": 1,
    "weeks": 12
   }
  },
@@ -260,58 +273,58 @@
  "topics": [],
  "trend": [
   {
-   "avg": "69위",
+   "avg": "64위",
    "key": "종합 순위",
-   "now": "49위",
-   "prev": "76위"
+   "now": "39위",
+   "prev": "49위"
   },
   {
-   "avg": "56.2",
+   "avg": "57.6",
    "key": "지수",
-   "now": "61.7",
-   "prev": "55.1"
+   "now": "63.5",
+   "prev": "61.7"
   },
   {
-   "avg": "882",
+   "avg": "1,007",
    "key": "스타 증가",
-   "now": "1,291",
-   "prev": "957"
+   "now": "1,041",
+   "prev": "1,291"
   },
   {
-   "avg": "227",
+   "avg": "282",
    "key": "머지 PR",
-   "now": "358",
-   "prev": "309"
+   "now": "124",
+   "prev": "358"
   },
   {
-   "avg": "36",
+   "avg": "34",
    "key": "PR 작성자",
-   "now": "24",
-   "prev": "33"
+   "now": "22",
+   "prev": "24"
   },
   {
-   "avg": "85",
+   "avg": "86",
    "key": "닫힌 이슈",
-   "now": "68",
-   "prev": "150"
+   "now": "33",
+   "prev": "68"
   },
   {
    "avg": "0",
    "key": "HN·GeekNews 글",
-   "now": "0",
+   "now": "1",
    "prev": "0"
   },
   {
-   "avg": "7,444",
+   "avg": "7,501",
    "key": "포크 (누적)",
-   "now": "7,672",
-   "prev": "7,518"
+   "now": "7,799",
+   "prev": "7,672"
   },
   {
-   "avg": "—",
+   "avg": "122",
    "key": "포크 증가",
-   "now": "154",
-   "prev": "89"
+   "now": "127",
+   "prev": "154"
   }
  ]
 }

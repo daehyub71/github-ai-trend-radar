@@ -28,35 +28,48 @@
    "index": 50.68,
    "rank": 95,
    "week": "2026-11-21"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 6.73,
+    "s2": 0.39,
+    "s3": 23.36,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "index": 40.6,
+   "rank": 146,
+   "week": "2026-11-28"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 7.2개",
+   "big": "스타 100개당 포크 -3.3개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 166개 중 128위.",
+   "text": "포크 증가가 있는 후보 165개 중 162위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 12명",
+   "big": "PR 작성자 10명",
    "id": "I4",
    "signal": "s3",
    "text": "",
    "title": "기여 폭"
   },
   {
-   "big": "2주 언급 0건",
+   "big": "3주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "25위 → 95위",
+   "big": "95위 → 146위",
    "id": "I7",
    "signal": "index",
-   "text": "2주 최고 25위(11-14 주), 최저 95위(이번 주).",
+   "text": "3주 최고 25위(11-14 주), 최저 146위(이번 주).",
    "title": "순위 이동"
   }
  ],
@@ -66,33 +79,33 @@
   "backfilled": false,
   "category": "에이전트 스킬·프롬프트",
   "contrib": {
-   "s1": 9.7,
-   "s2": 4.68,
-   "s3": 25.8,
+   "s1": 6.73,
+   "s2": 0.39,
+   "s3": 23.36,
    "s4": 0.0,
-   "s5": 10.5
+   "s5": 10.12
   },
   "full_name": "tradermonty/claude-trading-skills",
-  "index": 50.68,
+  "index": 40.6,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 45.25,
-   "s2": 21.82,
-   "s3": 72.25,
+   "s1": 31.41,
+   "s2": 1.83,
+   "s3": 65.41,
    "s4": null,
-   "s5": 49.0
+   "s5": 47.24
   },
-  "prev_rank": 25,
-  "rank": 95,
+  "prev_rank": 95,
+  "rank": 146,
   "raw": {
-   "s1_stars_gain": 1288,
-   "s2_fork_delta": 93,
-   "s2_forks": 1578,
-   "s3_closed_issues": 24,
-   "s3_merged_prs": 48,
-   "s3_pr_authors": 12,
+   "s1_stars_gain": 1069,
+   "s2_fork_delta": -35,
+   "s2_forks": 1543,
+   "s3_closed_issues": 15,
+   "s3_merged_prs": 39,
+   "s3_pr_authors": 10,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -102,14 +115,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1079356098,
-  "star_rank": 111,
+  "star_rank": 138,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-21"
+  "week": "2026-11-28"
  },
  "mentions": {
   "week": {
@@ -123,65 +136,65 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 2
+   "weeks": 3
   }
  },
  "repo_id": 1079356098,
  "topics": [],
  "trend": [
   {
-   "avg": "—",
+   "avg": "60위",
    "key": "종합 순위",
-   "now": "95위",
-   "prev": "25위"
+   "now": "146위",
+   "prev": "95위"
   },
   {
-   "avg": "—",
+   "avg": "59.5",
    "key": "지수",
-   "now": "50.7",
-   "prev": "68.3"
+   "now": "40.6",
+   "prev": "50.7"
   },
   {
-   "avg": "—",
+   "avg": "2,225",
    "key": "스타 증가",
-   "now": "1,288",
-   "prev": "3,162"
+   "now": "1,069",
+   "prev": "1,288"
   },
   {
-   "avg": "—",
+   "avg": "57",
    "key": "머지 PR",
-   "now": "48",
-   "prev": "66"
+   "now": "39",
+   "prev": "48"
   },
   {
-   "avg": "—",
+   "avg": "10",
    "key": "PR 작성자",
-   "now": "12",
-   "prev": "9"
+   "now": "10",
+   "prev": "12"
   },
   {
-   "avg": "—",
+   "avg": "32",
    "key": "닫힌 이슈",
-   "now": "24",
-   "prev": "39"
+   "now": "15",
+   "prev": "24"
   },
   {
-   "avg": "—",
+   "avg": "0",
    "key": "HN·GeekNews 글",
    "now": "0",
    "prev": "0"
   },
   {
-   "avg": "—",
+   "avg": "1,532",
    "key": "포크 (누적)",
-   "now": "1,578",
-   "prev": "1,485"
+   "now": "1,543",
+   "prev": "1,578"
   },
   {
    "avg": "—",
    "key": "포크 증가",
-   "now": "93",
-   "prev": "—"
+   "now": "-35",
+   "prev": "93"
   }
  ]
 }

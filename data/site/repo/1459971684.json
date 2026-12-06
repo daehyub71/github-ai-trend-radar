@@ -28,42 +28,62 @@
    "index": 65.88,
    "rank": 34,
    "week": "2026-11-21"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 12.36,
+    "s2": 11.16,
+    "s3": 23.37,
+    "s4": 10.8,
+    "s5": 14.85
+   },
+   "index": 72.54,
+   "rank": 13,
+   "week": "2026-11-28"
   }
  ],
  "insights": [
   {
-   "big": "스타 1개당 다운로드 1회",
+   "big": "스타 1개당 다운로드 2회",
    "id": "I1",
    "signal": "s4",
-   "text": "패키지가 있는 후보 40개 중 36위 — 다운로드에 비해 관심이 큰 저장소입니다.",
+   "text": "패키지가 있는 후보 44개 중 33위.",
    "title": "사용 대비 관심"
   },
   {
-   "big": "스타 100개당 포크 7.6개",
+   "big": "4주 평균의 1.41배",
+   "id": "I2",
+   "signal": "s4",
+   "text": "11-21 주에 한 번에 48% 늘었습니다.",
+   "title": "다운로드 추세"
+  },
+  {
+   "big": "스타 100개당 포크 9.3개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 166개 중 123위.",
+   "text": "포크 증가가 있는 후보 165개 중 97위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 45명",
+   "big": "PR 작성자 44명",
    "id": "I4",
    "signal": "s3",
    "text": "",
    "title": "기여 폭"
   },
   {
-   "big": "2주 HN 1건 · 1점",
+   "big": "이번 주 글 2건 · 17점",
    "id": "I5",
    "signal": "s5",
-   "text": "언급 점수 합이 10 미만 — 커뮤니티 화제보다 사용으로 오른 저장소입니다.",
+   "text": "Hacker News 2건(17점).",
    "title": "언급"
   },
   {
-   "big": "28위 → 34위",
+   "big": "34위 → 13위",
    "id": "I7",
    "signal": "index",
-   "text": "2주 최고 28위(11-14 주), 최저 34위(이번 주).",
+   "text": "3주 최고 13위(이번 주), 최저 34위(11-21 주).",
    "title": "순위 이동"
   }
  ],
@@ -73,62 +93,62 @@
   "backfilled": false,
   "category": "코딩 에이전트·IDE",
   "contrib": {
-   "s1": 13.35,
-   "s2": 11.5,
-   "s3": 23.29,
-   "s4": 10.38,
-   "s5": 7.35
+   "s1": 12.36,
+   "s2": 11.16,
+   "s3": 23.37,
+   "s4": 10.8,
+   "s5": 14.85
   },
   "full_name": "erkamyaman/rust-anything",
-  "index": 65.88,
+  "index": 72.54,
   "missing": [],
   "pct": {
-   "s1": 89.0,
-   "s2": 76.67,
-   "s3": 93.17,
-   "s4": 34.62,
-   "s5": 49.0
+   "s1": 82.41,
+   "s2": 74.39,
+   "s3": 93.47,
+   "s4": 36.0,
+   "s5": 98.99
   },
-  "prev_rank": 28,
-  "rank": 34,
+  "prev_rank": 34,
+  "rank": 13,
   "raw": {
-   "s1_stars_gain": 4048,
-   "s2_fork_delta": 308,
-   "s2_forks": 913,
-   "s3_closed_issues": 259,
-   "s3_merged_prs": 322,
-   "s3_pr_authors": 45,
+   "s1_stars_gain": 3261,
+   "s2_fork_delta": 304,
+   "s2_forks": 1217,
+   "s3_closed_issues": 311,
+   "s3_merged_prs": 334,
+   "s3_pr_authors": 44,
    "s4_dependents": 0,
-   "s4_downloads": 4989,
+   "s4_downloads": 5908,
    "s4_packages": "npm:rust-anything",
    "s5_gn_points": 0,
    "s5_gn_topics": 0,
-   "s5_hn_points": 0,
-   "s5_hn_stories": 0
+   "s5_hn_points": 17,
+   "s5_hn_stories": 2
   },
   "repo_id": 1459971684,
-  "star_rank": 23,
+  "star_rank": 36,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "ok",
    "s5_status": "ok"
   },
-  "week": "2026-11-21"
+  "week": "2026-11-28"
  },
  "mentions": {
   "week": {
    "gn_points": 0,
    "gn_topics": 0,
-   "hn_points": 0,
-   "hn_stories": 0
+   "hn_points": 17,
+   "hn_stories": 2
   },
   "window": {
    "gn_points": 0,
    "gn_topics": 0,
-   "hn_points": 1,
-   "hn_stories": 1,
-   "weeks": 2
+   "hn_points": 18,
+   "hn_stories": 3,
+   "weeks": 3
   }
  },
  "repo_id": 1459971684,
@@ -156,64 +176,64 @@
  ],
  "trend": [
   {
-   "avg": "—",
+   "avg": "31위",
    "key": "종합 순위",
-   "now": "34위",
-   "prev": "28위"
+   "now": "13위",
+   "prev": "34위"
   },
   {
-   "avg": "—",
+   "avg": "67.0",
    "key": "지수",
-   "now": "65.9",
-   "prev": "68.2"
+   "now": "72.5",
+   "prev": "65.9"
   },
   {
-   "avg": "—",
+   "avg": "5,464",
    "key": "스타 증가",
-   "now": "4,048",
-   "prev": "6,879"
+   "now": "3,261",
+   "prev": "4,048"
   },
   {
-   "avg": "—",
+   "avg": "4,176",
    "key": "주간 다운로드",
-   "now": "4,989",
-   "prev": "3,364"
+   "now": "5,908",
+   "prev": "4,989"
   },
   {
-   "avg": "—",
+   "avg": "191",
    "key": "머지 PR",
-   "now": "322",
-   "prev": "60"
+   "now": "334",
+   "prev": "322"
   },
   {
-   "avg": "—",
+   "avg": "30",
    "key": "PR 작성자",
-   "now": "45",
-   "prev": "15"
+   "now": "44",
+   "prev": "45"
   },
   {
-   "avg": "—",
+   "avg": "156",
    "key": "닫힌 이슈",
-   "now": "259",
-   "prev": "53"
+   "now": "311",
+   "prev": "259"
   },
   {
-   "avg": "—",
+   "avg": "0",
    "key": "HN·GeekNews 글",
-   "now": "0",
-   "prev": "1"
+   "now": "2",
+   "prev": "0"
   },
   {
-   "avg": "—",
+   "avg": "759",
    "key": "포크 (누적)",
-   "now": "913",
-   "prev": "605"
+   "now": "1,217",
+   "prev": "913"
   },
   {
    "avg": "—",
    "key": "포크 증가",
-   "now": "308",
-   "prev": "—"
+   "now": "304",
+   "prev": "308"
   }
  ]
 }

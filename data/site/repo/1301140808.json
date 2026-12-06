@@ -93,6 +93,19 @@
    "index": 28.91,
    "rank": 183,
    "week": "2026-11-01"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 1.15,
+    "s2": 0.0,
+    "s3": 3.77,
+    "s4": 11.07,
+    "s5": 8.34
+   },
+   "index": 24.32,
+   "rank": 186,
+   "week": "2026-11-28"
   }
  ],
  "insights": [
@@ -100,42 +113,35 @@
    "big": "스타 1개당 다운로드 2회",
    "id": "I1",
    "signal": "s4",
-   "text": "패키지가 있는 후보 47개 중 36위.",
+   "text": "패키지가 있는 후보 44개 중 34위.",
    "title": "사용 대비 관심"
   },
   {
-   "big": "4주 평균의 1.20배",
-   "id": "I2",
-   "signal": "s4",
-   "text": "10-25 주에 한 번에 81% 늘었습니다.",
-   "title": "다운로드 추세"
-  },
-  {
-   "big": "누적 포크 1,795",
+   "big": "누적 포크 1,933",
    "id": "I3",
    "signal": "s2",
    "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 1명",
+   "big": "PR 작성자 0명",
    "id": "I4",
    "signal": "s3",
-   "text": "12주 첫 주 0명 — 기여하는 사람이 늘고 있습니다.",
+   "text": "4주 전 1명, 7주 첫 주 1명 — 기여하는 사람이 줄었습니다.",
    "title": "기여 폭"
   },
   {
-   "big": "12주 언급 0건",
+   "big": "7주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제보다 사용으로 오른 저장소입니다.",
    "title": "언급"
   },
   {
-   "big": "189위 → 183위",
+   "big": "186위 (처음)",
    "id": "I7",
    "signal": "index",
-   "text": "12주 최고 174위(08-23 주), 최저 196위(10-18 주).",
+   "text": "7주 최고 183위(11-01 주), 최저 196위(10-18 주).",
    "title": "순위 이동"
   }
  ],
@@ -145,35 +151,35 @@
   "backfilled": false,
   "category": "멀티모달(이미지·음성·영상)",
   "contrib": {
-   "s1": 1.64,
+   "s1": 1.15,
    "s2": 0.0,
-   "s3": 7.76,
-   "s4": 11.13,
-   "s5": 8.38
+   "s3": 3.77,
+   "s4": 11.07,
+   "s5": 8.34
   },
   "full_name": "img2threejs/img2threejs",
-  "index": 28.91,
+  "index": 24.32,
   "missing": [
    "s2"
   ],
   "pct": {
-   "s1": 9.3,
+   "s1": 6.53,
    "s2": null,
-   "s3": 26.38,
-   "s4": 31.52,
-   "s5": 47.49
+   "s3": 12.81,
+   "s4": 31.35,
+   "s5": 47.24
   },
-  "prev_rank": 189,
-  "rank": 183,
+  "prev_rank": null,
+  "rank": 186,
   "raw": {
-   "s1_stars_gain": 817,
+   "s1_stars_gain": 711,
    "s2_fork_delta": null,
-   "s2_forks": 1795,
+   "s2_forks": 1933,
    "s3_closed_issues": 0,
-   "s3_merged_prs": 3,
-   "s3_pr_authors": 1,
+   "s3_merged_prs": 0,
+   "s3_pr_authors": 0,
    "s4_dependents": 0,
-   "s4_downloads": 1765,
+   "s4_downloads": 1260,
    "s4_packages": "npm:img2threejs",
    "s5_gn_points": 0,
    "s5_gn_topics": 0,
@@ -181,14 +187,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1301140808,
-  "star_rank": 182,
+  "star_rank": 187,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "ok",
    "s5_status": "ok"
   },
-  "week": "2026-11-01"
+  "week": "2026-11-28"
  },
  "mentions": {
   "week": {
@@ -202,7 +208,7 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 12
+   "weeks": 7
   }
  },
  "repo_id": 1301140808,
@@ -220,57 +226,57 @@
  ],
  "trend": [
   {
-   "avg": "192위",
+   "avg": "—",
    "key": "종합 순위",
-   "now": "183위",
-   "prev": "189위"
+   "now": "186위",
+   "prev": "—"
   },
   {
-   "avg": "24.1",
+   "avg": "—",
    "key": "지수",
-   "now": "28.9",
-   "prev": "25.0"
+   "now": "24.3",
+   "prev": "—"
   },
   {
-   "avg": "842",
+   "avg": "—",
    "key": "스타 증가",
-   "now": "817",
-   "prev": "790"
+   "now": "711",
+   "prev": "—"
   },
   {
-   "avg": "1,471",
+   "avg": "—",
    "key": "주간 다운로드",
-   "now": "1,765",
-   "prev": "1,894"
+   "now": "1,260",
+   "prev": "—"
   },
   {
-   "avg": "2",
+   "avg": "—",
    "key": "머지 PR",
-   "now": "3",
-   "prev": "1"
+   "now": "0",
+   "prev": "—"
   },
   {
-   "avg": "1",
+   "avg": "—",
    "key": "PR 작성자",
-   "now": "1",
-   "prev": "1"
+   "now": "0",
+   "prev": "—"
   },
   {
-   "avg": "0",
+   "avg": "—",
    "key": "닫힌 이슈",
    "now": "0",
-   "prev": "0"
+   "prev": "—"
   },
   {
-   "avg": "0",
+   "avg": "—",
    "key": "HN·GeekNews 글",
    "now": "0",
-   "prev": "0"
+   "prev": "—"
   },
   {
    "avg": "—",
    "key": "포크 (누적)",
-   "now": "1,795",
+   "now": "1,933",
    "prev": "—"
   }
  ]

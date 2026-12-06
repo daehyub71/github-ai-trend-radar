@@ -132,35 +132,48 @@
    "index": 62.18,
    "rank": 47,
    "week": "2026-11-21"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 14.86,
+    "s2": 13.78,
+    "s3": 18.6,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "index": 57.37,
+   "rank": 59,
+   "week": "2026-11-28"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 13.6개",
+   "big": "스타 100개당 포크 11.0개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 166개 중 51위.",
+   "text": "포크 증가가 있는 후보 165개 중 78위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 1명",
+   "big": "PR 작성자 6명",
    "id": "I4",
    "signal": "s3",
-   "text": "11주 첫 주 8명 — 기여하는 사람이 줄었습니다.",
+   "text": "4주 전 0명, 12주 첫 주 8명.",
    "title": "기여 폭"
   },
   {
-   "big": "11주 HN 2건 · 6점",
+   "big": "12주 HN 2건 · 6점",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "31위 → 47위",
+   "big": "47위 → 59위",
    "id": "I7",
    "signal": "index",
-   "text": "11주 최고 20위(09-13 주), 최저 152위(10-04 주).",
+   "text": "12주 최고 20위(09-13 주), 최저 152위(10-04 주).",
    "title": "순위 이동"
   }
  ],
@@ -170,33 +183,33 @@
   "backfilled": false,
   "category": "MCP 서버·도구",
   "contrib": {
-   "s1": 18.0,
-   "s2": 18.83,
-   "s3": 14.85,
+   "s1": 14.86,
+   "s2": 13.78,
+   "s3": 18.6,
    "s4": 0.0,
-   "s5": 10.5
+   "s5": 10.12
   },
   "full_name": "jub0t/Concat",
-  "index": 62.18,
+  "index": 57.37,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 84.0,
-   "s2": 87.88,
-   "s3": 41.58,
+   "s1": 69.35,
+   "s2": 64.33,
+   "s3": 52.09,
    "s4": null,
-   "s5": 49.0
+   "s5": 47.24
   },
-  "prev_rank": 31,
-  "rank": 47,
+  "prev_rank": 47,
+  "rank": 59,
   "raw": {
-   "s1_stars_gain": 3313,
-   "s2_fork_delta": 451,
-   "s2_forks": 2827,
-   "s3_closed_issues": 13,
-   "s3_merged_prs": 1,
-   "s3_pr_authors": 1,
+   "s1_stars_gain": 2212,
+   "s2_fork_delta": 244,
+   "s2_forks": 3071,
+   "s3_closed_issues": 14,
+   "s3_merged_prs": 7,
+   "s3_pr_authors": 6,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -206,14 +219,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1346499044,
-  "star_rank": 33,
+  "star_rank": 62,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-21"
+  "week": "2026-11-28"
  },
  "mentions": {
   "week": {
@@ -227,7 +240,7 @@
    "gn_topics": 0,
    "hn_points": 6,
    "hn_stories": 2,
-   "weeks": 11
+   "weeks": 12
   }
  },
  "repo_id": 1346499044,
@@ -250,58 +263,58 @@
  ],
  "trend": [
   {
-   "avg": "69위",
+   "avg": "64위",
    "key": "종합 순위",
-   "now": "47위",
-   "prev": "31위"
+   "now": "59위",
+   "prev": "47위"
   },
   {
-   "avg": "57.5",
+   "avg": "58.6",
    "key": "지수",
-   "now": "62.2",
-   "prev": "67.5"
+   "now": "57.4",
+   "prev": "62.2"
   },
   {
-   "avg": "2,106",
+   "avg": "2,408",
    "key": "스타 증가",
-   "now": "3,313",
-   "prev": "1,873"
-  },
-  {
-   "avg": "5",
-   "key": "머지 PR",
-   "now": "1",
-   "prev": "11"
+   "now": "2,212",
+   "prev": "3,313"
   },
   {
    "avg": "4",
-   "key": "PR 작성자",
-   "now": "1",
-   "prev": "7"
+   "key": "머지 PR",
+   "now": "7",
+   "prev": "1"
   },
   {
-   "avg": "44",
+   "avg": "3",
+   "key": "PR 작성자",
+   "now": "6",
+   "prev": "1"
+  },
+  {
+   "avg": "36",
    "key": "닫힌 이슈",
-   "now": "13",
-   "prev": "12"
+   "now": "14",
+   "prev": "13"
   },
   {
    "avg": "0",
    "key": "HN·GeekNews 글",
    "now": "0",
-   "prev": "1"
+   "prev": "0"
   },
   {
-   "avg": "2,233",
+   "avg": "2,382",
    "key": "포크 (누적)",
-   "now": "2,827",
-   "prev": "2,376"
+   "now": "3,071",
+   "prev": "2,827"
   },
   {
-   "avg": "—",
+   "avg": "313",
    "key": "포크 증가",
-   "now": "451",
-   "prev": "175"
+   "now": "244",
+   "prev": "451"
   }
  ]
 }

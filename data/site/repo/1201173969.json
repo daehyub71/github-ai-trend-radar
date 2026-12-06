@@ -210,35 +210,48 @@
    "index": 46.89,
    "rank": 110,
    "week": "2026-11-21"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 12.49,
+    "s2": 6.66,
+    "s3": 13.28,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "index": 42.56,
+   "rank": 138,
+   "week": "2026-11-28"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 6.6개",
+   "big": "스타 100개당 포크 6.2개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 166개 중 140위.",
+   "text": "포크 증가가 있는 후보 165개 중 141위.",
    "title": "포크 비율"
   },
   {
    "big": "PR 작성자 1명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 1명, 12주 첫 주 1명.",
+   "text": "4주 전 2명, 12주 첫 주 1명.",
    "title": "기여 폭"
   },
   {
-   "big": "12주 HN 1건 · 2점",
+   "big": "12주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "143위 → 110위",
+   "big": "110위 → 138위",
    "id": "I7",
    "signal": "index",
-   "text": "12주 최고 45위(09-06 주), 최저 143위(11-14 주).",
+   "text": "12주 최고 60위(10-11 주), 최저 143위(11-14 주).",
    "title": "순위 이동"
   }
  ],
@@ -248,32 +261,32 @@
   "backfilled": false,
   "category": "에이전트 스킬·프롬프트",
   "contrib": {
-   "s1": 12.8,
-   "s2": 6.95,
-   "s3": 16.64,
+   "s1": 12.49,
+   "s2": 6.66,
+   "s3": 13.28,
    "s4": 0.0,
-   "s5": 10.5
+   "s5": 10.12
   },
   "full_name": "JuliusBrussee/caveman",
-  "index": 46.89,
+  "index": 42.56,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 59.75,
-   "s2": 32.42,
-   "s3": 46.58,
+   "s1": 58.29,
+   "s2": 31.1,
+   "s3": 37.19,
    "s4": null,
-   "s5": 49.0
+   "s5": 47.24
   },
-  "prev_rank": 143,
-  "rank": 110,
+  "prev_rank": 110,
+  "rank": 138,
   "raw": {
-   "s1_stars_gain": 1666,
-   "s2_fork_delta": 110,
-   "s2_forks": 7227,
-   "s3_closed_issues": 19,
-   "s3_merged_prs": 4,
+   "s1_stars_gain": 1747,
+   "s2_fork_delta": 108,
+   "s2_forks": 7335,
+   "s3_closed_issues": 1,
+   "s3_merged_prs": 11,
    "s3_pr_authors": 1,
    "s4_dependents": null,
    "s4_downloads": null,
@@ -284,14 +297,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1201173969,
-  "star_rank": 82,
+  "star_rank": 84,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-21"
+  "week": "2026-11-28"
  },
  "mentions": {
   "week": {
@@ -303,8 +316,8 @@
   "window": {
    "gn_points": 0,
    "gn_topics": 0,
-   "hn_points": 2,
-   "hn_stories": 1,
+   "hn_points": 0,
+   "hn_stories": 0,
    "weeks": 12
   }
  },
@@ -323,28 +336,28 @@
  ],
  "trend": [
   {
-   "avg": "109위",
+   "avg": "110위",
    "key": "종합 순위",
-   "now": "110위",
-   "prev": "143위"
+   "now": "138위",
+   "prev": "110위"
   },
   {
-   "avg": "47.2",
+   "avg": "46.8",
    "key": "지수",
-   "now": "46.9",
-   "prev": "38.4"
+   "now": "42.6",
+   "prev": "46.9"
   },
   {
-   "avg": "1,987",
+   "avg": "1,946",
    "key": "스타 증가",
-   "now": "1,666",
-   "prev": "2,215"
+   "now": "1,747",
+   "prev": "1,666"
   },
   {
    "avg": "6",
    "key": "머지 PR",
-   "now": "4",
-   "prev": "1"
+   "now": "11",
+   "prev": "4"
   },
   {
    "avg": "2",
@@ -353,10 +366,10 @@
    "prev": "1"
   },
   {
-   "avg": "14",
+   "avg": "15",
    "key": "닫힌 이슈",
-   "now": "19",
-   "prev": "0"
+   "now": "1",
+   "prev": "19"
   },
   {
    "avg": "0",
@@ -365,16 +378,16 @@
    "prev": "0"
   },
   {
-   "avg": "7,033",
+   "avg": "7,082",
    "key": "포크 (누적)",
-   "now": "7,227",
-   "prev": "7,117"
+   "now": "7,335",
+   "prev": "7,227"
   },
   {
-   "avg": "—",
+   "avg": "94",
    "key": "포크 증가",
-   "now": "110",
-   "prev": "77"
+   "now": "108",
+   "prev": "110"
   }
  ]
 }

@@ -1,0 +1,202 @@
+{
+ "category": "MCP 서버·도구",
+ "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+ "full_name": "INK-Q/agy-fast",
+ "history": [
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 11.26,
+    "s2": 0.0,
+    "s3": 18.57,
+    "s4": 11.89,
+    "s5": 8.34
+   },
+   "index": 50.06,
+   "rank": 99,
+   "week": "2026-11-28"
+  }
+ ],
+ "insights": [
+  {
+   "big": "스타 1개당 다운로드 2회",
+   "id": "I1",
+   "signal": "s4",
+   "text": "패키지가 있는 후보 44개 중 32위.",
+   "title": "사용 대비 관심"
+  },
+  {
+   "big": "누적 포크 214",
+   "id": "I3",
+   "signal": "s2",
+   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "title": "포크 비율"
+  },
+  {
+   "big": "PR 작성자 13명",
+   "id": "I4",
+   "signal": "s3",
+   "text": "",
+   "title": "기여 폭"
+  },
+  {
+   "big": "1주 언급 0건",
+   "id": "I5",
+   "signal": "s5",
+   "text": "언급 점수 합이 10 미만 — 커뮤니티 화제보다 사용으로 오른 저장소입니다.",
+   "title": "언급"
+  },
+  {
+   "big": "99위 (처음)",
+   "id": "I7",
+   "signal": "index",
+   "text": "",
+   "title": "순위 이동"
+  }
+ ],
+ "insights_version": 1,
+ "language": "TypeScript",
+ "latest": {
+  "backfilled": false,
+  "category": "MCP 서버·도구",
+  "contrib": {
+   "s1": 11.26,
+   "s2": 0.0,
+   "s3": 18.57,
+   "s4": 11.89,
+   "s5": 8.34
+  },
+  "full_name": "INK-Q/agy-fast",
+  "index": 50.06,
+  "missing": [
+   "s2"
+  ],
+  "pct": {
+   "s1": 63.82,
+   "s2": null,
+   "s3": 63.15,
+   "s4": 33.68,
+   "s5": 47.24
+  },
+  "prev_rank": null,
+  "rank": 99,
+  "raw": {
+   "s1_stars_gain": 1968,
+   "s2_fork_delta": null,
+   "s2_forks": 214,
+   "s3_closed_issues": 11,
+   "s3_merged_prs": 22,
+   "s3_pr_authors": 13,
+   "s4_dependents": 0,
+   "s4_downloads": 3615,
+   "s4_packages": "npm:agy-fast",
+   "s5_gn_points": 0,
+   "s5_gn_topics": 0,
+   "s5_hn_points": 0,
+   "s5_hn_stories": 0
+  },
+  "repo_id": 1463683138,
+  "star_rank": 73,
+  "status": {
+   "s2_status": "ok",
+   "s3_status": "ok",
+   "s4_status": "ok",
+   "s5_status": "ok"
+  },
+  "week": "2026-11-28"
+ },
+ "mentions": {
+  "week": {
+   "gn_points": 0,
+   "gn_topics": 0,
+   "hn_points": 0,
+   "hn_stories": 0
+  },
+  "window": {
+   "gn_points": 0,
+   "gn_topics": 0,
+   "hn_points": 0,
+   "hn_stories": 0,
+   "weeks": 1
+  }
+ },
+ "repo_id": 1463683138,
+ "topics": [
+  "ai-agent",
+  "ai-coding",
+  "antigravity",
+  "antigravity-cli",
+  "antigravity-ide",
+  "antigravity-plugins",
+  "coding-agent",
+  "context-optimization",
+  "developer-productivity",
+  "developer-tools",
+  "gemini",
+  "google-antigravity",
+  "latency-optimization",
+  "mcp",
+  "mcp-plugin",
+  "mcp-server",
+  "model-context-protocol",
+  "performance",
+  "plugin",
+  "token-optimization"
+ ],
+ "trend": [
+  {
+   "avg": "—",
+   "key": "종합 순위",
+   "now": "99위",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "지수",
+   "now": "50.1",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "스타 증가",
+   "now": "1,968",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "주간 다운로드",
+   "now": "3,615",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "머지 PR",
+   "now": "22",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "PR 작성자",
+   "now": "13",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "닫힌 이슈",
+   "now": "11",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "HN·GeekNews 글",
+   "now": "0",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "포크 (누적)",
+   "now": "214",
+   "prev": "—"
+  }
+ ]
+}

@@ -197,21 +197,34 @@
    "index": 57.34,
    "rank": 68,
    "week": "2026-11-21"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 0.86,
+    "s2": 4.97,
+    "s3": 18.16,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "index": 34.1,
+   "rank": 167,
+   "week": "2026-11-28"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 12.0개",
+   "big": "스타 100개당 포크 14.0개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 166개 중 60위.",
+   "text": "포크 증가가 있는 후보 165개 중 48위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 39명",
+   "big": "PR 작성자 5명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 0명, 12주 첫 주 5명 — 기여하는 사람이 늘고 있습니다.",
+   "text": "12주 첫 주 10명 — 기여하는 사람이 줄었습니다.",
    "title": "기여 폭"
   },
   {
@@ -222,7 +235,7 @@
    "title": "언급"
   },
   {
-   "big": "179위 → 68위",
+   "big": "68위 → 167위",
    "id": "I7",
    "signal": "index",
    "text": "12주 최고 28위(09-13 주), 최저 193위(11-08 주).",
@@ -235,33 +248,33 @@
   "backfilled": false,
   "category": "기타 AI",
   "contrib": {
-   "s1": 8.68,
-   "s2": 9.35,
-   "s3": 28.81,
+   "s1": 0.86,
+   "s2": 4.97,
+   "s3": 18.16,
    "s4": 0.0,
-   "s5": 10.5
+   "s5": 10.12
   },
   "full_name": "bojieli/ai-agent-book",
-  "index": 57.34,
+  "index": 34.1,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 40.5,
-   "s2": 43.64,
-   "s3": 80.67,
+   "s1": 4.02,
+   "s2": 23.17,
+   "s3": 50.84,
    "s4": null,
-   "s5": 49.0
+   "s5": 47.24
   },
-  "prev_rank": 179,
-  "rank": 68,
+  "prev_rank": 68,
+  "rank": 167,
   "raw": {
-   "s1_stars_gain": 1235,
-   "s2_fork_delta": 148,
-   "s2_forks": 7077,
-   "s3_closed_issues": 27,
-   "s3_merged_prs": 72,
-   "s3_pr_authors": 39,
+   "s1_stars_gain": 680,
+   "s2_fork_delta": 95,
+   "s2_forks": 7172,
+   "s3_closed_issues": 1,
+   "s3_merged_prs": 43,
+   "s3_pr_authors": 5,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -271,14 +284,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1053118194,
-  "star_rank": 120,
+  "star_rank": 192,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-21"
+  "week": "2026-11-28"
  },
  "mentions": {
   "week": {
@@ -313,40 +326,40 @@
  ],
  "trend": [
   {
-   "avg": "184위",
+   "avg": "147위",
    "key": "종합 순위",
-   "now": "68위",
-   "prev": "179위"
+   "now": "167위",
+   "prev": "68위"
   },
   {
-   "avg": "27.1",
+   "avg": "36.9",
    "key": "지수",
-   "now": "57.3",
-   "prev": "30.4"
+   "now": "34.1",
+   "prev": "57.3"
   },
   {
-   "avg": "952",
+   "avg": "1,001",
    "key": "스타 증가",
-   "now": "1,235",
-   "prev": "1,044"
+   "now": "680",
+   "prev": "1,235"
   },
   {
-   "avg": "0",
+   "avg": "24",
    "key": "머지 PR",
-   "now": "72",
-   "prev": "0"
+   "now": "43",
+   "prev": "72"
   },
   {
-   "avg": "0",
+   "avg": "13",
    "key": "PR 작성자",
-   "now": "39",
-   "prev": "0"
+   "now": "5",
+   "prev": "39"
   },
   {
-   "avg": "0",
+   "avg": "9",
    "key": "닫힌 이슈",
-   "now": "27",
-   "prev": "0"
+   "now": "1",
+   "prev": "27"
   },
   {
    "avg": "0",
@@ -355,16 +368,16 @@
    "prev": "0"
   },
   {
-   "avg": "6,864",
+   "avg": "6,935",
    "key": "포크 (누적)",
-   "now": "7,077",
-   "prev": "6,929"
+   "now": "7,172",
+   "prev": "7,077"
   },
   {
-   "avg": "—",
+   "avg": "139",
    "key": "포크 증가",
-   "now": "148",
-   "prev": "130"
+   "now": "95",
+   "prev": "148"
   }
  ]
 }

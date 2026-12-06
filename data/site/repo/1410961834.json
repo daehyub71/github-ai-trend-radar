@@ -41,35 +41,48 @@
    "index": 82.63,
    "rank": 4,
    "week": "2026-11-21"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 21.11,
+    "s2": 21.3,
+    "s3": 30.84,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "index": 83.36,
+   "rank": 4,
+   "week": "2026-11-28"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 32.6개",
+   "big": "스타 100개당 포크 30.8개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 166개 중 6위 — 직접 고쳐 쓰려는 수요가 큰 편입니다.",
+   "text": "포크 증가가 있는 후보 165개 중 4위 — 직접 고쳐 쓰려는 수요가 큰 편입니다.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 34명",
+   "big": "PR 작성자 46명",
    "id": "I4",
    "signal": "s3",
    "text": "",
    "title": "기여 폭"
   },
   {
-   "big": "3주 HN 2건 · 4점",
+   "big": "4주 HN 2건 · 4점",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "1위 → 4위",
+   "big": "4위 → 4위",
    "id": "I7",
    "signal": "index",
-   "text": "3주 최고 1위(11-14 주), 최저 89위(11-08 주).",
+   "text": "4주 최고 1위(11-14 주), 최저 89위(11-08 주).",
    "title": "순위 이동"
   }
  ],
@@ -79,33 +92,33 @@
   "backfilled": false,
   "category": "에이전트 프레임워크",
   "contrib": {
-   "s1": 21.0,
-   "s2": 21.43,
-   "s3": 29.7,
+   "s1": 21.11,
+   "s2": 21.3,
+   "s3": 30.84,
    "s4": 0.0,
-   "s5": 10.5
+   "s5": 10.12
   },
   "full_name": "BaaRai/ARTEX",
-  "index": 82.63,
+  "index": 83.36,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 98.0,
-   "s2": 100.0,
-   "s3": 83.17,
+   "s1": 98.49,
+   "s2": 99.39,
+   "s3": 86.35,
    "s4": null,
-   "s5": 49.0
+   "s5": 47.24
   },
-  "prev_rank": 1,
+  "prev_rank": 4,
   "rank": 4,
   "raw": {
-   "s1_stars_gain": 9876,
-   "s2_fork_delta": 3222,
-   "s2_forks": 9131,
-   "s3_closed_issues": 39,
-   "s3_merged_prs": 105,
-   "s3_pr_authors": 34,
+   "s1_stars_gain": 8616,
+   "s2_fork_delta": 2653,
+   "s2_forks": 11784,
+   "s3_closed_issues": 43,
+   "s3_merged_prs": 176,
+   "s3_pr_authors": 46,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -115,14 +128,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1410961834,
-  "star_rank": 5,
+  "star_rank": 4,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-21"
+  "week": "2026-11-28"
  },
  "mentions": {
   "week": {
@@ -136,7 +149,7 @@
    "gn_topics": 0,
    "hn_points": 4,
    "hn_stories": 2,
-   "weeks": 3
+   "weeks": 4
   }
  },
  "repo_id": 1410961834,
@@ -164,58 +177,58 @@
  ],
  "trend": [
   {
-   "avg": "45위",
+   "avg": "31위",
    "key": "종합 순위",
    "now": "4위",
-   "prev": "1위"
+   "prev": "4위"
   },
   {
-   "avg": "73.0",
+   "avg": "76.2",
    "key": "지수",
-   "now": "82.6",
-   "prev": "93.5"
+   "now": "83.4",
+   "prev": "82.6"
   },
   {
-   "avg": "6,440",
+   "avg": "7,585",
    "key": "스타 증가",
-   "now": "9,876",
-   "prev": "11,153"
+   "now": "8,616",
+   "prev": "9,876"
   },
   {
-   "avg": "110",
+   "avg": "108",
    "key": "머지 PR",
-   "now": "105",
-   "prev": "144"
+   "now": "176",
+   "prev": "105"
   },
   {
-   "avg": "16",
+   "avg": "22",
    "key": "PR 작성자",
-   "now": "34",
-   "prev": "28"
+   "now": "46",
+   "prev": "34"
   },
   {
-   "avg": "19",
+   "avg": "26",
    "key": "닫힌 이슈",
-   "now": "39",
-   "prev": "36"
+   "now": "43",
+   "prev": "39"
   },
   {
    "avg": "1",
    "key": "HN·GeekNews 글",
    "now": "0",
-   "prev": "2"
+   "prev": "0"
   },
   {
-   "avg": "3,858",
+   "avg": "5,616",
    "key": "포크 (누적)",
-   "now": "9,131",
-   "prev": "5,909"
+   "now": "11,784",
+   "prev": "9,131"
   },
   {
-   "avg": "—",
+   "avg": "3,662",
    "key": "포크 증가",
-   "now": "3,222",
-   "prev": "4,101"
+   "now": "2,653",
+   "prev": "3,222"
   }
  ]
 }

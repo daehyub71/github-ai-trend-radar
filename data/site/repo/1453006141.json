@@ -1,6 +1,6 @@
 {
  "category": "AI 앱·서비스",
- "description": null,
+ "description": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint files; MCP for Claude, ChatGPT, Codex.",
  "full_name": "XinaTian/MROffice",
  "history": [
   {
@@ -15,14 +15,27 @@
    "index": 44.36,
    "rank": 126,
    "week": "2026-11-21"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 8.61,
+    "s2": 0.0,
+    "s3": 4.58,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "index": 23.31,
+   "rank": 188,
+   "week": "2026-11-28"
   }
  ],
  "insights": [
   {
-   "big": "누적 포크 441",
+   "big": "스타 100개당 포크 -12.6개",
    "id": "I3",
    "signal": "s2",
-   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "text": "포크 증가가 있는 후보 165개 중 165위.",
    "title": "포크 비율"
   },
   {
@@ -33,51 +46,50 @@
    "title": "기여 폭"
   },
   {
-   "big": "1주 언급 0건",
+   "big": "2주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "126위 (처음)",
+   "big": "126위 → 188위",
    "id": "I7",
    "signal": "index",
-   "text": "",
+   "text": "2주 최고 126위(11-21 주), 최저 188위(이번 주).",
    "title": "순위 이동"
   }
  ],
  "insights_version": 1,
- "language": null,
+ "language": "TypeScript",
  "latest": {
   "backfilled": false,
   "category": "AI 앱·서비스",
   "contrib": {
-   "s1": 24.82,
+   "s1": 8.61,
    "s2": 0.0,
-   "s3": 6.17,
+   "s3": 4.58,
    "s4": 0.0,
-   "s5": 13.36
+   "s5": 10.12
   },
   "full_name": "XinaTian/MROffice",
-  "index": 44.36,
+  "index": 23.31,
   "missing": [
-   "s2",
    "s4"
   ],
   "pct": {
-   "s1": 91.0,
-   "s2": null,
-   "s3": 13.58,
+   "s1": 40.2,
+   "s2": 0.0,
+   "s3": 12.81,
    "s4": null,
-   "s5": 49.0
+   "s5": 47.24
   },
-  "prev_rank": null,
-  "rank": 126,
+  "prev_rank": 126,
+  "rank": 188,
   "raw": {
-   "s1_stars_gain": 4395,
-   "s2_fork_delta": null,
-   "s2_forks": 441,
+   "s1_stars_gain": 1235,
+   "s2_fork_delta": -155,
+   "s2_forks": 286,
    "s3_closed_issues": 0,
    "s3_merged_prs": 0,
    "s3_pr_authors": 0,
@@ -90,14 +102,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1453006141,
-  "star_rank": 19,
+  "star_rank": 120,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-21"
+  "week": "2026-11-28"
  },
  "mentions": {
   "week": {
@@ -111,58 +123,85 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 1
+   "weeks": 2
   }
  },
  "repo_id": 1453006141,
- "topics": [],
+ "topics": [
+  "ai",
+  "ai-agent",
+  "claude-code",
+  "codex",
+  "copilot",
+  "cursor",
+  "document-editor",
+  "docx",
+  "embed",
+  "excel",
+  "mcp",
+  "mcp-server",
+  "microsoft-office-alternative",
+  "office-suite",
+  "pdf-editor",
+  "powerpoint",
+  "pptx",
+  "spreadsheet",
+  "word",
+  "xlsx"
+ ],
  "trend": [
   {
    "avg": "—",
    "key": "종합 순위",
-   "now": "126위",
-   "prev": "—"
+   "now": "188위",
+   "prev": "126위"
   },
   {
    "avg": "—",
    "key": "지수",
-   "now": "44.4",
-   "prev": "—"
+   "now": "23.3",
+   "prev": "44.4"
   },
   {
    "avg": "—",
    "key": "스타 증가",
-   "now": "4,395",
-   "prev": "—"
+   "now": "1,235",
+   "prev": "4,395"
   },
   {
    "avg": "—",
    "key": "머지 PR",
    "now": "0",
-   "prev": "—"
+   "prev": "0"
   },
   {
    "avg": "—",
    "key": "PR 작성자",
    "now": "0",
-   "prev": "—"
+   "prev": "0"
   },
   {
    "avg": "—",
    "key": "닫힌 이슈",
    "now": "0",
-   "prev": "—"
+   "prev": "0"
   },
   {
    "avg": "—",
    "key": "HN·GeekNews 글",
    "now": "0",
-   "prev": "—"
+   "prev": "0"
   },
   {
    "avg": "—",
    "key": "포크 (누적)",
-   "now": "441",
+   "now": "286",
+   "prev": "441"
+  },
+  {
+   "avg": "—",
+   "key": "포크 증가",
+   "now": "-155",
    "prev": "—"
   }
  ]

@@ -132,35 +132,48 @@
    "index": 29.59,
    "rank": 178,
    "week": "2026-11-21"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 0.16,
+    "s2": 5.23,
+    "s3": 7.48,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "index": 22.99,
+   "rank": 189,
+   "week": "2026-11-28"
   }
  ],
  "insights": [
   {
-   "big": "누적 포크 13,188",
+   "big": "스타 100개당 포크 15.0개",
    "id": "I3",
    "signal": "s2",
-   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "text": "포크 증가가 있는 후보 165개 중 42위.",
    "title": "포크 비율"
   },
   {
    "big": "PR 작성자 0명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 0명, 11주 첫 주 0명.",
+   "text": "4주 전 0명, 12주 첫 주 0명.",
    "title": "기여 폭"
   },
   {
-   "big": "11주 언급 0건",
+   "big": "12주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "178위 (처음)",
+   "big": "178위 → 189위",
    "id": "I7",
    "signal": "index",
-   "text": "11주 최고 136위(10-04 주), 최저 188위(11-08 주).",
+   "text": "12주 최고 136위(10-04 주), 최저 189위(이번 주).",
    "title": "순위 이동"
   }
  ],
@@ -170,32 +183,31 @@
   "backfilled": false,
   "category": "AI 앱·서비스",
   "contrib": {
-   "s1": 6.0,
-   "s2": 0.0,
-   "s3": 10.23,
+   "s1": 0.16,
+   "s2": 5.23,
+   "s3": 7.48,
    "s4": 0.0,
-   "s5": 13.36
+   "s5": 10.12
   },
   "full_name": "666ghj/MiroFish",
-  "index": 29.59,
+  "index": 22.99,
   "missing": [
-   "s2",
    "s4"
   ],
   "pct": {
-   "s1": 22.0,
-   "s2": null,
-   "s3": 22.5,
+   "s1": 0.75,
+   "s2": 24.39,
+   "s3": 20.94,
    "s4": null,
-   "s5": 49.0
+   "s5": 47.24
   },
-  "prev_rank": null,
-  "rank": 178,
+  "prev_rank": 178,
+  "rank": 189,
   "raw": {
-   "s1_stars_gain": 915,
-   "s2_fork_delta": null,
-   "s2_forks": 13188,
-   "s3_closed_issues": 3,
+   "s1_stars_gain": 661,
+   "s2_fork_delta": 99,
+   "s2_forks": 13287,
+   "s3_closed_issues": 2,
    "s3_merged_prs": 0,
    "s3_pr_authors": 0,
    "s4_dependents": null,
@@ -207,14 +219,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1104332987,
-  "star_rank": 157,
+  "star_rank": 198,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-21"
+  "week": "2026-11-28"
  },
  "mentions": {
   "week": {
@@ -228,7 +240,7 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 11
+   "weeks": 12
   }
  },
  "repo_id": 1104332987,
@@ -246,51 +258,57 @@
  ],
  "trend": [
   {
-   "avg": "172위",
+   "avg": "177위",
    "key": "종합 순위",
-   "now": "178위",
-   "prev": "—"
+   "now": "189위",
+   "prev": "178위"
   },
   {
-   "avg": "31.6",
+   "avg": "29.8",
    "key": "지수",
-   "now": "29.6",
-   "prev": "—"
+   "now": "23.0",
+   "prev": "29.6"
   },
   {
-   "avg": "1,306",
+   "avg": "1,128",
    "key": "스타 증가",
-   "now": "915",
-   "prev": "—"
+   "now": "661",
+   "prev": "915"
   },
   {
    "avg": "0",
    "key": "머지 PR",
    "now": "0",
-   "prev": "—"
+   "prev": "0"
   },
   {
    "avg": "0",
    "key": "PR 작성자",
    "now": "0",
-   "prev": "—"
+   "prev": "0"
   },
   {
-   "avg": "1",
+   "avg": "2",
    "key": "닫힌 이슈",
-   "now": "3",
-   "prev": "—"
+   "now": "2",
+   "prev": "3"
   },
   {
    "avg": "0",
    "key": "HN·GeekNews 글",
    "now": "0",
-   "prev": "—"
+   "prev": "0"
   },
   {
-   "avg": "12,978",
+   "avg": "13,048",
    "key": "포크 (누적)",
-   "now": "13,188",
+   "now": "13,287",
+   "prev": "13,188"
+  },
+  {
+   "avg": "—",
+   "key": "포크 증가",
+   "now": "99",
    "prev": "—"
   }
  ]

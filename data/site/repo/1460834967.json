@@ -1,0 +1,179 @@
+{
+ "category": "코딩 에이전트·IDE",
+ "description": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
+ "full_name": "RMvdesi/obsidian-prism",
+ "history": [
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 13.7,
+    "s2": 0.0,
+    "s3": 16.37,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "index": 42.96,
+   "rank": 134,
+   "week": "2026-11-28"
+  }
+ ],
+ "insights": [
+  {
+   "big": "누적 포크 221",
+   "id": "I3",
+   "signal": "s2",
+   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "title": "포크 비율"
+  },
+  {
+   "big": "PR 작성자 0명",
+   "id": "I4",
+   "signal": "s3",
+   "text": "",
+   "title": "기여 폭"
+  },
+  {
+   "big": "1주 언급 0건",
+   "id": "I5",
+   "signal": "s5",
+   "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
+   "title": "언급"
+  },
+  {
+   "big": "134위 (처음)",
+   "id": "I7",
+   "signal": "index",
+   "text": "",
+   "title": "순위 이동"
+  }
+ ],
+ "insights_version": 1,
+ "language": "JavaScript",
+ "latest": {
+  "backfilled": false,
+  "category": "코딩 에이전트·IDE",
+  "contrib": {
+   "s1": 13.7,
+   "s2": 0.0,
+   "s3": 16.37,
+   "s4": 0.0,
+   "s5": 12.88
+  },
+  "full_name": "RMvdesi/obsidian-prism",
+  "index": 42.96,
+  "missing": [
+   "s2",
+   "s4"
+  ],
+  "pct": {
+   "s1": 50.25,
+   "s2": null,
+   "s3": 36.01,
+   "s4": null,
+   "s5": 47.24
+  },
+  "prev_rank": null,
+  "rank": 134,
+  "raw": {
+   "s1_stars_gain": 1558,
+   "s2_fork_delta": null,
+   "s2_forks": 221,
+   "s3_closed_issues": 48,
+   "s3_merged_prs": 0,
+   "s3_pr_authors": 0,
+   "s4_dependents": null,
+   "s4_downloads": null,
+   "s4_packages": null,
+   "s5_gn_points": 0,
+   "s5_gn_topics": 0,
+   "s5_hn_points": 0,
+   "s5_hn_stories": 0
+  },
+  "repo_id": 1460834967,
+  "star_rank": 100,
+  "status": {
+   "s2_status": "ok",
+   "s3_status": "ok",
+   "s4_status": "none",
+   "s5_status": "ok"
+  },
+  "week": "2026-11-28"
+ },
+ "mentions": {
+  "week": {
+   "gn_points": 0,
+   "gn_topics": 0,
+   "hn_points": 0,
+   "hn_stories": 0
+  },
+  "window": {
+   "gn_points": 0,
+   "gn_topics": 0,
+   "hn_points": 0,
+   "hn_stories": 0,
+   "weeks": 1
+  }
+ },
+ "repo_id": 1460834967,
+ "topics": [
+  "antigravity",
+  "desktop-customization",
+  "developer-tools",
+  "gplv3",
+  "optical-ui",
+  "spring-animation",
+  "theme",
+  "ui-theme",
+  "webgl2"
+ ],
+ "trend": [
+  {
+   "avg": "—",
+   "key": "종합 순위",
+   "now": "134위",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "지수",
+   "now": "43.0",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "스타 증가",
+   "now": "1,558",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "머지 PR",
+   "now": "0",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "PR 작성자",
+   "now": "0",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "닫힌 이슈",
+   "now": "48",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "HN·GeekNews 글",
+   "now": "0",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "포크 (누적)",
+   "now": "221",
+   "prev": "—"
+  }
+ ]
+}
