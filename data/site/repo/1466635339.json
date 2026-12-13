@@ -15,42 +15,55 @@
    "index": 50.36,
    "rank": 97,
    "week": "2026-11-28"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 1.58,
+    "s2": 2.44,
+    "s3": 13.04,
+    "s4": 9.32,
+    "s5": 7.09
+   },
+   "index": 33.47,
+   "rank": 172,
+   "week": "2026-12-05"
   }
  ],
  "insights": [
   {
-   "big": "스타 1개당 다운로드 2회",
+   "big": "스타 1개당 다운로드 3회",
    "id": "I1",
    "signal": "s4",
-   "text": "패키지가 있는 후보 44개 중 31위.",
+   "text": "패키지가 있는 후보 46개 중 34위.",
    "title": "사용 대비 관심"
   },
   {
-   "big": "누적 포크 522",
+   "big": "스타 100개당 포크 7.2개",
    "id": "I3",
    "signal": "s2",
-   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "text": "포크 증가가 있는 후보 161개 중 110위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 10명",
+   "big": "PR 작성자 6명",
    "id": "I4",
    "signal": "s3",
    "text": "",
    "title": "기여 폭"
   },
   {
-   "big": "1주 언급 0건",
+   "big": "2주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제보다 사용으로 오른 저장소입니다.",
    "title": "언급"
   },
   {
-   "big": "97위 (처음)",
+   "big": "97위 → 172위",
    "id": "I7",
    "signal": "index",
-   "text": "",
+   "text": "2주 최고 97위(11-28 주), 최저 172위(이번 주).",
    "title": "순위 이동"
   }
  ],
@@ -60,35 +73,33 @@
   "backfilled": false,
   "category": "코딩 에이전트·IDE",
   "contrib": {
-   "s1": 11.35,
-   "s2": 0.0,
-   "s3": 18.38,
-   "s4": 12.3,
-   "s5": 8.34
+   "s1": 1.58,
+   "s2": 2.44,
+   "s3": 13.04,
+   "s4": 9.32,
+   "s5": 7.09
   },
   "full_name": "EL4CTEO/fast-anything",
-  "index": 50.36,
-  "missing": [
-   "s2"
-  ],
+  "index": 33.47,
+  "missing": [],
   "pct": {
-   "s1": 64.32,
-   "s2": null,
-   "s3": 62.48,
-   "s4": 34.84,
+   "s1": 10.55,
+   "s2": 16.25,
+   "s3": 52.18,
+   "s4": 31.07,
    "s5": 47.24
   },
-  "prev_rank": null,
-  "rank": 97,
+  "prev_rank": 97,
+  "rank": 172,
   "raw": {
-   "s1_stars_gain": 1997,
-   "s2_fork_delta": null,
-   "s2_forks": 522,
-   "s3_closed_issues": 22,
-   "s3_merged_prs": 15,
-   "s3_pr_authors": 10,
+   "s1_stars_gain": 790,
+   "s2_fork_delta": 57,
+   "s2_forks": 579,
+   "s3_closed_issues": 7,
+   "s3_merged_prs": 7,
+   "s3_pr_authors": 6,
    "s4_dependents": 0,
-   "s4_downloads": 4080,
+   "s4_downloads": 2575,
    "s4_packages": "npm:@el4cteo/fast-anything",
    "s5_gn_points": 0,
    "s5_gn_topics": 0,
@@ -96,14 +107,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1466635339,
-  "star_rank": 72,
+  "star_rank": 179,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "ok",
    "s5_status": "ok"
   },
-  "week": "2026-11-28"
+  "week": "2026-12-05"
  },
  "mentions": {
   "week": {
@@ -117,7 +128,7 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 1
+   "weeks": 2
   }
  },
  "repo_id": 1466635339,
@@ -147,55 +158,61 @@
   {
    "avg": "—",
    "key": "종합 순위",
-   "now": "97위",
-   "prev": "—"
+   "now": "172위",
+   "prev": "97위"
   },
   {
    "avg": "—",
    "key": "지수",
-   "now": "50.4",
-   "prev": "—"
+   "now": "33.5",
+   "prev": "50.4"
   },
   {
    "avg": "—",
    "key": "스타 증가",
-   "now": "1,997",
-   "prev": "—"
+   "now": "790",
+   "prev": "1,997"
   },
   {
    "avg": "—",
    "key": "주간 다운로드",
-   "now": "4,080",
-   "prev": "—"
+   "now": "2,575",
+   "prev": "4,080"
   },
   {
    "avg": "—",
    "key": "머지 PR",
-   "now": "15",
-   "prev": "—"
+   "now": "7",
+   "prev": "15"
   },
   {
    "avg": "—",
    "key": "PR 작성자",
-   "now": "10",
-   "prev": "—"
+   "now": "6",
+   "prev": "10"
   },
   {
    "avg": "—",
    "key": "닫힌 이슈",
-   "now": "22",
-   "prev": "—"
+   "now": "7",
+   "prev": "22"
   },
   {
    "avg": "—",
    "key": "HN·GeekNews 글",
    "now": "0",
-   "prev": "—"
+   "prev": "0"
   },
   {
    "avg": "—",
    "key": "포크 (누적)",
-   "now": "522",
+   "now": "579",
+   "prev": "522"
+  },
+  {
+   "avg": "—",
+   "key": "포크 증가",
+   "now": "57",
    "prev": "—"
   }
  ]

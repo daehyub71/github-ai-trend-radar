@@ -67,35 +67,48 @@
    "index": 40.03,
    "rank": 149,
    "week": "2026-11-28"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 2.05,
+    "s2": 6.5,
+    "s3": 28.27,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "index": 46.93,
+   "rank": 107,
+   "week": "2026-12-05"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 11.8개",
+   "big": "스타 100개당 포크 12.0개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 165개 중 68위.",
+   "text": "포크 증가가 있는 후보 161개 중 59위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 4명",
+   "big": "PR 작성자 8명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 6명 — 기여하는 사람이 줄었습니다.",
+   "text": "4주 전 4명, 6주 첫 주 6명 — 기여하는 사람이 늘고 있습니다.",
    "title": "기여 폭"
   },
   {
-   "big": "5주 언급 0건",
+   "big": "6주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "83위 → 149위",
+   "big": "149위 → 107위",
    "id": "I7",
    "signal": "index",
-   "text": "5주 최고 14위(11-01 주), 최저 149위(이번 주).",
+   "text": "6주 최고 14위(11-01 주), 최저 149위(11-28 주).",
    "title": "순위 이동"
   }
  ],
@@ -105,33 +118,33 @@
   "backfilled": false,
   "category": "멀티모달(이미지·음성·영상)",
   "contrib": {
-   "s1": 0.38,
-   "s2": 3.66,
-   "s3": 25.87,
+   "s1": 2.05,
+   "s2": 6.5,
+   "s3": 28.27,
    "s4": 0.0,
    "s5": 10.12
   },
   "full_name": "anomalyco/hex",
-  "index": 40.03,
+  "index": 46.93,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 1.76,
-   "s2": 17.07,
-   "s3": 72.45,
+   "s1": 9.55,
+   "s2": 30.31,
+   "s3": 79.15,
    "s4": null,
    "s5": 47.24
   },
-  "prev_rank": 83,
-  "rank": 149,
+  "prev_rank": 149,
+  "rank": 107,
   "raw": {
-   "s1_stars_gain": 663,
-   "s2_fork_delta": 78,
-   "s2_forks": 698,
-   "s3_closed_issues": 87,
-   "s3_merged_prs": 141,
-   "s3_pr_authors": 4,
+   "s1_stars_gain": 768,
+   "s2_fork_delta": 92,
+   "s2_forks": 790,
+   "s3_closed_issues": 96,
+   "s3_merged_prs": 157,
+   "s3_pr_authors": 8,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -141,14 +154,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1304469751,
-  "star_rank": 196,
+  "star_rank": 181,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-28"
+  "week": "2026-12-05"
  },
  "mentions": {
   "week": {
@@ -162,7 +175,7 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 5
+   "weeks": 6
   }
  },
  "repo_id": 1304469751,
@@ -178,40 +191,40 @@
  ],
  "trend": [
   {
-   "avg": "66위",
+   "avg": "100위",
    "key": "종합 순위",
-   "now": "149위",
-   "prev": "83위"
+   "now": "107위",
+   "prev": "149위"
   },
   {
-   "avg": "58.1",
+   "avg": "49.9",
    "key": "지수",
-   "now": "40.0",
-   "prev": "53.0"
+   "now": "46.9",
+   "prev": "40.0"
   },
   {
-   "avg": "1,718",
+   "avg": "1,015",
    "key": "스타 증가",
-   "now": "663",
-   "prev": "1,225"
+   "now": "768",
+   "prev": "663"
   },
   {
-   "avg": "326",
+   "avg": "257",
    "key": "머지 PR",
-   "now": "141",
-   "prev": "511"
+   "now": "157",
+   "prev": "141"
   },
   {
-   "avg": "6",
+   "avg": "5",
    "key": "PR 작성자",
-   "now": "4",
-   "prev": "7"
+   "now": "8",
+   "prev": "4"
   },
   {
-   "avg": "140",
+   "avg": "106",
    "key": "닫힌 이슈",
-   "now": "87",
-   "prev": "155"
+   "now": "96",
+   "prev": "87"
   },
   {
    "avg": "0",
@@ -220,16 +233,16 @@
    "prev": "0"
   },
   {
-   "avg": "499",
+   "avg": "574",
    "key": "포크 (누적)",
-   "now": "698",
-   "prev": "620"
+   "now": "790",
+   "prev": "698"
   },
   {
-   "avg": "88",
+   "avg": "85",
    "key": "포크 증가",
-   "now": "78",
-   "prev": "87"
+   "now": "92",
+   "prev": "78"
   }
  ]
 }

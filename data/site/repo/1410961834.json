@@ -54,35 +54,48 @@
    "index": 83.36,
    "rank": 4,
    "week": "2026-11-28"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 20.24,
+    "s2": 21.43,
+    "s3": 31.08,
+    "s4": 0.0,
+    "s5": 21.13
+   },
+   "index": 93.88,
+   "rank": 1,
+   "week": "2026-12-05"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 30.8개",
+   "big": "스타 100개당 포크 42.5개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 165개 중 4위 — 직접 고쳐 쓰려는 수요가 큰 편입니다.",
+   "text": "포크 증가가 있는 후보 161개 중 3위 — 직접 고쳐 쓰려는 수요가 큰 편입니다.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 46명",
+   "big": "PR 작성자 56명",
    "id": "I4",
    "signal": "s3",
-   "text": "",
+   "text": "4주 전 4명 — 기여하는 사람이 늘고 있습니다.",
    "title": "기여 폭"
   },
   {
-   "big": "4주 HN 2건 · 4점",
+   "big": "언급 점수의 100.0%가 글 하나",
    "id": "I5",
    "signal": "s5",
-   "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
+   "text": "글 하나가 이번 주 언급 신호를 만들었습니다.",
    "title": "언급"
   },
   {
-   "big": "4위 → 4위",
+   "big": "4위 → 1위",
    "id": "I7",
    "signal": "index",
-   "text": "4주 최고 1위(11-14 주), 최저 89위(11-08 주).",
+   "text": "5주 최고 1위(이번 주), 최저 89위(11-08 주).",
    "title": "순위 이동"
   }
  ],
@@ -92,64 +105,64 @@
   "backfilled": false,
   "category": "에이전트 프레임워크",
   "contrib": {
-   "s1": 21.11,
-   "s2": 21.3,
-   "s3": 30.84,
+   "s1": 20.24,
+   "s2": 21.43,
+   "s3": 31.08,
    "s4": 0.0,
-   "s5": 10.12
+   "s5": 21.13
   },
   "full_name": "BaaRai/ARTEX",
-  "index": 83.36,
+  "index": 93.88,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 98.49,
-   "s2": 99.39,
-   "s3": 86.35,
+   "s1": 94.47,
+   "s2": 100.0,
+   "s3": 87.02,
    "s4": null,
-   "s5": 47.24
+   "s5": 98.62
   },
   "prev_rank": 4,
-  "rank": 4,
+  "rank": 1,
   "raw": {
-   "s1_stars_gain": 8616,
-   "s2_fork_delta": 2653,
-   "s2_forks": 11784,
-   "s3_closed_issues": 43,
-   "s3_merged_prs": 176,
-   "s3_pr_authors": 46,
+   "s1_stars_gain": 6021,
+   "s2_fork_delta": 2561,
+   "s2_forks": 14345,
+   "s3_closed_issues": 49,
+   "s3_merged_prs": 170,
+   "s3_pr_authors": 56,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
    "s5_gn_points": 0,
    "s5_gn_topics": 0,
-   "s5_hn_points": 0,
-   "s5_hn_stories": 0
+   "s5_hn_points": 211,
+   "s5_hn_stories": 1
   },
   "repo_id": 1410961834,
-  "star_rank": 4,
+  "star_rank": 12,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-28"
+  "week": "2026-12-05"
  },
  "mentions": {
   "week": {
    "gn_points": 0,
    "gn_topics": 0,
-   "hn_points": 0,
-   "hn_stories": 0
+   "hn_points": 211,
+   "hn_stories": 1
   },
   "window": {
    "gn_points": 0,
    "gn_topics": 0,
-   "hn_points": 4,
-   "hn_stories": 2,
-   "weeks": 4
+   "hn_points": 215,
+   "hn_stories": 3,
+   "weeks": 5
   }
  },
  "repo_id": 1410961834,
@@ -177,58 +190,58 @@
  ],
  "trend": [
   {
-   "avg": "31위",
+   "avg": "24위",
    "key": "종합 순위",
-   "now": "4위",
+   "now": "1위",
    "prev": "4위"
   },
   {
-   "avg": "76.2",
+   "avg": "78.0",
    "key": "지수",
-   "now": "83.4",
-   "prev": "82.6"
+   "now": "93.9",
+   "prev": "83.4"
   },
   {
-   "avg": "7,585",
+   "avg": "7,843",
    "key": "스타 증가",
-   "now": "8,616",
-   "prev": "9,876"
+   "now": "6,021",
+   "prev": "8,616"
   },
   {
-   "avg": "108",
+   "avg": "125",
    "key": "머지 PR",
-   "now": "176",
-   "prev": "105"
+   "now": "170",
+   "prev": "176"
   },
   {
-   "avg": "22",
+   "avg": "28",
    "key": "PR 작성자",
-   "now": "46",
-   "prev": "34"
+   "now": "56",
+   "prev": "46"
   },
   {
-   "avg": "26",
+   "avg": "30",
    "key": "닫힌 이슈",
-   "now": "43",
-   "prev": "39"
+   "now": "49",
+   "prev": "43"
   },
   {
-   "avg": "1",
+   "avg": "0",
    "key": "HN·GeekNews 글",
-   "now": "0",
+   "now": "1",
    "prev": "0"
   },
   {
-   "avg": "5,616",
+   "avg": "7,158",
    "key": "포크 (누적)",
-   "now": "11,784",
-   "prev": "9,131"
+   "now": "14,345",
+   "prev": "11,784"
   },
   {
-   "avg": "3,662",
+   "avg": "3,325",
    "key": "포크 증가",
-   "now": "2,653",
-   "prev": "3,222"
+   "now": "2,561",
+   "prev": "2,653"
   }
  ]
 }

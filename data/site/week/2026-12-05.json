@@ -1,0 +1,557 @@
+{
+ "angles": {
+  "A": {
+   "items": [
+    {
+     "evidence": {
+      "s1": 1.51,
+      "use": 81.41,
+      "use_basis": "s2·s3"
+     },
+     "full_name": "open-webui/open-webui",
+     "repo_id": 701547123
+    },
+    {
+     "evidence": {
+      "s1": 9.05,
+      "use": 81.61,
+      "use_basis": "s3·s4"
+     },
+     "full_name": "openclaw/openclaw",
+     "repo_id": 1103012935
+    },
+    {
+     "evidence": {
+      "s1": 21.86,
+      "use": 84.0,
+      "use_basis": "s3·s4"
+     },
+     "full_name": "vercel-labs/skills",
+     "repo_id": 1134543109
+    },
+    {
+     "evidence": {
+      "s1": 25.13,
+      "use": 86.97,
+      "use_basis": "s3·s4"
+     },
+     "full_name": "n8n-io/n8n",
+     "repo_id": 193215554
+    },
+    {
+     "evidence": {
+      "s1": 42.71,
+      "use": 84.92,
+      "use_basis": "s2·s3"
+     },
+     "full_name": "jundot/omlx",
+     "repo_id": 1157171418
+    }
+   ],
+   "status": "ok"
+  },
+  "B": {
+   "items": [
+    {
+     "evidence": {
+      "s1": 65.33,
+      "s5": 98.37,
+      "use": 9.19
+     },
+     "full_name": "HKUDS/CLI-Anything",
+     "repo_id": 1176011916
+    },
+    {
+     "evidence": {
+      "s1": 97.49,
+      "s5": 47.24,
+      "use": 13.99
+     },
+     "full_name": "RinDig/icm-architect",
+     "repo_id": 1304957651
+    },
+    {
+     "evidence": {
+      "s1": 92.46,
+      "s5": 47.24,
+      "use": 13.99
+     },
+     "full_name": "51bodila/all-uncensored-ai",
+     "repo_id": 1491559010
+    }
+   ],
+   "status": "ok"
+  },
+  "C": {
+   "items": [
+    {
+     "evidence": {
+      "index": [
+       68.3,
+       72.12,
+       72.57,
+       74.77,
+       74.93
+      ]
+     },
+     "full_name": "heygen-com/hyperframes",
+     "repo_id": 1177402105
+    },
+    {
+     "evidence": {
+      "index": [
+       81.02,
+       85.26,
+       87.41,
+       87.52,
+       87.59
+      ]
+     },
+     "full_name": "stablyai/orca",
+     "repo_id": 1183888342
+    },
+    {
+     "evidence": {
+      "index": [
+       76.53,
+       79.43,
+       79.53,
+       80.14,
+       82.39
+      ]
+     },
+     "full_name": "NousResearch/hermes-agent",
+     "repo_id": 1024554267
+    },
+    {
+     "evidence": {
+      "index": [
+       53.35,
+       53.38,
+       54.19,
+       54.81,
+       54.86
+      ]
+     },
+     "full_name": "lemomo-ai/lemo-opuscar",
+     "repo_id": 1389011744
+    }
+   ],
+   "status": "ok"
+  },
+  "D": {
+   "items": [],
+   "status": "ok"
+  }
+ },
+ "backfilled": false,
+ "by_signal": {
+  "s1": [
+   {
+    "full_name": "stablyai/orca",
+    "pct": 100.0,
+    "repo_id": 1183888342
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "pct": 99.5,
+    "repo_id": 1481116531
+   },
+   {
+    "full_name": "ccch1mneyyy/dsh-Go",
+    "pct": 98.99,
+    "repo_id": 1432967563
+   },
+   {
+    "full_name": "Niko1221/Strata",
+    "pct": 98.49,
+    "repo_id": 1385946301
+   },
+   {
+    "full_name": "microsoft/FreeHand",
+    "pct": 97.99,
+    "repo_id": 1461163610
+   }
+  ],
+  "s2": [
+   {
+    "full_name": "BaaRai/ARTEX",
+    "pct": 100.0,
+    "repo_id": 1410961834
+   },
+   {
+    "full_name": "hindsightai/hindsight",
+    "pct": 99.38,
+    "repo_id": 1086419061
+   },
+   {
+    "full_name": "stablyai/orca",
+    "pct": 98.75,
+    "repo_id": 1183888342
+   },
+   {
+    "full_name": "morluto/rea",
+    "pct": 98.12,
+    "repo_id": 1209966933
+   },
+   {
+    "full_name": "pingdotgg/t3code",
+    "pct": 97.5,
+    "repo_id": 1153130349
+   }
+  ],
+  "s3": [
+   {
+    "full_name": "pingdotgg/t3code",
+    "pct": 98.74,
+    "repo_id": 1153130349
+   },
+   {
+    "full_name": "tangency-labs/solidcraft",
+    "pct": 98.58,
+    "repo_id": 1409246014
+   },
+   {
+    "full_name": "NousResearch/hermes-agent",
+    "pct": 98.16,
+    "repo_id": 1024554267
+   },
+   {
+    "full_name": "stablyai/orca",
+    "pct": 97.65,
+    "repo_id": 1183888342
+   },
+   {
+    "full_name": "jesdga95/basalt",
+    "pct": 95.64,
+    "repo_id": 1407972121
+   }
+  ],
+  "s4": [
+   {
+    "full_name": "remotion-dev/remotion",
+    "pct": 95.56,
+    "repo_id": 274495425
+   },
+   {
+    "full_name": "vercel-labs/skills",
+    "pct": 94.39,
+    "repo_id": 1134543109
+   },
+   {
+    "full_name": "n8n-io/n8n",
+    "pct": 83.31,
+    "repo_id": 193215554
+   },
+   {
+    "full_name": "openai/codex",
+    "pct": 73.3,
+    "repo_id": 965415649
+   },
+   {
+    "full_name": "anthropics/claude-code",
+    "pct": 72.18,
+    "repo_id": 937253475
+   }
+  ],
+  "s5": [
+   {
+    "full_name": "anthropics/claude-code",
+    "pct": 99.37,
+    "repo_id": 937253475
+   },
+   {
+    "full_name": "BaaRai/ARTEX",
+    "pct": 98.62,
+    "repo_id": 1410961834
+   },
+   {
+    "full_name": "HKUDS/CLI-Anything",
+    "pct": 98.37,
+    "repo_id": 1176011916
+   },
+   {
+    "full_name": "alesha-pro/llm.asm",
+    "pct": 97.99,
+    "repo_id": 1471422729
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "pct": 97.49,
+    "repo_id": 1481116531
+   }
+  ]
+ },
+ "issue": 6,
+ "stats": {
+  "candidates": 200,
+  "star_top_in_index_top": 4,
+  "with_packages": 46
+ },
+ "top10": [
+  {
+   "category": "에이전트 프레임워크",
+   "contrib": {
+    "s1": 20.24,
+    "s2": 21.43,
+    "s3": 31.08,
+    "s4": 0.0,
+    "s5": 21.13
+   },
+   "full_name": "BaaRai/ARTEX",
+   "index": 93.88,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 94.47,
+    "s2": 100.0,
+    "s3": 87.02,
+    "s4": null,
+    "s5": 98.62
+   },
+   "prev_rank": 4,
+   "rank": 1,
+   "repo_id": 1410961834,
+   "star_rank": 12
+  },
+  {
+   "category": "코딩 에이전트·IDE",
+   "contrib": {
+    "s1": 21.43,
+    "s2": 21.16,
+    "s3": 34.88,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "stablyai/orca",
+   "index": 87.59,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 100.0,
+    "s2": 98.75,
+    "s3": 97.65,
+    "s4": null,
+    "s5": 47.24
+   },
+   "prev_rank": 1,
+   "rank": 2,
+   "repo_id": 1183888342,
+   "star_rank": 1
+  },
+  {
+   "category": "코딩 에이전트·IDE",
+   "contrib": {
+    "s1": 20.67,
+    "s2": 20.89,
+    "s3": 35.27,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "pingdotgg/t3code",
+   "index": 86.96,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 96.48,
+    "s2": 97.5,
+    "s3": 98.74,
+    "s4": null,
+    "s5": 47.24
+   },
+   "prev_rank": 2,
+   "rank": 3,
+   "repo_id": 1153130349,
+   "star_rank": 8
+  },
+  {
+   "category": "AI 앱·서비스",
+   "contrib": {
+    "s1": 16.58,
+    "s2": 20.62,
+    "s3": 35.06,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "NousResearch/hermes-agent",
+   "index": 82.39,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 77.39,
+    "s2": 96.25,
+    "s3": 98.16,
+    "s4": null,
+    "s5": 47.24
+   },
+   "prev_rank": 5,
+   "rank": 4,
+   "repo_id": 1024554267,
+   "star_rank": 46
+  },
+  {
+   "category": "추론·서빙",
+   "contrib": {
+    "s1": 23.57,
+    "s2": 0.0,
+    "s3": 43.47,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "jesdga95/basalt",
+   "index": 79.93,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 86.43,
+    "s2": null,
+    "s3": 95.64,
+    "s4": null,
+    "s5": 47.24
+   },
+   "prev_rank": null,
+   "rank": 5,
+   "repo_id": 1407972121,
+   "star_rank": 28
+  },
+  {
+   "category": "AI 앱·서비스",
+   "contrib": {
+    "s1": 18.63,
+    "s2": 17.54,
+    "s3": 32.54,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "ersinkoc/phonebox",
+   "index": 78.84,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 86.93,
+    "s2": 81.88,
+    "s3": 91.12,
+    "s4": null,
+    "s5": 47.24
+   },
+   "prev_rank": 7,
+   "rank": 6,
+   "repo_id": 1449548089,
+   "star_rank": 27
+  },
+  {
+   "category": "MCP 서버·도구",
+   "contrib": {
+    "s1": 14.92,
+    "s2": 14.16,
+    "s3": 20.02,
+    "s4": 14.66,
+    "s5": 14.62
+   },
+   "full_name": "wrong-nebula/sculta",
+   "index": 78.38,
+   "missing": [],
+   "pct": {
+    "s1": 99.5,
+    "s2": 94.38,
+    "s3": 80.07,
+    "s4": 48.85,
+    "s5": 97.49
+   },
+   "prev_rank": 18,
+   "rank": 7,
+   "repo_id": 1481116531,
+   "star_rank": 2
+  },
+  {
+   "category": "벡터DB·메모리",
+   "contrib": {
+    "s1": 20.35,
+    "s2": 21.29,
+    "s3": 25.63,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "hindsightai/hindsight",
+   "index": 77.4,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 94.97,
+    "s2": 99.38,
+    "s3": 71.78,
+    "s4": null,
+    "s5": 47.24
+   },
+   "prev_rank": 115,
+   "rank": 8,
+   "repo_id": 1086419061,
+   "star_rank": 11
+  },
+  {
+   "category": "MCP 서버·도구",
+   "contrib": {
+    "s1": 14.4,
+    "s2": 14.72,
+    "s3": 22.4,
+    "s4": 18.32,
+    "s5": 7.09
+   },
+   "full_name": "morluto/rea",
+   "index": 76.93,
+   "missing": [],
+   "pct": {
+    "s1": 95.98,
+    "s2": 98.12,
+    "s3": 89.61,
+    "s4": 61.07,
+    "s5": 47.24
+   },
+   "prev_rank": 8,
+   "rank": 9,
+   "repo_id": 1209966933,
+   "star_rank": 9
+  },
+  {
+   "category": "MCP 서버·도구",
+   "contrib": {
+    "s1": 12.36,
+    "s2": 13.03,
+    "s3": 22.47,
+    "s4": 19.99,
+    "s5": 7.09
+   },
+   "full_name": "heygen-com/hyperframes",
+   "index": 74.93,
+   "missing": [],
+   "pct": {
+    "s1": 82.41,
+    "s2": 86.88,
+    "s3": 89.87,
+    "s4": 66.63,
+    "s5": 47.24
+   },
+   "prev_rank": 9,
+   "rank": 10,
+   "repo_id": 1177402105,
+   "star_rank": 36
+  }
+ ],
+ "week": "2026-12-05",
+ "weights": {
+  "s1": 15,
+  "s2": 15,
+  "s3": 25,
+  "s4": 30,
+  "s5": 15
+ },
+ "weights_version": 1
+}

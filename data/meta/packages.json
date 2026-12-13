@@ -47,7 +47,7 @@
   "status": "ok"
  },
  "1015815983": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "zhouxiaoka/autoclip",
   "packages": [
    [
@@ -64,7 +64,7 @@
   "status": "ok"
  },
  "1024554267": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "NousResearch/hermes-agent",
   "packages": [],
   "status": "ok"
@@ -98,7 +98,7 @@
   "status": "ok"
  },
  "1031912724": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "farion1231/cc-switch",
   "packages": [],
   "status": "ok"
@@ -115,7 +115,7 @@
   "status": "ok"
  },
  "1032808806": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "usestrix/strix",
   "packages": [],
   "status": "ok"
@@ -127,13 +127,13 @@
   "status": "ok"
  },
  "1035029907": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "earendil-works/pi",
   "packages": [],
   "status": "ok"
  },
  "1042367133": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "github/spec-kit",
   "packages": [],
   "status": "ok"
@@ -156,7 +156,7 @@
   "status": "ok"
  },
  "1048065319": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "thedotmack/claude-mem",
   "packages": [
    [
@@ -179,7 +179,7 @@
   "status": "ok"
  },
  "1052050442": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "datawhalechina/hello-agents",
   "packages": [],
   "status": "ok"
@@ -219,7 +219,7 @@
   "status": "ok"
  },
  "1061041576": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "p-e-w/heretic",
   "packages": [
    [
@@ -236,13 +236,13 @@
   "status": "ok"
  },
  "1061953414": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "anthropics/skills",
   "packages": [],
   "status": "ok"
  },
  "1062356571": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "tw93/Mole",
   "packages": [],
   "status": "ok"
@@ -259,20 +259,31 @@
   "packages": [],
   "status": "ok"
  },
+ "1069927724": {
+  "checked": "2026-12-12",
+  "full_name": "usemoss/moss",
+  "packages": [
+   [
+    "pypi",
+    "moss"
+   ]
+  ],
+  "status": "ok"
+ },
  "1073224795": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "obra/superpowers",
   "packages": [],
   "status": "ok"
  },
  "1075372545": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "msitarzewski/agency-agents",
   "packages": [],
   "status": "ok"
  },
  "1075381375": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "getpaseo/paseo",
   "packages": [],
   "status": "ok"
@@ -325,7 +336,7 @@
   "status": "ok"
  },
  "1079456184": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "K-Dense-AI/scientific-agent-skills",
   "packages": [],
   "status": "ok"
@@ -354,8 +365,8 @@
   "status": "ok"
  },
  "1086419061": {
-  "checked": "2026-11-13",
-  "full_name": "vectorize-io/hindsight",
+  "checked": "2026-12-12",
+  "full_name": "hindsightai/hindsight",
   "packages": [],
   "status": "ok"
  },
@@ -372,7 +383,7 @@
   "status": "ok"
  },
  "1097346685": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "pbakaus/impeccable",
   "packages": [
    [
@@ -389,7 +400,7 @@
   "status": "ok"
  },
  "1103012935": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "openclaw/openclaw",
   "packages": [
    [
@@ -424,13 +435,13 @@
   "status": "ok"
  },
  "1106996539": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
   "packages": [],
   "status": "ok"
  },
  "1113573066": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "hugohe3/ppt-master",
   "packages": [],
   "status": "ok"
@@ -471,7 +482,7 @@
   "status": "ok"
  },
  "1124219907": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "HKUDS/DeepTutor",
   "packages": [],
   "status": "ok"
@@ -483,8 +494,8 @@
   "status": "ok"
  },
  "1126947080": {
-  "checked": "2026-11-13",
-  "full_name": "kepano/obsidian-skills",
+  "checked": "2026-12-12",
+  "full_name": "obsidianmd/obsidian-skills",
   "packages": [],
   "status": "ok"
  },
@@ -540,7 +551,7 @@
   "status": "ok"
  },
  "1130564872": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "koala73/worldmonitor",
   "packages": [
    [
@@ -551,13 +562,13 @@
   "status": "ok"
  },
  "1131202426": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "meta/astryx",
   "packages": [],
   "status": "ok"
  },
  "1131513930": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "ZhuLinsen/daily_stock_analysis",
   "packages": [],
   "status": "ok"
@@ -591,7 +602,7 @@
   "status": "ok"
  },
  "1133707766": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "multica-ai/multica",
   "packages": [],
   "status": "ok"
@@ -609,7 +620,7 @@
   "status": "ok"
  },
  "1134543109": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "vercel-labs/skills",
   "packages": [
    [
@@ -620,7 +631,7 @@
   "status": "ok"
  },
  "1135212071": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "coreyhaines31/marketingskills",
   "packages": [],
   "status": "ok"
@@ -632,7 +643,7 @@
   "status": "ok"
  },
  "1136590548": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "affaan-m/ECC",
   "packages": [
    [
@@ -643,7 +654,7 @@
   "status": "ok"
  },
  "1136666433": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "blader/humanizer",
   "packages": [],
   "status": "ok"
@@ -701,13 +712,13 @@
   "status": "ok"
  },
  "1139971460": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "rtk-ai/rtk",
   "packages": [],
   "status": "ok"
  },
  "1140229822": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "cursor/plugins",
   "packages": [],
   "status": "ok"
@@ -725,13 +736,13 @@
   "status": "ok"
  },
  "1140843380": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "mvanhorn/last30days-skill",
   "packages": [],
   "status": "ok"
  },
  "1141782198": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "jamiepine/voicebox",
   "packages": [],
   "status": "ok"
@@ -748,7 +759,7 @@
   "status": "ok"
  },
  "1142983825": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "multica-ai/andrej-karpathy-skills",
   "packages": [],
   "status": "ok"
@@ -766,7 +777,7 @@
   "status": "ok"
  },
  "1144520675": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "Alishahryar1/free-claude-code",
   "packages": [],
   "status": "ok"
@@ -783,8 +794,14 @@
   "packages": [],
   "status": "ok"
  },
+ "1148744000": {
+  "checked": "2026-12-12",
+  "full_name": "MengTo/Skills",
+  "packages": [],
+  "status": "ok"
+ },
  "1148788086": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "mattpocock/skills",
   "packages": [],
   "status": "ok"
@@ -811,13 +828,13 @@
   "status": "ok"
  },
  "1152014594": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "AgriciDaniel/claude-seo",
   "packages": [],
   "status": "ok"
  },
  "1153130349": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "pingdotgg/t3code",
   "packages": [],
   "status": "ok"
@@ -835,7 +852,7 @@
   "status": "ok"
  },
  "1155965274": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "Donchitos/Claude-Code-Game-Studios",
   "packages": [],
   "status": "ok"
@@ -853,7 +870,7 @@
   "status": "ok"
  },
  "1157102282": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "cheaper-inference/OmniRoute",
   "packages": [
    [
@@ -864,7 +881,7 @@
   "status": "ok"
  },
  "1157171418": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "jundot/omlx",
   "packages": [],
   "status": "ok"
@@ -881,7 +898,7 @@
   "status": "ok"
  },
  "1158722119": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "addyosmani/agent-skills",
   "packages": [],
   "status": "ok"
@@ -899,7 +916,7 @@
   "status": "ok"
  },
  "1161958643": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "vercel-labs/agent-desktop",
   "packages": [
    [
@@ -910,7 +927,7 @@
   "status": "ok"
  },
  "1162099055": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "Leonxlnx/taste-skill",
   "packages": [],
   "status": "ok"
@@ -959,7 +976,7 @@
   "status": "ok"
  },
  "1164477708": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "mksglu/context-mode",
   "packages": [
    [
@@ -976,7 +993,7 @@
   "status": "ok"
  },
  "1165277268": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "Panniantong/Agent-Reach",
   "packages": [],
   "status": "ok"
@@ -1032,7 +1049,7 @@
   "status": "ok"
  },
  "1167300963": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "Imbad0202/academic-research-skills",
   "packages": [],
   "status": "ok"
@@ -1055,7 +1072,7 @@
   "status": "ok"
  },
  "1168753718": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "every-app/open-seo",
   "packages": [],
   "status": "ok"
@@ -1067,7 +1084,7 @@
   "status": "ok"
  },
  "1170821064": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "paperclipai/paperclip",
   "packages": [],
   "status": "ok"
@@ -1126,7 +1143,7 @@
   "status": "ok"
  },
  "1174820787": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "karpathy/autoresearch",
   "packages": [],
   "status": "ok"
@@ -1149,13 +1166,13 @@
   "status": "ok"
  },
  "1176011916": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "HKUDS/CLI-Anything",
   "packages": [],
   "status": "ok"
  },
  "1177402105": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "heygen-com/hyperframes",
   "packages": [
    [
@@ -1166,7 +1183,7 @@
   "status": "ok"
  },
  "1178737655": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "THU-MAIC/OpenMAIC",
   "packages": [],
   "status": "ok"
@@ -1178,13 +1195,13 @@
   "status": "ok"
  },
  "1179264259": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "garrytan/gstack",
   "packages": [],
   "status": "ok"
  },
  "1179388779": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "ethanplusai/sellbird",
   "packages": [],
   "status": "ok"
@@ -1207,8 +1224,19 @@
   "packages": [],
   "status": "ok"
  },
+ "1181982220": {
+  "checked": "2026-12-12",
+  "full_name": "jackwener/OpenCLI",
+  "packages": [
+   [
+    "npm",
+    "@jackwener/opencli"
+   ]
+  ],
+  "status": "ok"
+ },
  "1182081931": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "Egonex-AI/Understand-Anything",
   "packages": [],
   "status": "ok"
@@ -1220,13 +1248,13 @@
   "status": "ok"
  },
  "1183325896": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "emilkowalski/skills",
   "packages": [],
   "status": "ok"
  },
  "1183888342": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "stablyai/orca",
   "packages": [],
   "status": "ok"
@@ -1256,13 +1284,13 @@
   "status": "ok"
  },
  "1185389803": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "ai-job-search-dev/ai-job-search",
   "packages": [],
   "status": "ok"
  },
  "1185590488": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "rohitg00/ai-engineering-from-scratch",
   "packages": [],
   "status": "ok"
@@ -1279,9 +1307,14 @@
   "status": "ok"
  },
  "1187630119": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "NVIDIA/SkillSpector",
-  "packages": [],
+  "packages": [
+   [
+    "pypi",
+    "skillspector"
+   ]
+  ],
   "status": "ok"
  },
  "1188180267": {
@@ -1313,6 +1346,12 @@
   "packages": [],
   "status": "ok"
  },
+ "1191052193": {
+  "checked": "2026-12-12",
+  "full_name": "PurpleDoubleD/locally-uncensored",
+  "packages": [],
+  "status": "ok"
+ },
  "1192555574": {
   "checked": "2026-11-13",
   "full_name": "RyanCodrai/turbovec",
@@ -1331,7 +1370,7 @@
   "status": "ok"
  },
  "1193909050": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "herdrdev/herdr",
   "packages": [],
   "status": "ok"
@@ -1343,7 +1382,7 @@
   "status": "ok"
  },
  "1195360525": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "OpenMontageInc/OpenMontage",
   "packages": [],
   "status": "ok"
@@ -1378,7 +1417,7 @@
   "status": "ok"
  },
  "1197515131": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "VoltAgent/awesome-design-md",
   "packages": [
    [
@@ -1434,7 +1473,7 @@
   "status": "ok"
  },
  "1200597263": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "Graphify-Labs/graphify",
   "packages": [
    [
@@ -1451,13 +1490,13 @@
   "status": "ok"
  },
  "1201173969": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "JuliusBrussee/caveman",
   "packages": [],
   "status": "ok"
  },
  "1201476594": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "career-ops-hq/career-ops",
   "packages": [],
   "status": "ok"
@@ -1488,6 +1527,12 @@
  "1202492868": {
   "checked": "2026-11-13",
   "full_name": "irinabuht12-oss/google-ads-meta-ads-mcp",
+  "packages": [],
+  "status": "ok"
+ },
+ "1202599845": {
+  "checked": "2026-12-12",
+  "full_name": "KKKKhazix/khazix-skills",
   "packages": [],
   "status": "ok"
  },
@@ -1527,7 +1572,7 @@
   "status": "ok"
  },
  "1206390571": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "debpalash/VoiceStudio",
   "packages": [],
   "status": "ok"
@@ -1556,7 +1601,7 @@
   "status": "ok"
  },
  "1209343409": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "h4ckf0r0day/obscura",
   "packages": [],
   "status": "ok"
@@ -1573,7 +1618,7 @@
   "status": "ok"
  },
  "1209966933": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "morluto/rea",
   "packages": [
    [
@@ -1594,7 +1639,7 @@
   "status": "ok"
  },
  "1211139949": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "tt-a1i/archify",
   "packages": [],
   "status": "ok"
@@ -1629,13 +1674,13 @@
   "status": "ok"
  },
  "1212503250": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "citrolabs/ego-lite",
   "packages": [],
   "status": "ok"
  },
  "1212769188": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "cathrynlavery/diagram-design",
   "packages": [],
   "status": "ok"
@@ -1671,7 +1716,7 @@
   "status": "ok"
  },
  "1217040185": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "tashfeenahmed/freellmapi",
   "packages": [
    [
@@ -1693,15 +1738,27 @@
   "packages": [],
   "status": "ok"
  },
+ "121953972": {
+  "checked": "2026-12-12",
+  "full_name": "MisaZhu/ewokos",
+  "packages": [],
+  "status": "ok"
+ },
  "1219596233": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "Yuan1z0825/nature-skills",
   "packages": [],
   "status": "ok"
  },
  "1219644159": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "bradautomates/claude-video",
+  "packages": [],
+  "status": "ok"
+ },
+ "1219748199": {
+  "checked": "2026-12-12",
+  "full_name": "heardlabs/heard",
   "packages": [],
   "status": "ok"
  },
@@ -1769,13 +1826,13 @@
   "status": "ok"
  },
  "1222917575": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "Nutlope/hallmark",
   "packages": [],
   "status": "ok"
  },
  "1223170290": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "nexu-io/open-design",
   "packages": [],
   "status": "ok"
@@ -1787,7 +1844,7 @@
   "status": "ok"
  },
  "1224172037": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "t8y2/dbx",
   "packages": [],
   "status": "ok"
@@ -1905,7 +1962,7 @@
   "status": "ok"
  },
  "1238120057": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "ayghri/i-have-adhd",
   "packages": [],
   "status": "ok"
@@ -1917,7 +1974,7 @@
   "status": "ok"
  },
  "1241960226": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "alibaba/open-code-review",
   "packages": [
    [
@@ -2109,7 +2166,7 @@
   "status": "ok"
  },
  "1266797999": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "DietrichGebert/ponytail",
   "packages": [
    [
@@ -2126,7 +2183,7 @@
   "status": "ok"
  },
  "1267145484": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "magnitudedev/magnitude",
   "packages": [],
   "status": "ok"
@@ -2138,7 +2195,7 @@
   "status": "ok"
  },
  "1271560627": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "latent-spaces/brag",
   "packages": [],
   "status": "ok"
@@ -2156,7 +2213,7 @@
   "status": "ok"
  },
  "1273427276": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "cloudflare/security-audit-skill",
   "packages": [],
   "status": "ok"
@@ -2190,7 +2247,7 @@
   "status": "ok"
  },
  "1277471539": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "bilawalsidhu/gods-eye-view",
   "packages": [],
   "status": "ok"
@@ -2207,13 +2264,13 @@
   "status": "ok"
  },
  "1278883735": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "gamedev-skills/awesome-gamedev-agent-skills",
   "packages": [],
   "status": "ok"
  },
  "1279659344": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "experientiallabs/experiential",
   "packages": [],
   "status": "ok"
@@ -2231,13 +2288,13 @@
   "status": "ok"
  },
  "1284653133": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "xerj-org/xerj",
   "packages": [],
   "status": "ok"
  },
  "1286080397": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "JustVugg/colibri",
   "packages": [],
   "status": "ok"
@@ -2415,19 +2472,25 @@
   "status": "ok"
  },
  "1304469751": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "anomalyco/hex",
   "packages": [],
   "status": "ok"
  },
+ "1304957651": {
+  "checked": "2026-12-12",
+  "full_name": "RinDig/icm-architect",
+  "packages": [],
+  "status": "ok"
+ },
  "1305213943": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "DuarteSantos8/openGym",
   "packages": [],
   "status": "ok"
  },
  "1305663861": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "Vincentwei1021/video-shotcraft",
   "packages": [],
   "status": "ok"
@@ -2439,7 +2502,7 @@
   "status": "ok"
  },
  "1306128367": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "andrewyng/openworker",
   "packages": [
    [
@@ -2538,7 +2601,7 @@
   "status": "ok"
  },
  "1316470719": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "hypit-ai/hypit",
   "packages": [
    [
@@ -2572,7 +2635,7 @@
   "status": "ok"
  },
  "1318187016": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "genspark-ai/genoffice",
   "packages": [],
   "status": "ok"
@@ -2742,13 +2805,13 @@
   "status": "ok"
  },
  "1331135699": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "guillaumemeyer/watermarks-remover",
   "packages": [],
   "status": "ok"
  },
  "1331261687": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "milind-soni/OpenMausBot",
   "packages": [
    [
@@ -2783,13 +2846,13 @@
   "status": "ok"
  },
  "1332781509": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "elie222/rakazo",
   "packages": [],
   "status": "ok"
  },
  "1333065091": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "deepseek-ai/deepseek-harness",
   "packages": [],
   "status": "ok"
@@ -2806,7 +2869,7 @@
   "status": "ok"
  },
  "1333165619": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "dataelement/dsh-desktop",
   "packages": [],
   "status": "ok"
@@ -2938,7 +3001,7 @@
   "status": "ok"
  },
  "1336502227": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "CopilotKit/OpenBot",
   "packages": [],
   "status": "ok"
@@ -3080,13 +3143,13 @@
   "status": "ok"
  },
  "1346499044": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "jub0t/Concat",
   "packages": [],
   "status": "ok"
  },
  "1346870728": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "monid-ai/monid",
   "packages": [],
   "status": "ok"
@@ -3258,7 +3321,7 @@
   "status": "ok"
  },
  "1361439328": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "Edge0-AI/Edge0",
   "packages": [],
   "status": "ok"
@@ -3294,13 +3357,13 @@
   "status": "ok"
  },
  "1368447577": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "Jakeschincariol/instagram-agent-skill",
   "packages": [],
   "status": "ok"
  },
  "1368596582": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "google/elephant-goldfish-model",
   "packages": [],
   "status": "ok"
@@ -3318,7 +3381,7 @@
   "status": "ok"
  },
  "1373084533": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "Jakeschincariol/youtube-agent-skill",
   "packages": [],
   "status": "ok"
@@ -3425,7 +3488,7 @@
   "status": "ok"
  },
  "1383809012": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "yetone/magpie",
   "packages": [],
   "status": "ok"
@@ -3442,7 +3505,7 @@
   "status": "ok"
  },
  "1385896447": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "Ebony-Vinyl/dsh-our-free-model",
   "packages": [
    [
@@ -3453,7 +3516,7 @@
   "status": "ok"
  },
  "1385946301": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "Niko1221/Strata",
   "packages": [],
   "status": "ok"
@@ -3482,13 +3545,13 @@
   "status": "ok"
  },
  "1388867993": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "kaankiziltug/logo-design-skill",
   "packages": [],
   "status": "ok"
  },
  "1389011744": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "lemomo-ai/lemo-opuscar",
   "packages": [],
   "status": "ok"
@@ -3541,7 +3604,7 @@
   "status": "ok"
  },
  "1398080271": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "storytold/photocraft",
   "packages": [],
   "status": "ok"
@@ -3659,8 +3722,14 @@
   "status": "ok"
  },
  "1407951147": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "google-research/harness2",
+  "packages": [],
+  "status": "ok"
+ },
+ "1407972121": {
+  "checked": "2026-12-12",
+  "full_name": "jesdga95/basalt",
   "packages": [],
   "status": "ok"
  },
@@ -3712,9 +3781,14 @@
   "status": "ok"
  },
  "1409246014": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "tangency-labs/solidcraft",
-  "packages": [],
+  "packages": [
+   [
+    "pypi",
+    "solidcraft"
+   ]
+  ],
   "status": "ok"
  },
  "1409893258": {
@@ -3729,7 +3803,7 @@
   "status": "ok"
  },
  "1410124849": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "wheresryan22/anatomy",
   "packages": [],
   "status": "ok"
@@ -3799,7 +3873,7 @@
   "status": "ok"
  },
  "1421822085": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "kingcharleslzy-ai/dsh-purge",
   "packages": [],
   "status": "ok"
@@ -3816,7 +3890,7 @@
   "status": "ok"
  },
  "1422597771": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "amosblomqvist/learnharness",
   "packages": [],
   "status": "ok"
@@ -3834,13 +3908,13 @@
   "status": "ok"
  },
  "1423101235": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "Gathin23/cleanyourtv",
   "packages": [],
   "status": "ok"
  },
  "1423892373": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "Zagitta/gpu-unlock",
   "packages": [],
   "status": "ok"
@@ -3864,7 +3938,7 @@
   "status": "ok"
  },
  "1427126014": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "Jakeschincariol/day-trader-skill",
   "packages": [],
   "status": "ok"
@@ -3893,7 +3967,7 @@
   "status": "ok"
  },
  "1432967563": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "ccch1mneyyy/dsh-Go",
   "packages": [],
   "status": "ok"
@@ -3916,6 +3990,12 @@
   "packages": [],
   "status": "ok"
  },
+ "1436894722": {
+  "checked": "2026-12-12",
+  "full_name": "VUILabsAI/Luna-Translator",
+  "packages": [],
+  "status": "ok"
+ },
  "1437869585": {
   "checked": "2026-11-22",
   "full_name": "mdiri-ai/SoduWork",
@@ -3929,7 +4009,7 @@
   "status": "ok"
  },
  "1438623288": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "heydamir/unslop",
   "packages": [],
   "status": "ok"
@@ -3941,7 +4021,7 @@
   "status": "ok"
  },
  "1439372976": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "patch-gg/pixelfx",
   "packages": [],
   "status": "ok"
@@ -3953,7 +4033,7 @@
   "status": "ok"
  },
  "1440956372": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "storytold/craft-anything",
   "packages": [],
   "status": "ok"
@@ -3961,6 +4041,12 @@
  "1440971520": {
   "checked": "2026-11-22",
   "full_name": "Lee-xeo/Claude-Cage",
+  "packages": [],
+  "status": "ok"
+ },
+ "1441494479": {
+  "checked": "2026-12-12",
+  "full_name": "Minglink/dsh-jailbreak-workflow",
   "packages": [],
   "status": "ok"
  },
@@ -4041,6 +4127,12 @@
   "packages": [],
   "status": "ok"
  },
+ "1455261455": {
+  "checked": "2026-12-12",
+  "full_name": "AgenticOrgLab/ExecOrchestra",
+  "packages": [],
+  "status": "ok"
+ },
  "1459487673": {
   "checked": "2026-12-05",
   "full_name": "robbietilton/Editroom",
@@ -4076,6 +4168,17 @@
   "packages": [],
   "status": "ok"
  },
+ "1461163610": {
+  "checked": "2026-12-12",
+  "full_name": "microsoft/FreeHand",
+  "packages": [
+   [
+    "pypi",
+    "freehand-ai"
+   ]
+  ],
+  "status": "ok"
+ },
  "1463683138": {
   "checked": "2026-12-05",
   "full_name": "INK-Q/agy-fast",
@@ -4090,6 +4193,12 @@
  "1463963309": {
   "checked": "2026-11-29",
   "full_name": "iamajmeena/neonclipping",
+  "packages": [],
+  "status": "ok"
+ },
+ "1464795219": {
+  "checked": "2026-12-12",
+  "full_name": "ThreatDefence/agentic-attack-detections",
   "packages": [],
   "status": "ok"
  },
@@ -4113,6 +4222,12 @@
  "1468649172": {
   "checked": "2026-12-05",
   "full_name": "DeadInternetStudios/100x-engineer-skill",
+  "packages": [],
+  "status": "ok"
+ },
+ "1471167766": {
+  "checked": "2026-12-12",
+  "full_name": "baidu/Unlimited-SVG",
   "packages": [],
   "status": "ok"
  },
@@ -4150,6 +4265,18 @@
   ],
   "status": "ok"
  },
+ "1485412935": {
+  "checked": "2026-12-12",
+  "full_name": "HKUDS/Game-Anything",
+  "packages": [],
+  "status": "ok"
+ },
+ "1491559010": {
+  "checked": "2026-12-12",
+  "full_name": "51bodila/all-uncensored-ai",
+  "packages": [],
+  "status": "ok"
+ },
  "155220641": {
   "checked": "2026-11-13",
   "full_name": "huggingface/transformers",
@@ -4162,7 +4289,7 @@
   "status": "ok"
  },
  "193215554": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "n8n-io/n8n",
   "packages": [
    [
@@ -4185,7 +4312,7 @@
   "status": "ok"
  },
  "274495425": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "remotion-dev/remotion",
   "packages": [
    [
@@ -4282,7 +4409,7 @@
   "status": "ok"
  },
  "574523116": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "f/prompts.chat",
   "packages": [],
   "status": "ok"
@@ -4305,7 +4432,7 @@
   "status": "ok"
  },
  "589831718": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "Comfy-Org/ComfyUI",
   "packages": [],
   "status": "ok"
@@ -4329,7 +4456,7 @@
   "status": "ok"
  },
  "638513786": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "Anil-matcha/Open-Generative-AI",
   "packages": [],
   "status": "ok"
@@ -4363,7 +4490,7 @@
   "status": "ok"
  },
  "658928958": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "ollama/ollama",
   "packages": [],
   "status": "ok"
@@ -4392,7 +4519,7 @@
   "status": "ok"
  },
  "701547123": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "open-webui/open-webui",
   "packages": [],
   "status": "ok"
@@ -4415,7 +4542,7 @@
   "status": "ok"
  },
  "770153867": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "harry0703/MoneyPrinterTurbo",
   "packages": [
    [
@@ -4438,7 +4565,7 @@
   "status": "ok"
  },
  "787076358": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "firecrawl/firecrawl",
   "packages": [
    [
@@ -4453,7 +4580,7 @@
   "status": "ok"
  },
  "793375104": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "Shubhamsaboo/awesome-llm-apps",
   "packages": [],
   "status": "ok"
@@ -4493,7 +4620,7 @@
   "status": "ok"
  },
  "834369920": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "jingyaogong/minimind",
   "packages": [],
   "status": "ok"
@@ -4522,7 +4649,7 @@
   "status": "ok"
  },
  "872119017": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "D4Vinci/Scrapling",
   "packages": [
    [
@@ -4545,7 +4672,7 @@
   "status": "ok"
  },
  "888092115": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "microsoft/markitdown",
   "packages": [
    [
@@ -4562,7 +4689,7 @@
   "status": "ok"
  },
  "895508656": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "microsoft/ai-agents-for-beginners",
   "packages": [],
   "status": "ok"
@@ -4570,6 +4697,12 @@
  "896924279": {
   "checked": "2026-11-13",
   "full_name": "moeru-ai/airi",
+  "packages": [],
+  "status": "ok"
+ },
+ "897268988": {
+  "checked": "2026-12-12",
+  "full_name": "thesysdev/openui",
   "packages": [],
   "status": "ok"
  },
@@ -4600,13 +4733,18 @@
   "status": "ok"
  },
  "909213664": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "TauricResearch/TradingAgents",
-  "packages": [],
+  "packages": [
+   [
+    "npm",
+    "tradingagents"
+   ]
+  ],
   "status": "ok"
  },
  "911256711": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "apify/apify-mcp-server",
   "packages": [
    [
@@ -4629,13 +4767,13 @@
   "status": "ok"
  },
  "931888694": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "cjpais/Handy",
   "packages": [],
   "status": "ok"
  },
  "937253475": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-12",
   "full_name": "anthropics/claude-code",
   "packages": [
    [
@@ -4663,7 +4801,7 @@
   "status": "ok"
  },
  "965415649": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "openai/codex",
   "packages": [
    [
@@ -4692,7 +4830,7 @@
   "status": "ok"
  },
  "975734319": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "anomalyco/opencode",
   "packages": [],
   "status": "ok"
@@ -4716,13 +4854,33 @@
   "status": "ok"
  },
  "995029641": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "ruvnet/ruflo",
-  "packages": [],
+  "packages": [
+   [
+    "npm",
+    "claude-flow"
+   ],
+   [
+    "npm",
+    "ruflo"
+   ]
+  ],
+  "status": "ok"
+ },
+ "997390194": {
+  "checked": "2026-12-12",
+  "full_name": "BitterSecurity/Decepticon",
+  "packages": [
+   [
+    "pypi",
+    "decepticon"
+   ]
+  ],
   "status": "ok"
  },
  "997737944": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-12",
   "full_name": "ruvnet/RuView",
   "packages": [
    [

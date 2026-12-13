@@ -223,35 +223,48 @@
    "index": 66.32,
    "rank": 26,
    "week": "2026-11-28"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 16.15,
+    "s2": 2.41,
+    "s3": 24.2,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "index": 52.88,
+   "rank": 82,
+   "week": "2026-12-05"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 9.7개",
+   "big": "스타 100개당 포크 1.9개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 165개 중 92위.",
+   "text": "포크 증가가 있는 후보 161개 중 149위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 7명",
+   "big": "PR 작성자 12명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 3명, 12주 첫 주 8명.",
+   "text": "4주 전 13명, 12주 첫 주 0명.",
    "title": "기여 폭"
   },
   {
-   "big": "이번 주 언급 0건",
+   "big": "12주 언급 0건",
    "id": "I5",
    "signal": "s5",
-   "text": "12주 동안 글 2건 · 61점 — 이번 주는 조용했습니다.",
+   "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "20위 → 26위",
+   "big": "26위 → 82위",
    "id": "I7",
    "signal": "index",
-   "text": "12주 최고 10위(09-13 주), 최저 167위(09-20 주).",
+   "text": "12주 최고 20위(11-21 주), 최저 167위(09-20 주).",
    "title": "순위 이동"
   }
  ],
@@ -261,33 +274,33 @@
   "backfilled": false,
   "category": "에이전트 스킬·프롬프트",
   "contrib": {
-   "s1": 19.92,
-   "s2": 18.42,
-   "s3": 17.86,
+   "s1": 16.15,
+   "s2": 2.41,
+   "s3": 24.2,
    "s4": 0.0,
    "s5": 10.12
   },
   "full_name": "cathrynlavery/diagram-design",
-  "index": 66.32,
+  "index": 52.88,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 92.96,
-   "s2": 85.98,
-   "s3": 50.0,
+   "s1": 75.38,
+   "s2": 11.25,
+   "s3": 67.76,
    "s4": null,
    "s5": 47.24
   },
-  "prev_rank": 20,
-  "rank": 26,
+  "prev_rank": 26,
+  "rank": 82,
   "raw": {
-   "s1_stars_gain": 4826,
-   "s2_fork_delta": 470,
-   "s2_forks": 5583,
-   "s3_closed_issues": 3,
-   "s3_merged_prs": 10,
-   "s3_pr_authors": 7,
+   "s1_stars_gain": 2363,
+   "s2_fork_delta": 45,
+   "s2_forks": 5628,
+   "s3_closed_issues": 16,
+   "s3_merged_prs": 41,
+   "s3_pr_authors": 12,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -297,14 +310,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1212769188,
-  "star_rank": 15,
+  "star_rank": 50,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-28"
+  "week": "2026-12-05"
  },
  "mentions": {
   "week": {
@@ -314,10 +327,10 @@
    "hn_stories": 0
   },
   "window": {
-   "gn_points": 59,
-   "gn_topics": 1,
-   "hn_points": 2,
-   "hn_stories": 1,
+   "gn_points": 0,
+   "gn_topics": 0,
+   "hn_points": 0,
+   "hn_stories": 0,
    "weeks": 12
   }
  },
@@ -334,40 +347,40 @@
  ],
  "trend": [
   {
-   "avg": "69위",
+   "avg": "52위",
    "key": "종합 순위",
-   "now": "26위",
-   "prev": "20위"
+   "now": "82위",
+   "prev": "26위"
   },
   {
-   "avg": "56.7",
+   "avg": "60.6",
    "key": "지수",
-   "now": "66.3",
-   "prev": "69.0"
+   "now": "52.9",
+   "prev": "66.3"
   },
   {
-   "avg": "2,899",
+   "avg": "3,552",
    "key": "스타 증가",
-   "now": "4,826",
-   "prev": "5,205"
+   "now": "2,363",
+   "prev": "4,826"
   },
   {
-   "avg": "11",
+   "avg": "12",
    "key": "머지 PR",
-   "now": "10",
-   "prev": "13"
+   "now": "41",
+   "prev": "10"
   },
   {
-   "avg": "7",
+   "avg": "8",
    "key": "PR 작성자",
-   "now": "7",
-   "prev": "8"
+   "now": "12",
+   "prev": "7"
   },
   {
-   "avg": "4",
+   "avg": "5",
    "key": "닫힌 이슈",
-   "now": "3",
-   "prev": "7"
+   "now": "16",
+   "prev": "3"
   },
   {
    "avg": "0",
@@ -376,16 +389,16 @@
    "prev": "0"
   },
   {
-   "avg": "4,690",
+   "avg": "4,975",
    "key": "포크 (누적)",
-   "now": "5,583",
-   "prev": "5,113"
+   "now": "5,628",
+   "prev": "5,583"
   },
   {
-   "avg": "300",
+   "avg": "357",
    "key": "포크 증가",
-   "now": "470",
-   "prev": "422"
+   "now": "45",
+   "prev": "470"
   }
  ]
 }

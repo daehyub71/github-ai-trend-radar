@@ -93,35 +93,48 @@
    "index": 44.9,
    "rank": 121,
    "week": "2026-11-28"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 4.95,
+    "s2": 10.98,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "index": 31.05,
+   "rank": 177,
+   "week": "2026-12-05"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 9.7개",
+   "big": "스타 100개당 포크 16.1개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 165개 중 93위.",
+   "text": "포크 증가가 있는 후보 161개 중 30위 — 직접 고쳐 쓰려는 수요가 큰 편입니다.",
    "title": "포크 비율"
   },
   {
    "big": "PR 작성자 0명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 0명, 8주 첫 주 0명.",
+   "text": "4주 전 0명, 9주 첫 주 0명.",
    "title": "기여 폭"
   },
   {
-   "big": "8주 언급 0건",
+   "big": "9주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "134위 → 121위",
+   "big": "121위 → 177위",
    "id": "I7",
    "signal": "index",
-   "text": "8주 최고 121위(이번 주), 최저 197위(10-18 주).",
+   "text": "9주 최고 121위(11-28 주), 최저 197위(10-18 주).",
    "title": "순위 이동"
   }
  ],
@@ -131,31 +144,31 @@
   "backfilled": false,
   "category": "에이전트 스킬·프롬프트",
   "contrib": {
-   "s1": 14.75,
-   "s2": 12.54,
-   "s3": 7.48,
+   "s1": 4.95,
+   "s2": 10.98,
+   "s3": 5.0,
    "s4": 0.0,
    "s5": 10.12
   },
   "full_name": "Jakeschincariol/instagram-agent-skill",
-  "index": 44.9,
+  "index": 31.05,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 68.84,
-   "s2": 58.54,
-   "s3": 20.94,
+   "s1": 23.12,
+   "s2": 51.25,
+   "s3": 13.99,
    "s4": null,
    "s5": 47.24
   },
-  "prev_rank": 134,
-  "rank": 121,
+  "prev_rank": 121,
+  "rank": 177,
   "raw": {
-   "s1_stars_gain": 2197,
-   "s2_fork_delta": 213,
-   "s2_forks": 1896,
-   "s3_closed_issues": 2,
+   "s1_stars_gain": 927,
+   "s2_fork_delta": 149,
+   "s2_forks": 2045,
+   "s3_closed_issues": 0,
    "s3_merged_prs": 0,
    "s3_pr_authors": 0,
    "s4_dependents": null,
@@ -167,14 +180,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1368447577,
-  "star_rank": 63,
+  "star_rank": 154,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-28"
+  "week": "2026-12-05"
  },
  "mentions": {
   "week": {
@@ -188,29 +201,29 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 8
+   "weeks": 9
   }
  },
  "repo_id": 1368447577,
  "topics": [],
  "trend": [
   {
-   "avg": "161위",
+   "avg": "145위",
    "key": "종합 순위",
-   "now": "121위",
-   "prev": "134위"
+   "now": "177위",
+   "prev": "121위"
   },
   {
-   "avg": "34.2",
+   "avg": "38.4",
    "key": "지수",
-   "now": "44.9",
-   "prev": "43.0"
+   "now": "31.1",
+   "prev": "44.9"
   },
   {
-   "avg": "1,479",
+   "avg": "1,734",
    "key": "스타 증가",
-   "now": "2,197",
-   "prev": "2,214"
+   "now": "927",
+   "prev": "2,197"
   },
   {
    "avg": "0",
@@ -227,8 +240,8 @@
   {
    "avg": "0",
    "key": "닫힌 이슈",
-   "now": "2",
-   "prev": "0"
+   "now": "0",
+   "prev": "2"
   },
   {
    "avg": "0",
@@ -237,16 +250,16 @@
    "prev": "0"
   },
   {
-   "avg": "1,419",
+   "avg": "1,590",
    "key": "포크 (누적)",
-   "now": "1,896",
-   "prev": "1,683"
+   "now": "2,045",
+   "prev": "1,896"
   },
   {
-   "avg": "190",
+   "avg": "198",
    "key": "포크 증가",
-   "now": "213",
-   "prev": "202"
+   "now": "149",
+   "prev": "213"
   }
  ]
 }

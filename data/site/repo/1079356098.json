@@ -41,14 +41,27 @@
    "index": 40.6,
    "rank": 146,
    "week": "2026-11-28"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 4.47,
+    "s2": 1.88,
+    "s3": 22.64,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "index": 39.11,
+   "rank": 150,
+   "week": "2026-12-05"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 -3.3개",
+   "big": "스타 100개당 포크 3.8개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 165개 중 162위.",
+   "text": "포크 증가가 있는 후보 161개 중 143위.",
    "title": "포크 비율"
   },
   {
@@ -59,17 +72,17 @@
    "title": "기여 폭"
   },
   {
-   "big": "3주 언급 0건",
+   "big": "4주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "95위 → 146위",
+   "big": "146위 → 150위",
    "id": "I7",
    "signal": "index",
-   "text": "3주 최고 25위(11-14 주), 최저 146위(이번 주).",
+   "text": "4주 최고 25위(11-14 주), 최저 150위(이번 주).",
    "title": "순위 이동"
   }
  ],
@@ -79,32 +92,32 @@
   "backfilled": false,
   "category": "에이전트 스킬·프롬프트",
   "contrib": {
-   "s1": 6.73,
-   "s2": 0.39,
-   "s3": 23.36,
+   "s1": 4.47,
+   "s2": 1.88,
+   "s3": 22.64,
    "s4": 0.0,
    "s5": 10.12
   },
   "full_name": "tradermonty/claude-trading-skills",
-  "index": 40.6,
+  "index": 39.11,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 31.41,
-   "s2": 1.83,
-   "s3": 65.41,
+   "s1": 20.85,
+   "s2": 8.75,
+   "s3": 63.4,
    "s4": null,
    "s5": 47.24
   },
-  "prev_rank": 95,
-  "rank": 146,
+  "prev_rank": 146,
+  "rank": 150,
   "raw": {
-   "s1_stars_gain": 1069,
-   "s2_fork_delta": -35,
-   "s2_forks": 1543,
-   "s3_closed_issues": 15,
-   "s3_merged_prs": 39,
+   "s1_stars_gain": 889,
+   "s2_fork_delta": 34,
+   "s2_forks": 1577,
+   "s3_closed_issues": 13,
+   "s3_merged_prs": 38,
    "s3_pr_authors": 10,
    "s4_dependents": null,
    "s4_downloads": null,
@@ -115,14 +128,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1079356098,
-  "star_rank": 138,
+  "star_rank": 159,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-28"
+  "week": "2026-12-05"
  },
  "mentions": {
   "week": {
@@ -136,47 +149,47 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 3
+   "weeks": 4
   }
  },
  "repo_id": 1079356098,
  "topics": [],
  "trend": [
   {
-   "avg": "60위",
+   "avg": "89위",
    "key": "종합 순위",
-   "now": "146위",
-   "prev": "95위"
+   "now": "150위",
+   "prev": "146위"
   },
   {
-   "avg": "59.5",
+   "avg": "53.2",
    "key": "지수",
-   "now": "40.6",
-   "prev": "50.7"
+   "now": "39.1",
+   "prev": "40.6"
   },
   {
-   "avg": "2,225",
+   "avg": "1,840",
    "key": "스타 증가",
-   "now": "1,069",
-   "prev": "1,288"
+   "now": "889",
+   "prev": "1,069"
   },
   {
-   "avg": "57",
+   "avg": "51",
    "key": "머지 PR",
-   "now": "39",
-   "prev": "48"
+   "now": "38",
+   "prev": "39"
   },
   {
    "avg": "10",
    "key": "PR 작성자",
    "now": "10",
-   "prev": "12"
+   "prev": "10"
   },
   {
-   "avg": "32",
+   "avg": "26",
    "key": "닫힌 이슈",
-   "now": "15",
-   "prev": "24"
+   "now": "13",
+   "prev": "15"
   },
   {
    "avg": "0",
@@ -185,16 +198,16 @@
    "prev": "0"
   },
   {
-   "avg": "1,532",
+   "avg": "1,535",
    "key": "포크 (누적)",
-   "now": "1,543",
-   "prev": "1,578"
+   "now": "1,577",
+   "prev": "1,543"
   },
   {
-   "avg": "—",
+   "avg": "29",
    "key": "포크 증가",
-   "now": "-35",
-   "prev": "93"
+   "now": "34",
+   "prev": "-35"
   }
  ]
 }

@@ -106,35 +106,48 @@
    "index": 58.43,
    "rank": 54,
    "week": "2026-11-28"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 0.97,
+    "s2": 12.32,
+    "s3": 32.69,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "index": 56.11,
+   "rank": 63,
+   "week": "2026-12-05"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 15.2개",
+   "big": "스타 100개당 포크 26.3개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 165개 중 40위.",
+   "text": "포크 증가가 있는 후보 161개 중 8위 — 직접 고쳐 쓰려는 수요가 큰 편입니다.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 35명",
+   "big": "PR 작성자 51명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 46명, 8주 첫 주 27명.",
+   "text": "4주 전 38명, 9주 첫 주 27명 — 기여하는 사람이 늘고 있습니다.",
    "title": "기여 폭"
   },
   {
-   "big": "8주 HN 1건 · GeekNews 1건 · 6점",
+   "big": "9주 HN 1건 · GeekNews 1건 · 6점",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "85위 → 54위",
+   "big": "54위 → 63위",
    "id": "I7",
    "signal": "index",
-   "text": "8주 최고 14위(10-18 주), 최저 104위(10-11 주).",
+   "text": "9주 최고 14위(10-18 주), 최저 104위(10-11 주).",
    "title": "순위 이동"
   }
  ],
@@ -144,33 +157,33 @@
   "backfilled": false,
   "category": "AI 앱·서비스",
   "contrib": {
-   "s1": 5.92,
-   "s2": 9.54,
-   "s3": 32.84,
+   "s1": 0.97,
+   "s2": 12.32,
+   "s3": 32.69,
    "s4": 0.0,
    "s5": 10.12
   },
   "full_name": "elie222/rakazo",
-  "index": 58.43,
+  "index": 56.11,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 27.64,
-   "s2": 44.51,
-   "s3": 91.96,
+   "s1": 4.52,
+   "s2": 57.5,
+   "s3": 91.54,
    "s4": null,
    "s5": 47.24
   },
-  "prev_rank": 85,
-  "rank": 54,
+  "prev_rank": 54,
+  "rank": 63,
   "raw": {
-   "s1_stars_gain": 1019,
-   "s2_fork_delta": 155,
-   "s2_forks": 1967,
-   "s3_closed_issues": 119,
-   "s3_merged_prs": 563,
-   "s3_pr_authors": 35,
+   "s1_stars_gain": 630,
+   "s2_fork_delta": 166,
+   "s2_forks": 2133,
+   "s3_closed_issues": 75,
+   "s3_merged_prs": 549,
+   "s3_pr_authors": 51,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -180,14 +193,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1332781509,
-  "star_rank": 145,
+  "star_rank": 191,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-28"
+  "week": "2026-12-05"
  },
  "mentions": {
   "week": {
@@ -201,47 +214,47 @@
    "gn_topics": 1,
    "hn_points": 1,
    "hn_stories": 1,
-   "weeks": 8
+   "weeks": 9
   }
  },
  "repo_id": 1332781509,
  "topics": [],
  "trend": [
   {
-   "avg": "47위",
+   "avg": "50위",
    "key": "종합 순위",
-   "now": "54위",
-   "prev": "85위"
+   "now": "63위",
+   "prev": "54위"
   },
   {
-   "avg": "62.3",
+   "avg": "61.3",
    "key": "지수",
-   "now": "58.4",
-   "prev": "52.7"
+   "now": "56.1",
+   "prev": "58.4"
   },
   {
-   "avg": "962",
+   "avg": "956",
    "key": "스타 증가",
-   "now": "1,019",
-   "prev": "725"
+   "now": "630",
+   "prev": "1,019"
   },
   {
-   "avg": "684",
+   "avg": "648",
    "key": "머지 PR",
-   "now": "563",
-   "prev": "608"
+   "now": "549",
+   "prev": "563"
   },
   {
-   "avg": "43",
+   "avg": "40",
    "key": "PR 작성자",
-   "now": "35",
-   "prev": "40"
+   "now": "51",
+   "prev": "35"
   },
   {
-   "avg": "184",
+   "avg": "164",
    "key": "닫힌 이슈",
-   "now": "119",
-   "prev": "169"
+   "now": "75",
+   "prev": "119"
   },
   {
    "avg": "0",
@@ -250,16 +263,16 @@
    "prev": "0"
   },
   {
-   "avg": "1,640",
+   "avg": "1,762",
    "key": "포크 (누적)",
-   "now": "1,967",
-   "prev": "1,812"
+   "now": "2,133",
+   "prev": "1,967"
   },
   {
-   "avg": "124",
+   "avg": "134",
    "key": "포크 증가",
-   "now": "155",
-   "prev": "106"
+   "now": "166",
+   "prev": "155"
   }
  ]
 }

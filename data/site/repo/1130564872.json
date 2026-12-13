@@ -80,6 +80,19 @@
    "index": 34.83,
    "rank": 167,
    "week": "2026-10-18"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 10.73,
+    "s2": 0.0,
+    "s3": 23.72,
+    "s4": 9.79,
+    "s5": 8.34
+   },
+   "index": 52.58,
+   "rank": 84,
+   "week": "2026-12-05"
   }
  ],
  "insights": [
@@ -87,66 +100,73 @@
    "big": "스타 1개당 다운로드 0회",
    "id": "I1",
    "signal": "s4",
-   "text": "패키지가 있는 후보 49개 중 44위 — 다운로드에 비해 관심이 큰 저장소입니다.",
+   "text": "패키지가 있는 후보 46개 중 42위 — 다운로드에 비해 관심이 큰 저장소입니다.",
    "title": "사용 대비 관심"
   },
   {
-   "big": "PR 작성자 7명",
+   "big": "누적 포크 14,892",
+   "id": "I3",
+   "signal": "s2",
+   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "title": "포크 비율"
+  },
+  {
+   "big": "PR 작성자 6명",
    "id": "I4",
    "signal": "s3",
-   "text": "11주 첫 주 13명 — 기여하는 사람이 줄었습니다.",
+   "text": "8주 첫 주 7명 — 기여하는 사람이 줄었습니다.",
    "title": "기여 폭"
   },
   {
-   "big": "11주 언급 0건",
+   "big": "8주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제보다 사용으로 오른 저장소입니다.",
    "title": "언급"
   },
   {
-   "big": "167위 (처음)",
+   "big": "84위 (처음)",
    "id": "I7",
    "signal": "index",
-   "text": "11주 최고 96위(08-09 주), 최저 167위(이번 주).",
+   "text": "8주 최고 84위(이번 주), 최저 167위(10-18 주).",
    "title": "순위 이동"
   }
  ],
  "insights_version": 1,
  "language": "TypeScript",
  "latest": {
-  "backfilled": true,
+  "backfilled": false,
   "category": "AI 앱·서비스",
   "contrib": {
-   "s1": 1.41,
+   "s1": 10.73,
    "s2": 0.0,
-   "s3": 22.89,
-   "s4": 2.21,
-   "s5": 8.32
+   "s3": 23.72,
+   "s4": 9.79,
+   "s5": 8.34
   },
   "full_name": "koala73/worldmonitor",
-  "index": 34.83,
+  "index": 52.58,
   "missing": [
    "s2"
   ],
   "pct": {
-   "s1": 8.0,
+   "s1": 60.8,
    "s2": null,
-   "s3": 77.83,
-   "s4": 6.25,
-   "s5": 47.12
+   "s3": 80.65,
+   "s4": 27.74,
+   "s5": 47.24
   },
   "prev_rank": null,
-  "rank": 167,
+  "rank": 84,
   "raw": {
-   "s1_stars_gain": 898,
+   "s1_stars_gain": 1692,
    "s2_fork_delta": null,
-   "s2_forks": null,
-   "s3_closed_issues": 62,
-   "s3_merged_prs": 292,
-   "s3_pr_authors": 7,
-   "s4_dependents": null,
-   "s4_downloads": 331,
+   "s2_forks": 14892,
+   "s3_closed_issues": 171,
+   "s3_merged_prs": 340,
+   "s3_pr_authors": 6,
+   "s4_dependents": 0,
+   "s4_downloads": 319,
    "s4_packages": "npm:worldmonitor",
    "s5_gn_points": 0,
    "s5_gn_topics": 0,
@@ -154,14 +174,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1130564872,
-  "star_rank": 185,
+  "star_rank": 79,
   "status": {
-   "s2_status": "none",
+   "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "ok",
    "s5_status": "ok"
   },
-  "week": "2026-10-18"
+  "week": "2026-12-05"
  },
  "mentions": {
   "week": {
@@ -175,7 +195,7 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 11
+   "weeks": 8
   }
  },
  "repo_id": 1130564872,
@@ -197,49 +217,55 @@
   {
    "avg": "—",
    "key": "종합 순위",
-   "now": "167위",
+   "now": "84위",
    "prev": "—"
   },
   {
    "avg": "—",
    "key": "지수",
-   "now": "34.8",
+   "now": "52.6",
    "prev": "—"
   },
   {
    "avg": "—",
    "key": "스타 증가",
-   "now": "898",
+   "now": "1,692",
    "prev": "—"
   },
   {
    "avg": "—",
    "key": "주간 다운로드",
-   "now": "331",
+   "now": "319",
    "prev": "—"
   },
   {
    "avg": "—",
    "key": "머지 PR",
-   "now": "292",
+   "now": "340",
    "prev": "—"
   },
   {
    "avg": "—",
    "key": "PR 작성자",
-   "now": "7",
+   "now": "6",
    "prev": "—"
   },
   {
    "avg": "—",
    "key": "닫힌 이슈",
-   "now": "62",
+   "now": "171",
    "prev": "—"
   },
   {
    "avg": "—",
    "key": "HN·GeekNews 글",
    "now": "0",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "포크 (누적)",
+   "now": "14,892",
    "prev": "—"
   }
  ]

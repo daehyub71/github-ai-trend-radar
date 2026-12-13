@@ -132,35 +132,48 @@
    "index": 50.6,
    "rank": 94,
    "week": "2026-11-28"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 3.12,
+    "s2": 12.66,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "index": 30.9,
+   "rank": 178,
+   "week": "2026-12-05"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 21.9개",
+   "big": "스타 100개당 포크 20.8개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 165개 중 14위 — 직접 고쳐 쓰려는 수요가 큰 편입니다.",
+   "text": "포크 증가가 있는 후보 161개 중 14위 — 직접 고쳐 쓰려는 수요가 큰 편입니다.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 1명",
+   "big": "PR 작성자 0명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 0명, 7주 첫 주 1명.",
+   "text": "4주 전 20명, 8주 첫 주 1명 — 기여하는 사람이 줄었습니다.",
    "title": "기여 폭"
   },
   {
-   "big": "7주 언급 0건",
+   "big": "8주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "97위 → 94위",
+   "big": "94위 → 178위",
    "id": "I7",
    "signal": "index",
-   "text": "7주 최고 39위(11-08 주), 최저 172위(10-18 주).",
+   "text": "8주 최고 39위(11-08 주), 최저 178위(이번 주).",
    "title": "순위 이동"
   }
  ],
@@ -170,33 +183,33 @@
   "backfilled": false,
   "category": "에이전트 스킬·프롬프트",
   "contrib": {
-   "s1": 13.14,
-   "s2": 17.77,
-   "s3": 9.57,
+   "s1": 3.12,
+   "s2": 12.66,
+   "s3": 5.0,
    "s4": 0.0,
    "s5": 10.12
   },
   "full_name": "AgriciDaniel/claude-seo",
-  "index": 50.6,
+  "index": 30.9,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 61.31,
-   "s2": 82.93,
-   "s3": 26.8,
+   "s1": 14.57,
+   "s2": 59.06,
+   "s3": 13.99,
    "s4": null,
    "s5": 47.24
   },
-  "prev_rank": 97,
-  "rank": 94,
+  "prev_rank": 94,
+  "rank": 178,
   "raw": {
-   "s1_stars_gain": 1840,
-   "s2_fork_delta": 403,
-   "s2_forks": 4399,
+   "s1_stars_gain": 825,
+   "s2_fork_delta": 172,
+   "s2_forks": 4571,
    "s3_closed_issues": 0,
-   "s3_merged_prs": 4,
-   "s3_pr_authors": 1,
+   "s3_merged_prs": 0,
+   "s3_pr_authors": 0,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -206,14 +219,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1152014594,
-  "star_rank": 78,
+  "star_rank": 171,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-28"
+  "week": "2026-12-05"
  },
  "mentions": {
   "week": {
@@ -227,47 +240,47 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 7
+   "weeks": 8
   }
  },
  "repo_id": 1152014594,
  "topics": [],
  "trend": [
   {
-   "avg": "91위",
+   "avg": "75위",
    "key": "종합 순위",
-   "now": "94위",
-   "prev": "97위"
+   "now": "178위",
+   "prev": "94위"
   },
   {
-   "avg": "52.1",
+   "avg": "55.3",
    "key": "지수",
-   "now": "50.6",
-   "prev": "50.4"
+   "now": "30.9",
+   "prev": "50.6"
   },
   {
-   "avg": "2,064",
+   "avg": "1,968",
    "key": "스타 증가",
-   "now": "1,840",
-   "prev": "1,726"
+   "now": "825",
+   "prev": "1,840"
   },
   {
-   "avg": "30",
+   "avg": "31",
    "key": "머지 PR",
-   "now": "4",
-   "prev": "38"
+   "now": "0",
+   "prev": "4"
   },
   {
    "avg": "8",
    "key": "PR 작성자",
-   "now": "1",
-   "prev": "3"
+   "now": "0",
+   "prev": "1"
   },
   {
    "avg": "8",
    "key": "닫힌 이슈",
    "now": "0",
-   "prev": "5"
+   "prev": "0"
   },
   {
    "avg": "0",
@@ -276,16 +289,16 @@
    "prev": "0"
   },
   {
-   "avg": "3,826",
+   "avg": "4,007",
    "key": "포크 (누적)",
-   "now": "4,399",
-   "prev": "3,996"
+   "now": "4,571",
+   "prev": "4,399"
   },
   {
-   "avg": "122",
+   "avg": "216",
    "key": "포크 증가",
-   "now": "403",
-   "prev": "114"
+   "now": "172",
+   "prev": "403"
   }
  ]
 }

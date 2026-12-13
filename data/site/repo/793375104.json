@@ -184,21 +184,34 @@
    "index": 47.69,
    "rank": 111,
    "week": "2026-11-28"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 3.23,
+    "s2": 9.98,
+    "s3": 17.83,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "index": 41.16,
+   "rank": 138,
+   "week": "2026-12-05"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 17.6개",
+   "big": "스타 100개당 포크 16.1개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 165개 중 25위 — 직접 고쳐 쓰려는 수요가 큰 편입니다.",
+   "text": "포크 증가가 있는 후보 161개 중 29위 — 직접 고쳐 쓰려는 수요가 큰 편입니다.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 10명",
+   "big": "PR 작성자 5명",
    "id": "I4",
    "signal": "s3",
-   "text": "12주 첫 주 6명 — 기여하는 사람이 늘고 있습니다.",
+   "text": "12주 첫 주 2명 — 기여하는 사람이 늘고 있습니다.",
    "title": "기여 폭"
   },
   {
@@ -209,10 +222,10 @@
    "title": "언급"
   },
   {
-   "big": "192위 → 111위",
+   "big": "111위 → 138위",
    "id": "I7",
    "signal": "index",
-   "text": "12주 최고 98위(09-13 주), 최저 192위(11-21 주).",
+   "text": "12주 최고 111위(11-28 주), 최저 192위(11-21 주).",
    "title": "순위 이동"
   }
  ],
@@ -222,33 +235,33 @@
   "backfilled": false,
   "category": "에이전트 프레임워크",
   "contrib": {
-   "s1": 6.25,
-   "s2": 10.65,
-   "s3": 20.67,
+   "s1": 3.23,
+   "s2": 9.98,
+   "s3": 17.83,
    "s4": 0.0,
    "s5": 10.12
   },
   "full_name": "Shubhamsaboo/awesome-llm-apps",
-  "index": 47.69,
+  "index": 41.16,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 29.15,
-   "s2": 49.7,
-   "s3": 57.87,
+   "s1": 15.08,
+   "s2": 46.56,
+   "s3": 49.92,
    "s4": null,
    "s5": 47.24
   },
-  "prev_rank": 192,
-  "rank": 111,
+  "prev_rank": 111,
+  "rank": 138,
   "raw": {
-   "s1_stars_gain": 1038,
-   "s2_fork_delta": 183,
-   "s2_forks": 21703,
-   "s3_closed_issues": 4,
-   "s3_merged_prs": 27,
-   "s3_pr_authors": 10,
+   "s1_stars_gain": 839,
+   "s2_fork_delta": 135,
+   "s2_forks": 21838,
+   "s3_closed_issues": 0,
+   "s3_merged_prs": 110,
+   "s3_pr_authors": 5,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -258,14 +271,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 793375104,
-  "star_rank": 142,
+  "star_rank": 170,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-28"
+  "week": "2026-12-05"
  },
  "mentions": {
   "week": {
@@ -291,58 +304,58 @@
  ],
  "trend": [
   {
-   "avg": "—",
+   "avg": "152위",
    "key": "종합 순위",
-   "now": "111위",
-   "prev": "192위"
+   "now": "138위",
+   "prev": "111위"
   },
   {
-   "avg": "—",
+   "avg": "35.6",
    "key": "지수",
-   "now": "47.7",
-   "prev": "23.5"
+   "now": "41.2",
+   "prev": "47.7"
   },
   {
-   "avg": "—",
+   "avg": "916",
    "key": "스타 증가",
-   "now": "1,038",
-   "prev": "795"
+   "now": "839",
+   "prev": "1,038"
   },
   {
-   "avg": "—",
+   "avg": "14",
    "key": "머지 PR",
-   "now": "27",
-   "prev": "0"
+   "now": "110",
+   "prev": "27"
   },
   {
-   "avg": "—",
+   "avg": "5",
    "key": "PR 작성자",
-   "now": "10",
-   "prev": "0"
+   "now": "5",
+   "prev": "10"
   },
   {
-   "avg": "—",
+   "avg": "2",
    "key": "닫힌 이슈",
-   "now": "4",
-   "prev": "0"
+   "now": "0",
+   "prev": "4"
   },
   {
-   "avg": "—",
+   "avg": "0",
    "key": "HN·GeekNews 글",
    "now": "0",
    "prev": "0"
   },
   {
-   "avg": "—",
+   "avg": "21,612",
    "key": "포크 (누적)",
-   "now": "21,703",
-   "prev": "21,520"
+   "now": "21,838",
+   "prev": "21,703"
   },
   {
    "avg": "—",
    "key": "포크 증가",
-   "now": "183",
-   "prev": "—"
+   "now": "135",
+   "prev": "183"
   }
  ]
 }

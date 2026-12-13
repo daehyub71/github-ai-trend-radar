@@ -1,0 +1,190 @@
+{
+ "category": "기타 AI",
+ "description": "Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1. Decoys span Entra ID, M365, Azure and AWS.",
+ "full_name": "ThreatDefence/agentic-attack-detections",
+ "history": [
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 3.29,
+    "s2": 0.0,
+    "s3": 24.67,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "index": 40.84,
+   "rank": 141,
+   "week": "2026-12-05"
+  }
+ ],
+ "insights": [
+  {
+   "big": "누적 포크 348",
+   "id": "I3",
+   "signal": "s2",
+   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "title": "포크 비율"
+  },
+  {
+   "big": "PR 작성자 5명",
+   "id": "I4",
+   "signal": "s3",
+   "text": "",
+   "title": "기여 폭"
+  },
+  {
+   "big": "1주 언급 0건",
+   "id": "I5",
+   "signal": "s5",
+   "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
+   "title": "언급"
+  },
+  {
+   "big": "141위 (처음)",
+   "id": "I7",
+   "signal": "index",
+   "text": "",
+   "title": "순위 이동"
+  }
+ ],
+ "insights_version": 1,
+ "language": "Python",
+ "latest": {
+  "backfilled": false,
+  "category": "기타 AI",
+  "contrib": {
+   "s1": 3.29,
+   "s2": 0.0,
+   "s3": 24.67,
+   "s4": 0.0,
+   "s5": 12.88
+  },
+  "full_name": "ThreatDefence/agentic-attack-detections",
+  "index": 40.84,
+  "missing": [
+   "s2",
+   "s4"
+  ],
+  "pct": {
+   "s1": 12.06,
+   "s2": null,
+   "s3": 54.27,
+   "s4": null,
+   "s5": 47.24
+  },
+  "prev_rank": null,
+  "rank": 141,
+  "raw": {
+   "s1_stars_gain": 802,
+   "s2_fork_delta": null,
+   "s2_forks": 348,
+   "s3_closed_issues": 3,
+   "s3_merged_prs": 39,
+   "s3_pr_authors": 5,
+   "s4_dependents": null,
+   "s4_downloads": null,
+   "s4_packages": null,
+   "s5_gn_points": 0,
+   "s5_gn_topics": 0,
+   "s5_hn_points": 0,
+   "s5_hn_stories": 0
+  },
+  "repo_id": 1464795219,
+  "star_rank": 176,
+  "status": {
+   "s2_status": "ok",
+   "s3_status": "ok",
+   "s4_status": "none",
+   "s5_status": "ok"
+  },
+  "week": "2026-12-05"
+ },
+ "mentions": {
+  "week": {
+   "gn_points": 0,
+   "gn_topics": 0,
+   "hn_points": 0,
+   "hn_stories": 0
+  },
+  "window": {
+   "gn_points": 0,
+   "gn_topics": 0,
+   "hn_points": 0,
+   "hn_stories": 0,
+   "weeks": 1
+  }
+ },
+ "repo_id": 1464795219,
+ "topics": [
+  "agentic-ai",
+  "ai-security",
+  "blue-team",
+  "deception",
+  "defender-xdr",
+  "detection-engineering",
+  "honeytokens",
+  "ioc",
+  "kql",
+  "llm-security",
+  "microsoft-sentinel",
+  "sigma",
+  "stix",
+  "suricata",
+  "threat-detection",
+  "threat-hunting",
+  "threat-intelligence",
+  "yara",
+  "yara-rules",
+  "zeek"
+ ],
+ "trend": [
+  {
+   "avg": "—",
+   "key": "종합 순위",
+   "now": "141위",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "지수",
+   "now": "40.8",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "스타 증가",
+   "now": "802",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "머지 PR",
+   "now": "39",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "PR 작성자",
+   "now": "5",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "닫힌 이슈",
+   "now": "3",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "HN·GeekNews 글",
+   "now": "0",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "포크 (누적)",
+   "now": "348",
+   "prev": "—"
+  }
+ ]
+}

@@ -80,35 +80,48 @@
    "index": 22.39,
    "rank": 194,
    "week": "2026-11-21"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 17.13,
+    "s2": 0.0,
+    "s3": 10.13,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "index": 40.14,
+   "rank": 145,
+   "week": "2026-12-05"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 12.9개",
+   "big": "누적 포크 2,471",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 166개 중 55위.",
+   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
    "title": "포크 비율"
   },
   {
    "big": "PR 작성자 0명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 4명, 6주 첫 주 3명 — 기여하는 사람이 줄었습니다.",
+   "text": "4주 전 0명, 8주 첫 주 3명.",
    "title": "기여 폭"
   },
   {
    "big": "이번 주 언급 0건",
    "id": "I5",
    "signal": "s5",
-   "text": "6주 동안 글 3건 · 364점 — 이번 주는 조용했습니다.",
+   "text": "8주 동안 글 3건 · 364점 — 이번 주는 조용했습니다.",
    "title": "언급"
   },
   {
-   "big": "149위 → 194위",
+   "big": "145위 (처음)",
    "id": "I7",
    "signal": "index",
-   "text": "6주 최고 19위(10-18 주), 최저 194위(이번 주).",
+   "text": "8주 최고 19위(10-18 주), 최저 194위(11-21 주).",
    "title": "순위 이동"
   }
  ],
@@ -118,31 +131,32 @@
   "backfilled": false,
   "category": "추론·서빙",
   "contrib": {
-   "s1": 2.04,
-   "s2": 5.0,
-   "s3": 4.85,
+   "s1": 17.13,
+   "s2": 0.0,
+   "s3": 10.13,
    "s4": 0.0,
-   "s5": 10.5
+   "s5": 12.88
   },
   "full_name": "Zagitta/gpu-unlock",
-  "index": 22.39,
+  "index": 40.14,
   "missing": [
+   "s2",
    "s4"
   ],
   "pct": {
-   "s1": 9.5,
-   "s2": 23.33,
-   "s3": 13.58,
+   "s1": 62.81,
+   "s2": null,
+   "s3": 22.28,
    "s4": null,
-   "s5": 49.0
+   "s5": 47.24
   },
-  "prev_rank": 149,
-  "rank": 194,
+  "prev_rank": null,
+  "rank": 145,
   "raw": {
-   "s1_stars_gain": 734,
-   "s2_fork_delta": 95,
-   "s2_forks": 2266,
-   "s3_closed_issues": 0,
+   "s1_stars_gain": 1722,
+   "s2_fork_delta": null,
+   "s2_forks": 2471,
+   "s3_closed_issues": 2,
    "s3_merged_prs": 0,
    "s3_pr_authors": 0,
    "s4_dependents": null,
@@ -154,14 +168,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1423892373,
-  "star_rank": 182,
+  "star_rank": 75,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-21"
+  "week": "2026-12-05"
  },
  "mentions": {
   "week": {
@@ -175,65 +189,59 @@
    "gn_topics": 1,
    "hn_points": 354,
    "hn_stories": 2,
-   "weeks": 6
+   "weeks": 8
   }
  },
  "repo_id": 1423892373,
  "topics": [],
  "trend": [
   {
-   "avg": "114위",
+   "avg": "165위",
    "key": "종합 순위",
-   "now": "194위",
-   "prev": "149위"
+   "now": "145위",
+   "prev": "—"
   },
   {
-   "avg": "46.9",
+   "avg": "32.6",
    "key": "지수",
-   "now": "22.4",
-   "prev": "37.7"
+   "now": "40.1",
+   "prev": "—"
   },
   {
-   "avg": "4,327",
+   "avg": "1,266",
    "key": "스타 증가",
-   "now": "734",
-   "prev": "1,372"
+   "now": "1,722",
+   "prev": "—"
   },
   {
-   "avg": "1",
+   "avg": "0",
    "key": "머지 PR",
    "now": "0",
-   "prev": "0"
+   "prev": "—"
   },
   {
-   "avg": "1",
+   "avg": "0",
    "key": "PR 작성자",
    "now": "0",
-   "prev": "0"
+   "prev": "—"
   },
   {
-   "avg": "36",
+   "avg": "4",
    "key": "닫힌 이슈",
-   "now": "0",
-   "prev": "8"
+   "now": "2",
+   "prev": "—"
   },
   {
    "avg": "0",
    "key": "HN·GeekNews 글",
    "now": "0",
-   "prev": "0"
+   "prev": "—"
   },
   {
-   "avg": "2,057",
+   "avg": "2,164",
    "key": "포크 (누적)",
-   "now": "2,266",
-   "prev": "2,171"
-  },
-  {
-   "avg": "—",
-   "key": "포크 증가",
-   "now": "95",
-   "prev": "117"
+   "now": "2,471",
+   "prev": "—"
   }
  ]
 }

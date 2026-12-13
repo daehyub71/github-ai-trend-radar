@@ -1,0 +1,5180 @@
+{
+ "candidates": 200,
+ "rows": [
+  {
+   "backfilled": false,
+   "category": "agent-framework",
+   "contrib": {
+    "s1": 20.24,
+    "s2": 21.43,
+    "s3": 31.08,
+    "s4": 0.0,
+    "s5": 21.13
+   },
+   "full_name": "BaaRai/ARTEX",
+   "gain_rank": 12,
+   "index": 93.88,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 94.47,
+    "s2": 100.0,
+    "s3": 87.02,
+    "s4": null,
+    "s5": 98.62
+   },
+   "rank": 1,
+   "repo_id": 1410961834
+  },
+  {
+   "backfilled": false,
+   "category": "coding-agent",
+   "contrib": {
+    "s1": 21.43,
+    "s2": 21.16,
+    "s3": 34.88,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "stablyai/orca",
+   "gain_rank": 1,
+   "index": 87.59,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 100.0,
+    "s2": 98.75,
+    "s3": 97.65,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 2,
+   "repo_id": 1183888342
+  },
+  {
+   "backfilled": false,
+   "category": "coding-agent",
+   "contrib": {
+    "s1": 20.67,
+    "s2": 20.89,
+    "s3": 35.27,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "pingdotgg/t3code",
+   "gain_rank": 8,
+   "index": 86.96,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 96.48,
+    "s2": 97.5,
+    "s3": 98.74,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 3,
+   "repo_id": 1153130349
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 16.58,
+    "s2": 20.62,
+    "s3": 35.06,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "NousResearch/hermes-agent",
+   "gain_rank": 46,
+   "index": 82.39,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 77.39,
+    "s2": 96.25,
+    "s3": 98.16,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 4,
+   "repo_id": 1024554267
+  },
+  {
+   "backfilled": false,
+   "category": "inference",
+   "contrib": {
+    "s1": 23.57,
+    "s2": 0.0,
+    "s3": 43.47,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "jesdga95/basalt",
+   "gain_rank": 28,
+   "index": 79.93,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 86.43,
+    "s2": null,
+    "s3": 95.64,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 5,
+   "repo_id": 1407972121
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 18.63,
+    "s2": 17.54,
+    "s3": 32.54,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "ersinkoc/phonebox",
+   "gain_rank": 27,
+   "index": 78.84,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 86.93,
+    "s2": 81.88,
+    "s3": 91.12,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 6,
+   "repo_id": 1449548089
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 14.92,
+    "s2": 14.16,
+    "s3": 20.02,
+    "s4": 14.66,
+    "s5": 14.62
+   },
+   "full_name": "wrong-nebula/sculta",
+   "gain_rank": 2,
+   "index": 78.38,
+   "missing": [],
+   "pct": {
+    "s1": 99.5,
+    "s2": 94.38,
+    "s3": 80.07,
+    "s4": 48.85,
+    "s5": 97.49
+   },
+   "rank": 7,
+   "repo_id": 1481116531
+  },
+  {
+   "backfilled": false,
+   "category": "vectordb-memory",
+   "contrib": {
+    "s1": 20.35,
+    "s2": 21.29,
+    "s3": 25.63,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "hindsightai/hindsight",
+   "gain_rank": 11,
+   "index": 77.4,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 94.97,
+    "s2": 99.38,
+    "s3": 71.78,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 8,
+   "repo_id": 1086419061
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 14.4,
+    "s2": 14.72,
+    "s3": 22.4,
+    "s4": 18.32,
+    "s5": 7.09
+   },
+   "full_name": "morluto/rea",
+   "gain_rank": 9,
+   "index": 76.93,
+   "missing": [],
+   "pct": {
+    "s1": 95.98,
+    "s2": 98.12,
+    "s3": 89.61,
+    "s4": 61.07,
+    "s5": 47.24
+   },
+   "rank": 9,
+   "repo_id": 1209966933
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 12.36,
+    "s2": 13.03,
+    "s3": 22.47,
+    "s4": 19.99,
+    "s5": 7.09
+   },
+   "full_name": "heygen-com/hyperframes",
+   "gain_rank": 36,
+   "index": 74.93,
+   "missing": [],
+   "pct": {
+    "s1": 82.41,
+    "s2": 86.88,
+    "s3": 89.87,
+    "s4": 66.63,
+    "s5": 47.24
+   },
+   "rank": 10,
+   "repo_id": 1177402105
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 19.6,
+    "s2": 19.42,
+    "s3": 25.51,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "tt-a1i/archify",
+   "gain_rank": 18,
+   "index": 74.65,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 91.46,
+    "s2": 90.62,
+    "s3": 71.44,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 11,
+   "repo_id": 1211139949
+  },
+  {
+   "backfilled": false,
+   "category": "coding-agent",
+   "contrib": {
+    "s1": 18.09,
+    "s2": 19.82,
+    "s3": 26.59,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "storytold/craft-anything",
+   "gain_rank": 32,
+   "index": 74.63,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 84.42,
+    "s2": 92.5,
+    "s3": 74.46,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 12,
+   "repo_id": 1440956372
+  },
+  {
+   "backfilled": false,
+   "category": "agent-framework",
+   "contrib": {
+    "s1": 13.35,
+    "s2": 17.34,
+    "s3": 33.5,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "paperclipai/paperclip",
+   "gain_rank": 76,
+   "index": 74.32,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 62.31,
+    "s2": 80.94,
+    "s3": 93.8,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 13,
+   "repo_id": 1170821064
+  },
+  {
+   "backfilled": false,
+   "category": "multimodal",
+   "contrib": {
+    "s1": 18.2,
+    "s2": 18.75,
+    "s3": 25.93,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "debpalash/VoiceStudio",
+   "gain_rank": 31,
+   "index": 73.0,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 84.92,
+    "s2": 87.5,
+    "s3": 72.61,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 14,
+   "repo_id": 1206390571
+  },
+  {
+   "backfilled": false,
+   "category": "coding-agent",
+   "contrib": {
+    "s1": 13.14,
+    "s2": 17.01,
+    "s3": 32.69,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "anomalyco/opencode",
+   "gain_rank": 78,
+   "index": 72.96,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 61.31,
+    "s2": 79.38,
+    "s3": 91.54,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 15,
+   "repo_id": 975734319
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 7.31,
+    "s2": 8.86,
+    "s3": 19.58,
+    "s4": 28.67,
+    "s5": 7.09
+   },
+   "full_name": "remotion-dev/remotion",
+   "gain_rank": 103,
+   "index": 71.5,
+   "missing": [],
+   "pct": {
+    "s1": 48.74,
+    "s2": 59.06,
+    "s3": 78.31,
+    "s4": 95.56,
+    "s5": 47.24
+   },
+   "rank": 16,
+   "repo_id": 274495425
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 9.69,
+    "s2": 7.1,
+    "s3": 33.56,
+    "s4": 0.0,
+    "s5": 20.78
+   },
+   "full_name": "storytold/photocraft",
+   "gain_rank": 110,
+   "index": 71.13,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 45.23,
+    "s2": 33.12,
+    "s3": 93.97,
+    "s4": null,
+    "s5": 96.98
+   },
+   "rank": 17,
+   "repo_id": 1398080271
+  },
+  {
+   "backfilled": false,
+   "category": "inference",
+   "contrib": {
+    "s1": 26.45,
+    "s2": 0.0,
+    "s3": 30.04,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "magnitudedev/magnitude",
+   "gain_rank": 7,
+   "index": 69.37,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 96.98,
+    "s2": null,
+    "s3": 66.08,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 18,
+   "repo_id": 1267145484
+  },
+  {
+   "backfilled": false,
+   "category": "coding-agent",
+   "contrib": {
+    "s1": 21.21,
+    "s2": 15.94,
+    "s3": 22.07,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "ccch1mneyyy/dsh-Go",
+   "gain_rank": 3,
+   "index": 69.35,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 98.99,
+    "s2": 74.38,
+    "s3": 61.81,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 19,
+   "repo_id": 1432967563
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 12.28,
+    "s2": 15.2,
+    "s3": 31.59,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "career-ops-hq/career-ops",
+   "gain_rank": 86,
+   "index": 69.19,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 57.29,
+    "s2": 70.94,
+    "s3": 88.44,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 20,
+   "repo_id": 1201476594
+  },
+  {
+   "backfilled": false,
+   "category": "agent-framework",
+   "contrib": {
+    "s1": 25.35,
+    "s2": 0.0,
+    "s3": 30.8,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "thesysdev/openui",
+   "gain_rank": 15,
+   "index": 69.03,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 92.96,
+    "s2": null,
+    "s3": 67.76,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 21,
+   "repo_id": 897268988
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 11.52,
+    "s2": 16.81,
+    "s3": 30.03,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "coreyhaines31/marketingskills",
+   "gain_rank": 93,
+   "index": 68.48,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 53.77,
+    "s2": 78.44,
+    "s3": 84.09,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 22,
+   "repo_id": 1135212071
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 13.64,
+    "s2": 14.25,
+    "s3": 16.98,
+    "s4": 16.32,
+    "s5": 7.09
+   },
+   "full_name": "DietrichGebert/ponytail",
+   "gain_rank": 19,
+   "index": 68.28,
+   "missing": [],
+   "pct": {
+    "s1": 90.95,
+    "s2": 95.0,
+    "s3": 67.92,
+    "s4": 54.41,
+    "s5": 47.24
+   },
+   "rank": 23,
+   "repo_id": 1266797999
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 20.03,
+    "s2": 19.55,
+    "s3": 18.37,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "mattpocock/skills",
+   "gain_rank": 14,
+   "index": 68.07,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 93.47,
+    "s2": 91.25,
+    "s3": 51.42,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 24,
+   "repo_id": 1148788086
+  },
+  {
+   "backfilled": false,
+   "category": "coding-agent",
+   "contrib": {
+    "s1": 9.48,
+    "s2": 11.65,
+    "s3": 25.78,
+    "s4": 0.0,
+    "s5": 20.7
+   },
+   "full_name": "earendil-works/pi",
+   "gain_rank": 112,
+   "index": 67.61,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 44.22,
+    "s2": 54.38,
+    "s3": 72.19,
+    "s4": null,
+    "s5": 96.61
+   },
+   "rank": 25,
+   "repo_id": 1035029907
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 19.27,
+    "s2": 17.81,
+    "s3": 19.68,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "gain_rank": 21,
+   "index": 66.89,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 89.95,
+    "s2": 83.12,
+    "s3": 55.11,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 26,
+   "repo_id": 1106996539
+  },
+  {
+   "backfilled": false,
+   "category": "local-llm",
+   "contrib": {
+    "s1": 21.11,
+    "s2": 20.76,
+    "s3": 14.72,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "Niko1221/Strata",
+   "gain_rank": 4,
+   "index": 66.7,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 98.49,
+    "s2": 96.88,
+    "s3": 41.21,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 27,
+   "repo_id": 1385946301
+  },
+  {
+   "backfilled": false,
+   "category": "coding-agent",
+   "contrib": {
+    "s1": 6.68,
+    "s2": 7.77,
+    "s3": 31.23,
+    "s4": 0.0,
+    "s5": 20.89
+   },
+   "full_name": "multica-ai/multica",
+   "gain_rank": 138,
+   "index": 66.56,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 31.16,
+    "s2": 36.25,
+    "s3": 87.44,
+    "s4": null,
+    "s5": 97.49
+   },
+   "rank": 28,
+   "repo_id": 1133707766
+  },
+  {
+   "backfilled": false,
+   "category": "inference",
+   "contrib": {
+    "s1": 8.08,
+    "s2": 11.25,
+    "s3": 25.25,
+    "s4": 0.0,
+    "s5": 21.0
+   },
+   "full_name": "alesha-pro/llm.asm",
+   "gain_rank": 125,
+   "index": 65.57,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 37.69,
+    "s2": 52.5,
+    "s3": 70.69,
+    "s4": null,
+    "s5": 97.99
+   },
+   "rank": 29,
+   "repo_id": 1471422729
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 26.04,
+    "s2": 0.0,
+    "s3": 26.57,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "HKUDS/Game-Anything",
+   "gain_rank": 10,
+   "index": 65.49,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 95.48,
+    "s2": null,
+    "s3": 58.46,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 30,
+   "repo_id": 1485412935
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 15.29,
+    "s2": 12.99,
+    "s3": 26.59,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "amosblomqvist/learnharness",
+   "gain_rank": 58,
+   "index": 65.0,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 71.36,
+    "s2": 60.62,
+    "s3": 74.46,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 31,
+   "repo_id": 1422597771
+  },
+  {
+   "backfilled": false,
+   "category": "coding-agent",
+   "contrib": {
+    "s1": 17.29,
+    "s2": 0.0,
+    "s3": 22.91,
+    "s4": 16.46,
+    "s5": 8.34
+   },
+   "full_name": "microsoft/FreeHand",
+   "gain_rank": 5,
+   "index": 64.99,
+   "missing": [
+    "s2"
+   ],
+   "pct": {
+    "s1": 97.99,
+    "s2": null,
+    "s3": 77.89,
+    "s4": 46.63,
+    "s5": 47.24
+   },
+   "rank": 32,
+   "repo_id": 1461163610
+  },
+  {
+   "backfilled": false,
+   "category": "llmops",
+   "contrib": {
+    "s1": 7.91,
+    "s2": 12.14,
+    "s3": 21.92,
+    "s4": 15.66,
+    "s5": 7.09
+   },
+   "full_name": "cheaper-inference/OmniRoute",
+   "gain_rank": 95,
+   "index": 64.72,
+   "missing": [],
+   "pct": {
+    "s1": 52.76,
+    "s2": 80.94,
+    "s3": 87.69,
+    "s4": 52.18,
+    "s5": 47.24
+   },
+   "rank": 33,
+   "repo_id": 1157102282
+  },
+  {
+   "backfilled": false,
+   "category": "llmops",
+   "contrib": {
+    "s1": 11.38,
+    "s2": 13.78,
+    "s3": 17.99,
+    "s4": 14.32,
+    "s5": 7.09
+   },
+   "full_name": "tashfeenahmed/freellmapi",
+   "gain_rank": 49,
+   "index": 64.56,
+   "missing": [],
+   "pct": {
+    "s1": 75.88,
+    "s2": 91.88,
+    "s3": 71.94,
+    "s4": 47.74,
+    "s5": 47.24
+   },
+   "rank": 34,
+   "repo_id": 1217040185
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 19.17,
+    "s2": 13.46,
+    "s3": 21.39,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "obra/superpowers",
+   "gain_rank": 22,
+   "index": 64.14,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 89.45,
+    "s2": 62.81,
+    "s3": 59.88,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 35,
+   "repo_id": 1073224795
+  },
+  {
+   "backfilled": false,
+   "category": "multimodal",
+   "contrib": {
+    "s1": 23.3,
+    "s2": 0.0,
+    "s3": 27.75,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "VUILabsAI/Luna-Translator",
+   "gain_rank": 30,
+   "index": 63.93,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 85.43,
+    "s2": null,
+    "s3": 61.06,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 36,
+   "repo_id": 1436894722
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 1.36,
+    "s2": 10.78,
+    "s3": 23.87,
+    "s4": 20.32,
+    "s5": 7.09
+   },
+   "full_name": "openclaw/openclaw",
+   "gain_rank": 182,
+   "index": 63.41,
+   "missing": [],
+   "pct": {
+    "s1": 9.05,
+    "s2": 71.88,
+    "s3": 95.48,
+    "s4": 67.74,
+    "s5": 47.24
+   },
+   "rank": 37,
+   "repo_id": 1103012935
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 13.19,
+    "s2": 9.42,
+    "s3": 14.59,
+    "s4": 18.99,
+    "s5": 7.09
+   },
+   "full_name": "pbakaus/impeccable",
+   "gain_rank": 25,
+   "index": 63.28,
+   "missing": [],
+   "pct": {
+    "s1": 87.94,
+    "s2": 62.81,
+    "s3": 58.38,
+    "s4": 63.3,
+    "s5": 47.24
+   },
+   "rank": 38,
+   "repo_id": 1097346685
+  },
+  {
+   "backfilled": false,
+   "category": "inference",
+   "contrib": {
+    "s1": 11.65,
+    "s2": 0.0,
+    "s3": 38.6,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "jundot/omlx",
+   "gain_rank": 115,
+   "index": 63.13,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 42.71,
+    "s2": null,
+    "s3": 84.92,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 39,
+   "repo_id": 1157171418
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 12.29,
+    "s2": 12.38,
+    "s3": 11.85,
+    "s4": 19.32,
+    "s5": 7.09
+   },
+   "full_name": "Graphify-Labs/graphify",
+   "gain_rank": 37,
+   "index": 62.92,
+   "missing": [],
+   "pct": {
+    "s1": 81.91,
+    "s2": 82.5,
+    "s3": 47.4,
+    "s4": 64.41,
+    "s5": 47.24
+   },
+   "rank": 40,
+   "repo_id": 1200597263
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 9.26,
+    "s2": 12.05,
+    "s3": 31.29,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "Gathin23/cleanyourtv",
+   "gain_rank": 114,
+   "index": 62.72,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 43.22,
+    "s2": 56.25,
+    "s3": 87.6,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 41,
+   "repo_id": 1423101235
+  },
+  {
+   "backfilled": false,
+   "category": "agent-framework",
+   "contrib": {
+    "s1": 3.77,
+    "s2": 3.84,
+    "s3": 22.65,
+    "s4": 24.99,
+    "s5": 7.09
+   },
+   "full_name": "n8n-io/n8n",
+   "gain_rank": 150,
+   "index": 62.35,
+   "missing": [],
+   "pct": {
+    "s1": 25.13,
+    "s2": 25.62,
+    "s3": 90.62,
+    "s4": 83.31,
+    "s5": 47.24
+   },
+   "rank": 42,
+   "repo_id": 193215554
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 10.77,
+    "s2": 12.05,
+    "s3": 29.34,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "HKUDS/DeepTutor",
+   "gain_rank": 100,
+   "index": 62.29,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 50.25,
+    "s2": 56.25,
+    "s3": 82.16,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 43,
+   "repo_id": 1124219907
+  },
+  {
+   "backfilled": false,
+   "category": "other-ai",
+   "contrib": {
+    "s1": 11.41,
+    "s2": 16.07,
+    "s3": 13.88,
+    "s4": 0.0,
+    "s5": 20.62
+   },
+   "full_name": "rohitg00/ai-engineering-from-scratch",
+   "gain_rank": 94,
+   "index": 61.99,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 53.27,
+    "s2": 75.0,
+    "s3": 38.86,
+    "s4": null,
+    "s5": 96.23
+   },
+   "rank": 44,
+   "repo_id": 1185590488
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 3.28,
+    "s2": 4.83,
+    "s3": 18.4,
+    "s4": 28.32,
+    "s5": 7.09
+   },
+   "full_name": "vercel-labs/skills",
+   "gain_rank": 157,
+   "index": 61.92,
+   "missing": [],
+   "pct": {
+    "s1": 21.86,
+    "s2": 32.19,
+    "s3": 73.62,
+    "s4": 94.39,
+    "s5": 47.24
+   },
+   "rank": 45,
+   "repo_id": 1134543109
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 14.32,
+    "s2": 16.47,
+    "s3": 20.43,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "jub0t/Concat",
+   "gain_rank": 67,
+   "index": 61.35,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 66.83,
+    "s2": 76.88,
+    "s3": 57.2,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 46,
+   "repo_id": 1346499044
+  },
+  {
+   "backfilled": false,
+   "category": "coding-agent",
+   "contrib": {
+    "s1": 10.63,
+    "s2": 9.09,
+    "s3": 23.47,
+    "s4": 10.99,
+    "s5": 7.09
+   },
+   "full_name": "erkamyaman/rust-anything",
+   "gain_rank": 59,
+   "index": 61.27,
+   "missing": [],
+   "pct": {
+    "s1": 70.85,
+    "s2": 60.62,
+    "s3": 93.89,
+    "s4": 36.63,
+    "s5": 47.24
+   },
+   "rank": 47,
+   "repo_id": 1459971684
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 8.94,
+    "s2": 19.15,
+    "s3": 23.03,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "ZhuLinsen/daily_stock_analysis",
+   "gain_rank": 117,
+   "index": 61.24,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 41.71,
+    "s2": 89.38,
+    "s3": 64.49,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 48,
+   "repo_id": 1131513930
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 14.21,
+    "s2": 9.98,
+    "s3": 25.87,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "google/elephant-goldfish-model",
+   "gain_rank": 68,
+   "index": 60.19,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 66.33,
+    "s2": 46.56,
+    "s3": 72.45,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 49,
+   "repo_id": 1368596582
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 7.39,
+    "s2": 10.97,
+    "s3": 22.76,
+    "s4": 11.66,
+    "s5": 7.09
+   },
+   "full_name": "milind-soni/OpenMausBot",
+   "gain_rank": 102,
+   "index": 59.86,
+   "missing": [],
+   "pct": {
+    "s1": 49.25,
+    "s2": 73.12,
+    "s3": 91.04,
+    "s4": 38.85,
+    "s5": 47.24
+   },
+   "rank": 50,
+   "repo_id": 1331261687
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 17.01,
+    "s2": 17.14,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 20.62
+   },
+   "full_name": "anthropics/skills",
+   "gain_rank": 42,
+   "index": 59.77,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 79.4,
+    "s2": 80.0,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 96.23
+   },
+   "rank": 51,
+   "repo_id": 1061953414
+  },
+  {
+   "backfilled": false,
+   "category": "coding-agent",
+   "contrib": {
+    "s1": 11.74,
+    "s2": 8.1,
+    "s3": 29.46,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "WhiteBr1ck/agy-powertools",
+   "gain_rank": 91,
+   "index": 59.42,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 54.77,
+    "s2": 37.81,
+    "s3": 82.5,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 52,
+   "repo_id": 1460598165
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 17.44,
+    "s2": 4.08,
+    "s3": 26.74,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "mvanhorn/last30days-skill",
+   "gain_rank": 38,
+   "index": 58.39,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 81.41,
+    "s2": 19.06,
+    "s3": 74.87,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 53,
+   "repo_id": 1140843380
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 13.27,
+    "s2": 6.7,
+    "s3": 19.03,
+    "s4": 11.99,
+    "s5": 7.09
+   },
+   "full_name": "Ebony-Vinyl/dsh-our-free-model",
+   "gain_rank": 24,
+   "index": 58.08,
+   "missing": [],
+   "pct": {
+    "s1": 88.44,
+    "s2": 44.69,
+    "s3": 76.13,
+    "s4": 39.96,
+    "s5": 47.24
+   },
+   "rank": 54,
+   "repo_id": 1385896447
+  },
+  {
+   "backfilled": false,
+   "category": "local-llm",
+   "contrib": {
+    "s1": 22.89,
+    "s2": 0.0,
+    "s3": 22.23,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "PurpleDoubleD/locally-uncensored",
+   "gain_rank": 33,
+   "index": 58.0,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 83.92,
+    "s2": null,
+    "s3": 48.91,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 55,
+   "repo_id": 1191052193
+  },
+  {
+   "backfilled": false,
+   "category": "inference",
+   "contrib": {
+    "s1": 19.87,
+    "s2": 0.0,
+    "s3": 25.16,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "MisaZhu/ewokos",
+   "gain_rank": 55,
+   "index": 57.92,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 72.86,
+    "s2": null,
+    "s3": 55.36,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 56,
+   "repo_id": 121953972
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 18.41,
+    "s2": 19.96,
+    "s3": 9.33,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "cloudflare/security-audit-skill",
+   "gain_rank": 29,
+   "index": 57.82,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 85.93,
+    "s2": 93.12,
+    "s3": 26.13,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 57,
+   "repo_id": 1273427276
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 5.88,
+    "s2": 9.61,
+    "s3": 24.64,
+    "s4": 10.32,
+    "s5": 7.09
+   },
+   "full_name": "tangency-labs/solidcraft",
+   "gain_rank": 122,
+   "index": 57.54,
+   "missing": [],
+   "pct": {
+    "s1": 39.2,
+    "s2": 64.06,
+    "s3": 98.58,
+    "s4": 34.41,
+    "s5": 47.24
+   },
+   "rank": 58,
+   "repo_id": 1409246014
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 10.14,
+    "s2": 0.0,
+    "s3": 34.49,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "genspark-ai/genoffice",
+   "gain_rank": 126,
+   "index": 57.51,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 37.19,
+    "s2": null,
+    "s3": 75.88,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 59,
+   "repo_id": 1318187016
+  },
+  {
+   "backfilled": false,
+   "category": "multimodal",
+   "contrib": {
+    "s1": 14.75,
+    "s2": 16.81,
+    "s3": 15.58,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "JuneYaooo/rea-video",
+   "gain_rank": 63,
+   "index": 57.27,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 68.84,
+    "s2": 78.44,
+    "s3": 43.63,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 60,
+   "repo_id": 1438661890
+  },
+  {
+   "backfilled": false,
+   "category": "agent-framework",
+   "contrib": {
+    "s1": 8.07,
+    "s2": 0.0,
+    "s3": 20.67,
+    "s4": 19.99,
+    "s5": 8.34
+   },
+   "full_name": "ruvnet/ruflo",
+   "gain_rank": 109,
+   "index": 57.06,
+   "missing": [
+    "s2"
+   ],
+   "pct": {
+    "s1": 45.73,
+    "s2": null,
+    "s3": 70.27,
+    "s4": 56.63,
+    "s5": 47.24
+   },
+   "rank": 61,
+   "repo_id": 995029641
+  },
+  {
+   "backfilled": false,
+   "category": "llmops",
+   "contrib": {
+    "s1": 15.72,
+    "s2": 16.61,
+    "s3": 14.48,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "yetone/magpie",
+   "gain_rank": 54,
+   "index": 56.93,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 73.37,
+    "s2": 77.5,
+    "s3": 40.54,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 62,
+   "repo_id": 1383809012
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 0.97,
+    "s2": 12.32,
+    "s3": 32.69,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "elie222/rakazo",
+   "gain_rank": 191,
+   "index": 56.11,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 4.52,
+    "s2": 57.5,
+    "s3": 91.54,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 63,
+   "repo_id": 1332781509
+  },
+  {
+   "backfilled": false,
+   "category": "computer-use",
+   "contrib": {
+    "s1": 10.66,
+    "s2": 12.46,
+    "s3": 22.85,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "h4ckf0r0day/obscura",
+   "gain_rank": 101,
+   "index": 56.09,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 49.75,
+    "s2": 58.12,
+    "s3": 63.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 64,
+   "repo_id": 1209343409
+  },
+  {
+   "backfilled": false,
+   "category": "computer-use",
+   "contrib": {
+    "s1": 10.29,
+    "s2": 0.0,
+    "s3": 19.68,
+    "s4": 17.63,
+    "s5": 8.34
+   },
+   "full_name": "jackwener/OpenCLI",
+   "gain_rank": 84,
+   "index": 55.94,
+   "missing": [
+    "s2"
+   ],
+   "pct": {
+    "s1": 58.29,
+    "s2": null,
+    "s3": 66.92,
+    "s4": 49.96,
+    "s5": 47.24
+   },
+   "rank": 65,
+   "repo_id": 1181982220
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 18.36,
+    "s2": 0.0,
+    "s3": 24.55,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "ZiChuanLan/freebie-radar",
+   "gain_rank": 66,
+   "index": 55.8,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 67.34,
+    "s2": null,
+    "s3": 54.02,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 66,
+   "repo_id": 1455066549
+  },
+  {
+   "backfilled": false,
+   "category": "vectordb-memory",
+   "contrib": {
+    "s1": 3.84,
+    "s2": 5.44,
+    "s3": 21.63,
+    "s4": 17.66,
+    "s5": 7.09
+   },
+   "full_name": "thedotmack/claude-mem",
+   "gain_rank": 149,
+   "index": 55.65,
+   "missing": [],
+   "pct": {
+    "s1": 25.63,
+    "s2": 36.25,
+    "s3": 86.52,
+    "s4": 58.85,
+    "s5": 47.24
+   },
+   "rank": 67,
+   "repo_id": 1048065319
+  },
+  {
+   "backfilled": false,
+   "category": "multimodal",
+   "contrib": {
+    "s1": 12.06,
+    "s2": 15.54,
+    "s3": 17.5,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "OpenMontageInc/OpenMontage",
+   "gain_rank": 88,
+   "index": 55.22,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 56.28,
+    "s2": 72.5,
+    "s3": 48.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 68,
+   "repo_id": 1195360525
+  },
+  {
+   "backfilled": false,
+   "category": "coding-agent",
+   "contrib": {
+    "s1": 12.17,
+    "s2": 4.49,
+    "s3": 28.42,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "farion1231/cc-switch",
+   "gain_rank": 87,
+   "index": 55.19,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 56.78,
+    "s2": 20.94,
+    "s3": 79.56,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 69,
+   "repo_id": 1031912724
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 11.63,
+    "s2": 7.37,
+    "s3": 25.93,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "github/spec-kit",
+   "gain_rank": 92,
+   "index": 55.05,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 54.27,
+    "s2": 34.38,
+    "s3": 72.61,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 70,
+   "repo_id": 1042367133
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 17.77,
+    "s2": 19.02,
+    "s3": 7.96,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "lemomo-ai/lemo-opuscar",
+   "gain_rank": 35,
+   "index": 54.86,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 82.91,
+    "s2": 88.75,
+    "s3": 22.28,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 71,
+   "repo_id": 1389011744
+  },
+  {
+   "backfilled": false,
+   "category": "coding-agent",
+   "contrib": {
+    "s1": 3.99,
+    "s2": 0.28,
+    "s3": 13.67,
+    "s4": 21.66,
+    "s5": 14.91
+   },
+   "full_name": "anthropics/claude-code",
+   "gain_rank": 147,
+   "index": 54.51,
+   "missing": [],
+   "pct": {
+    "s1": 26.63,
+    "s2": 1.88,
+    "s3": 54.69,
+    "s4": 72.18,
+    "s5": 99.37
+   },
+   "rank": 72,
+   "repo_id": 937253475
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 5.6,
+    "s2": 14.93,
+    "s3": 23.69,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "bilawalsidhu/gods-eye-view",
+   "gain_rank": 148,
+   "index": 54.34,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 26.13,
+    "s2": 69.69,
+    "s3": 66.33,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 73,
+   "repo_id": 1277471539
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 8.72,
+    "s2": 10.85,
+    "s3": 24.26,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "THU-MAIC/OpenMAIC",
+   "gain_rank": 119,
+   "index": 53.95,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 40.7,
+    "s2": 50.62,
+    "s3": 67.92,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 74,
+   "repo_id": 1178737655
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 13.78,
+    "s2": 7.5,
+    "s3": 22.4,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "ayghri/i-have-adhd",
+   "gain_rank": 72,
+   "index": 53.81,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 64.32,
+    "s2": 35.0,
+    "s3": 62.73,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 75,
+   "repo_id": 1238120057
+  },
+  {
+   "backfilled": false,
+   "category": "coding-agent",
+   "contrib": {
+    "s1": 2.48,
+    "s2": 8.97,
+    "s3": 32.18,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "getpaseo/paseo",
+   "gain_rank": 177,
+   "index": 53.76,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 11.56,
+    "s2": 41.88,
+    "s3": 90.12,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 76,
+   "repo_id": 1075381375
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 15.83,
+    "s2": 18.42,
+    "s3": 9.33,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "ethanplusai/sellbird",
+   "gain_rank": 53,
+   "index": 53.7,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 73.87,
+    "s2": 85.94,
+    "s3": 26.13,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 77,
+   "repo_id": 1179388779
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 13.79,
+    "s2": 14.06,
+    "s3": 5.0,
+    "s4": 13.66,
+    "s5": 7.09
+   },
+   "full_name": "affaan-m/ECC",
+   "gain_rank": 17,
+   "index": 53.6,
+   "missing": [],
+   "pct": {
+    "s1": 91.96,
+    "s2": 93.75,
+    "s3": 20.02,
+    "s4": 45.52,
+    "s5": 47.24
+   },
+   "rank": 78,
+   "repo_id": 1136590548
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 0.65,
+    "s2": 18.42,
+    "s3": 24.32,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "CopilotKit/OpenBot",
+   "gain_rank": 194,
+   "index": 53.5,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 3.02,
+    "s2": 85.94,
+    "s3": 68.09,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 79,
+   "repo_id": 1336502227
+  },
+  {
+   "backfilled": false,
+   "category": "multimodal",
+   "contrib": {
+    "s1": 6.46,
+    "s2": 12.05,
+    "s3": 24.74,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "Comfy-Org/ComfyUI",
+   "gain_rank": 140,
+   "index": 53.37,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 30.15,
+    "s2": 56.25,
+    "s3": 69.26,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 80,
+   "repo_id": 589831718
+  },
+  {
+   "backfilled": false,
+   "category": "llmops",
+   "contrib": {
+    "s1": 15.51,
+    "s2": 14.4,
+    "s3": 13.31,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "Alishahryar1/free-claude-code",
+   "gain_rank": 56,
+   "index": 53.34,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 72.36,
+    "s2": 67.19,
+    "s3": 37.27,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 81,
+   "repo_id": 1144520675
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 16.15,
+    "s2": 2.41,
+    "s3": 24.2,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "cathrynlavery/diagram-design",
+   "gain_rank": 50,
+   "index": 52.88,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 75.38,
+    "s2": 11.25,
+    "s3": 67.76,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 82,
+   "repo_id": 1212769188
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 10.96,
+    "s2": 0.0,
+    "s3": 28.82,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "garrytan/gstack",
+   "gain_rank": 120,
+   "index": 52.66,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 40.2,
+    "s2": null,
+    "s3": 63.4,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 83,
+   "repo_id": 1179264259
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 10.73,
+    "s2": 0.0,
+    "s3": 23.72,
+    "s4": 9.79,
+    "s5": 8.34
+   },
+   "full_name": "koala73/worldmonitor",
+   "gain_rank": 79,
+   "index": 52.58,
+   "missing": [
+    "s2"
+   ],
+   "pct": {
+    "s1": 60.8,
+    "s2": null,
+    "s3": 80.65,
+    "s4": 27.74,
+    "s5": 47.24
+   },
+   "rank": 84,
+   "repo_id": 1130564872
+  },
+  {
+   "backfilled": false,
+   "category": "rag",
+   "contrib": {
+    "s1": 19.38,
+    "s2": 0.8,
+    "s3": 21.78,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "xerj-org/xerj",
+   "gain_rank": 20,
+   "index": 52.08,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 90.45,
+    "s2": 3.75,
+    "s3": 60.97,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 85,
+   "repo_id": 1284653133
+  },
+  {
+   "backfilled": false,
+   "category": "local-llm",
+   "contrib": {
+    "s1": 5.17,
+    "s2": 11.52,
+    "s3": 25.25,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "ollama/ollama",
+   "gain_rank": 152,
+   "index": 52.05,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 24.12,
+    "s2": 53.75,
+    "s3": 70.69,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 86,
+   "repo_id": 658928958
+  },
+  {
+   "backfilled": false,
+   "category": "agent-framework",
+   "contrib": {
+    "s1": 17.34,
+    "s2": 19.29,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "deepseek-ai/deepseek-harness",
+   "gain_rank": 39,
+   "index": 51.74,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 80.9,
+    "s2": 90.0,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 87,
+   "repo_id": 1333065091
+  },
+  {
+   "backfilled": false,
+   "category": "agent-framework",
+   "contrib": {
+    "s1": 15.7,
+    "s2": 0.0,
+    "s3": 17.93,
+    "s4": 9.4,
+    "s5": 8.34
+   },
+   "full_name": "BitterSecurity/Decepticon",
+   "gain_rank": 23,
+   "index": 51.36,
+   "missing": [
+    "s2"
+   ],
+   "pct": {
+    "s1": 88.94,
+    "s2": null,
+    "s3": 60.97,
+    "s4": 26.63,
+    "s5": 47.24
+   },
+   "rank": 88,
+   "repo_id": 997390194
+  },
+  {
+   "backfilled": false,
+   "category": "doc-parsing",
+   "contrib": {
+    "s1": 11.98,
+    "s2": 0.19,
+    "s3": 12.12,
+    "s4": 19.66,
+    "s5": 7.09
+   },
+   "full_name": "firecrawl/firecrawl",
+   "gain_rank": 41,
+   "index": 51.04,
+   "missing": [],
+   "pct": {
+    "s1": 79.9,
+    "s2": 1.25,
+    "s3": 48.49,
+    "s4": 65.52,
+    "s5": 47.24
+   },
+   "rank": 89,
+   "repo_id": 787076358
+  },
+  {
+   "backfilled": false,
+   "category": "coding-agent",
+   "contrib": {
+    "s1": 8.29,
+    "s2": 11.12,
+    "s3": 21.27,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "nexu-io/opengame",
+   "gain_rank": 123,
+   "index": 50.8,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 38.69,
+    "s2": 51.88,
+    "s3": 59.55,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 90,
+   "repo_id": 1471624301
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 16.91,
+    "s2": 14.2,
+    "s3": 9.33,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "google-gemini/demolab",
+   "gain_rank": 43,
+   "index": 50.56,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 78.89,
+    "s2": 66.25,
+    "s3": 26.13,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 91,
+   "repo_id": 1426842914
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 0.41,
+    "s2": 0.0,
+    "s3": 37.0,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "open-webui/open-webui",
+   "gain_rank": 197,
+   "index": 50.3,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 1.51,
+    "s2": null,
+    "s3": 81.41,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 92,
+   "repo_id": 701547123
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 13.21,
+    "s2": 0.0,
+    "s3": 9.9,
+    "s4": 18.81,
+    "s5": 8.34
+   },
+   "full_name": "mksglu/context-mode",
+   "gain_rank": 51,
+   "index": 50.26,
+   "missing": [
+    "s2"
+   ],
+   "pct": {
+    "s1": 74.87,
+    "s2": null,
+    "s3": 33.67,
+    "s4": 53.3,
+    "s5": 47.24
+   },
+   "rank": 93,
+   "repo_id": 1164477708
+  },
+  {
+   "backfilled": false,
+   "category": "doc-parsing",
+   "contrib": {
+    "s1": 7.16,
+    "s2": 8.25,
+    "s3": 5.57,
+    "s4": 21.32,
+    "s5": 7.09
+   },
+   "full_name": "microsoft/markitdown",
+   "gain_rank": 105,
+   "index": 49.39,
+   "missing": [],
+   "pct": {
+    "s1": 47.74,
+    "s2": 55.0,
+    "s3": 22.28,
+    "s4": 71.07,
+    "s5": 47.24
+   },
+   "rank": 94,
+   "repo_id": 888092115
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 17.88,
+    "s2": 16.34,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "heydamir/unslop",
+   "gain_rank": 34,
+   "index": 49.33,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 83.42,
+    "s2": 76.25,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 95,
+   "repo_id": 1438623288
+  },
+  {
+   "backfilled": false,
+   "category": "other-ai",
+   "contrib": {
+    "s1": 7.86,
+    "s2": 18.08,
+    "s3": 13.1,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "microsoft/ai-agents-for-beginners",
+   "gain_rank": 127,
+   "index": 49.16,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 36.68,
+    "s2": 84.38,
+    "s3": 36.68,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 96,
+   "repo_id": 895508656
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 7.43,
+    "s2": 3.75,
+    "s3": 27.79,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "meta/astryx",
+   "gain_rank": 131,
+   "index": 49.09,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 34.67,
+    "s2": 17.5,
+    "s3": 77.81,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 97,
+   "repo_id": 1131202426
+  },
+  {
+   "backfilled": false,
+   "category": "coding-agent",
+   "contrib": {
+    "s1": 6.25,
+    "s2": 8.1,
+    "s3": 24.29,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "Lee-xeo/Claude-Cage",
+   "gain_rank": 142,
+   "index": 48.76,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 29.15,
+    "s2": 37.81,
+    "s3": 68.01,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 98,
+   "repo_id": 1440971520
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 12.92,
+    "s2": 10.58,
+    "s3": 14.54,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "Vincentwei1021/video-shotcraft",
+   "gain_rank": 80,
+   "index": 48.16,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 60.3,
+    "s2": 49.38,
+    "s3": 40.7,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 99,
+   "repo_id": 1305663861
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 14.54,
+    "s2": 6.9,
+    "s3": 16.54,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "DeadInternetStudios/100x-engineer-skill",
+   "gain_rank": 65,
+   "index": 48.1,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 67.84,
+    "s2": 32.19,
+    "s3": 46.31,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 100,
+   "repo_id": 1468649172
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 7.65,
+    "s2": 14.67,
+    "s3": 15.4,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "ai-job-search-dev/ai-job-search",
+   "gain_rank": 129,
+   "index": 47.84,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 35.68,
+    "s2": 68.44,
+    "s3": 43.13,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 101,
+   "repo_id": 1185389803
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 16.37,
+    "s2": 16.21,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "Panniantong/Agent-Reach",
+   "gain_rank": 48,
+   "index": 47.69,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 76.38,
+    "s2": 75.62,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 102,
+   "repo_id": 1165277268
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 4.9,
+    "s2": 6.09,
+    "s3": 10.95,
+    "s4": 18.66,
+    "s5": 7.09
+   },
+   "full_name": "D4Vinci/Scrapling",
+   "gain_rank": 135,
+   "index": 47.68,
+   "missing": [],
+   "pct": {
+    "s1": 32.66,
+    "s2": 40.62,
+    "s3": 43.8,
+    "s4": 62.18,
+    "s5": 47.24
+   },
+   "rank": 103,
+   "repo_id": 872119017
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 16.48,
+    "s2": 15.8,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "blader/humanizer",
+   "gain_rank": 47,
+   "index": 47.4,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 76.88,
+    "s2": 73.75,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 104,
+   "repo_id": 1136666433
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 14.97,
+    "s2": 9.24,
+    "s3": 12.92,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "emilkowalski/skills",
+   "gain_rank": 61,
+   "index": 47.25,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 69.85,
+    "s2": 43.12,
+    "s3": 36.18,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 105,
+   "repo_id": 1183325896
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 14.11,
+    "s2": 17.95,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "kingcharleslzy-ai/dsh-purge",
+   "gain_rank": 69,
+   "index": 47.17,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 65.83,
+    "s2": 83.75,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 106,
+   "repo_id": 1421822085
+  },
+  {
+   "backfilled": false,
+   "category": "multimodal",
+   "contrib": {
+    "s1": 2.05,
+    "s2": 6.5,
+    "s3": 28.27,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "anomalyco/hex",
+   "gain_rank": 181,
+   "index": 46.93,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 9.55,
+    "s2": 30.31,
+    "s3": 79.15,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 107,
+   "repo_id": 1304469751
+  },
+  {
+   "backfilled": false,
+   "category": "multimodal",
+   "contrib": {
+    "s1": 9.5,
+    "s2": 0.47,
+    "s3": 17.19,
+    "s4": 12.66,
+    "s5": 7.09
+   },
+   "full_name": "zhouxiaoka/autoclip",
+   "gain_rank": 74,
+   "index": 46.9,
+   "missing": [],
+   "pct": {
+    "s1": 63.32,
+    "s2": 3.12,
+    "s3": 68.76,
+    "s4": 42.18,
+    "s5": 47.24
+   },
+   "rank": 108,
+   "repo_id": 1015815983
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 12.81,
+    "s2": 8.71,
+    "s3": 15.25,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "hugohe3/ppt-master",
+   "gain_rank": 81,
+   "index": 46.9,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 59.8,
+    "s2": 40.62,
+    "s3": 42.71,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 109,
+   "repo_id": 1113573066
+  },
+  {
+   "backfilled": false,
+   "category": "multimodal",
+   "contrib": {
+    "s1": 7.61,
+    "s2": 9.75,
+    "s3": 13.23,
+    "s4": 8.99,
+    "s5": 7.09
+   },
+   "full_name": "harry0703/MoneyPrinterTurbo",
+   "gain_rank": 99,
+   "index": 46.67,
+   "missing": [],
+   "pct": {
+    "s1": 50.75,
+    "s2": 65.0,
+    "s3": 52.93,
+    "s4": 29.96,
+    "s5": 47.24
+   },
+   "rank": 110,
+   "repo_id": 770153867
+  },
+  {
+   "backfilled": false,
+   "category": "local-llm",
+   "contrib": {
+    "s1": 8.51,
+    "s2": 10.45,
+    "s3": 17.47,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "JustVugg/colibri",
+   "gain_rank": 121,
+   "index": 46.54,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 39.7,
+    "s2": 48.75,
+    "s3": 48.91,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 111,
+   "repo_id": 1286080397
+  },
+  {
+   "backfilled": false,
+   "category": "coding-agent",
+   "contrib": {
+    "s1": 4.6,
+    "s2": 2.11,
+    "s3": 14.7,
+    "s4": 17.99,
+    "s5": 7.09
+   },
+   "full_name": "alibaba/open-code-review",
+   "gain_rank": 139,
+   "index": 46.48,
+   "missing": [],
+   "pct": {
+    "s1": 30.65,
+    "s2": 14.06,
+    "s3": 58.79,
+    "s4": 59.96,
+    "s5": 47.24
+   },
+   "rank": 112,
+   "repo_id": 1241960226
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 9.57,
+    "s2": 5.44,
+    "s3": 10.99,
+    "s4": 13.32,
+    "s5": 7.09
+   },
+   "full_name": "kajisho5/ffmpeg-skill",
+   "gain_rank": 73,
+   "index": 46.41,
+   "missing": [],
+   "pct": {
+    "s1": 63.82,
+    "s2": 36.25,
+    "s3": 43.97,
+    "s4": 44.41,
+    "s5": 47.24
+   },
+   "rank": 113,
+   "repo_id": 1356077516
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 11.95,
+    "s2": 4.08,
+    "s3": 20.22,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "dmtrKovalenko/fframes",
+   "gain_rank": 89,
+   "index": 46.38,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 55.78,
+    "s2": 19.06,
+    "s3": 56.62,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 114,
+   "repo_id": 430744346
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 16.69,
+    "s2": 14.06,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "Nutlope/hallmark",
+   "gain_rank": 45,
+   "index": 45.87,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 77.89,
+    "s2": 65.62,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 115,
+   "repo_id": 1222917575
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 26.59,
+    "s2": 0.0,
+    "s3": 6.36,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "RinDig/icm-architect",
+   "gain_rank": 6,
+   "index": 45.83,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 97.49,
+    "s2": null,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 116,
+   "repo_id": 1304957651
+  },
+  {
+   "backfilled": false,
+   "category": "agent-framework",
+   "contrib": {
+    "s1": 19.19,
+    "s2": 0.0,
+    "s3": 13.63,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "AgenticOrgLab/ExecOrchestra",
+   "gain_rank": 60,
+   "index": 45.7,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 70.35,
+    "s2": null,
+    "s3": 29.98,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 117,
+   "repo_id": 1455261455
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 17.23,
+    "s2": 13.26,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "Leonxlnx/taste-skill",
+   "gain_rank": 40,
+   "index": 45.61,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 80.4,
+    "s2": 61.88,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 118,
+   "repo_id": 1162099055
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 12.38,
+    "s2": 8.3,
+    "s3": 14.6,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "dickwu/apple-design-skill",
+   "gain_rank": 85,
+   "index": 45.41,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 57.79,
+    "s2": 38.75,
+    "s3": 40.87,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 119,
+   "repo_id": 1168827461
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 2.91,
+    "s2": 2.54,
+    "s3": 29.76,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "anomalyco/rune",
+   "gain_rank": 173,
+   "index": 45.34,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 13.57,
+    "s2": 11.88,
+    "s3": 83.33,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 120,
+   "repo_id": 1429303647
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 13.16,
+    "s2": 0.0,
+    "s3": 19.22,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "dataelement/dsh-desktop",
+   "gain_rank": 104,
+   "index": 45.26,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 48.24,
+    "s2": null,
+    "s3": 42.29,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 121,
+   "repo_id": 1333165619
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 14.1,
+    "s2": 12.75,
+    "s3": 3.5,
+    "s4": 7.66,
+    "s5": 7.09
+   },
+   "full_name": "VoltAgent/awesome-design-md",
+   "gain_rank": 13,
+   "index": 45.08,
+   "missing": [],
+   "pct": {
+    "s1": 93.97,
+    "s2": 85.0,
+    "s3": 13.99,
+    "s4": 25.52,
+    "s5": 47.24
+   },
+   "rank": 122,
+   "repo_id": 1197515131
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 0.75,
+    "s2": 2.08,
+    "s3": 31.92,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "t8y2/dbx",
+   "gain_rank": 193,
+   "index": 44.87,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 3.52,
+    "s2": 9.69,
+    "s3": 89.36,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 123,
+   "repo_id": 1224172037
+  },
+  {
+   "backfilled": false,
+   "category": "coding-agent",
+   "contrib": {
+    "s1": 0.9,
+    "s2": 4.69,
+    "s3": 10.18,
+    "s4": 21.99,
+    "s5": 7.09
+   },
+   "full_name": "openai/codex",
+   "gain_rank": 188,
+   "index": 44.84,
+   "missing": [],
+   "pct": {
+    "s1": 6.03,
+    "s2": 31.25,
+    "s3": 40.7,
+    "s4": 73.3,
+    "s5": 47.24
+   },
+   "rank": 124,
+   "repo_id": 965415649
+  },
+  {
+   "backfilled": false,
+   "category": "local-llm",
+   "contrib": {
+    "s1": 25.22,
+    "s2": 0.0,
+    "s3": 6.36,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "51bodila/all-uncensored-ai",
+   "gain_rank": 16,
+   "index": 44.46,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 92.46,
+    "s2": null,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 125,
+   "repo_id": 1491559010
+  },
+  {
+   "backfilled": false,
+   "category": "inference",
+   "contrib": {
+    "s1": 15.43,
+    "s2": 0.0,
+    "s3": 8.92,
+    "s4": 11.75,
+    "s5": 8.34
+   },
+   "full_name": "usemoss/moss",
+   "gain_rank": 26,
+   "index": 44.43,
+   "missing": [
+    "s2"
+   ],
+   "pct": {
+    "s1": 87.44,
+    "s2": null,
+    "s3": 30.32,
+    "s4": 33.3,
+    "s5": 47.24
+   },
+   "rank": 126,
+   "repo_id": 1069927724
+  },
+  {
+   "backfilled": false,
+   "category": "coding-agent",
+   "contrib": {
+    "s1": 3.45,
+    "s2": 6.5,
+    "s3": 24.32,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "WhiteTowerAI/ohmygame",
+   "gain_rank": 168,
+   "index": 44.38,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 16.08,
+    "s2": 30.31,
+    "s3": 68.09,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 127,
+   "repo_id": 1330417082
+  },
+  {
+   "backfilled": false,
+   "category": "multimodal",
+   "contrib": {
+    "s1": 5.28,
+    "s2": 13.73,
+    "s3": 15.22,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "Anil-matcha/Open-Generative-AI",
+   "gain_rank": 151,
+   "index": 44.35,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 24.62,
+    "s2": 64.06,
+    "s3": 42.63,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 128,
+   "repo_id": 638513786
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 15.4,
+    "s2": 10.71,
+    "s3": 7.96,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "janestreet/agent_skills",
+   "gain_rank": 57,
+   "index": 44.19,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 71.86,
+    "s2": 50.0,
+    "s3": 22.28,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 129,
+   "repo_id": 1444573070
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 7.76,
+    "s2": 2.3,
+    "s3": 16.16,
+    "s4": 10.66,
+    "s5": 7.09
+   },
+   "full_name": "INK-Q/agy-fast",
+   "gain_rank": 97,
+   "index": 43.97,
+   "missing": [],
+   "pct": {
+    "s1": 51.76,
+    "s2": 15.31,
+    "s3": 64.66,
+    "s4": 35.52,
+    "s5": 47.24
+   },
+   "rank": 130,
+   "repo_id": 1463683138
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 13.89,
+    "s2": 14.93,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "multica-ai/andrej-karpathy-skills",
+   "gain_rank": 71,
+   "index": 43.94,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 64.82,
+    "s2": 69.69,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 131,
+   "repo_id": 1142983825
+  },
+  {
+   "backfilled": false,
+   "category": "training",
+   "contrib": {
+    "s1": 7.01,
+    "s2": 14.34,
+    "s3": 3.5,
+    "s4": 11.32,
+    "s5": 7.09
+   },
+   "full_name": "p-e-w/heretic",
+   "gain_rank": 107,
+   "index": 43.26,
+   "missing": [],
+   "pct": {
+    "s1": 46.73,
+    "s2": 95.62,
+    "s3": 13.99,
+    "s4": 37.74,
+    "s5": 47.24
+   },
+   "rank": 132,
+   "repo_id": 1061041576
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 3.77,
+    "s2": 9.78,
+    "s3": 8.88,
+    "s4": 0.0,
+    "s5": 20.78
+   },
+   "full_name": "DuarteSantos8/openGym",
+   "gain_rank": 165,
+   "index": 43.21,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 17.59,
+    "s2": 45.62,
+    "s3": 24.87,
+    "s4": null,
+    "s5": 96.98
+   },
+   "rank": 133,
+   "repo_id": 1305213943
+  },
+  {
+   "backfilled": false,
+   "category": "computer-use",
+   "contrib": {
+    "s1": 0.83,
+    "s2": 2.72,
+    "s3": 15.39,
+    "s4": 16.66,
+    "s5": 7.09
+   },
+   "full_name": "vercel-labs/agent-desktop",
+   "gain_rank": 189,
+   "index": 42.68,
+   "missing": [],
+   "pct": {
+    "s1": 5.53,
+    "s2": 18.12,
+    "s3": 61.56,
+    "s4": 55.52,
+    "s5": 47.24
+   },
+   "rank": 134,
+   "repo_id": 1161958643
+  },
+  {
+   "backfilled": false,
+   "category": "coding-agent",
+   "contrib": {
+    "s1": 12.6,
+    "s2": 1.34,
+    "s3": 18.1,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "antigravity-cn-community/Antigravity-Chinese-Localization",
+   "gain_rank": 83,
+   "index": 42.16,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 58.79,
+    "s2": 6.25,
+    "s3": 50.67,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 135,
+   "repo_id": 1248716248
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 5.28,
+    "s2": 1.08,
+    "s3": 13.21,
+    "s4": 15.32,
+    "s5": 7.09
+   },
+   "full_name": "apify/apify-mcp-server",
+   "gain_rank": 130,
+   "index": 41.97,
+   "missing": [],
+   "pct": {
+    "s1": 35.18,
+    "s2": 7.19,
+    "s3": 52.85,
+    "s4": 51.07,
+    "s5": 47.24
+   },
+   "rank": 136,
+   "repo_id": 911256711
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 4.85,
+    "s2": 7.23,
+    "s3": 19.77,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "nexu-io/openmotion",
+   "gain_rank": 155,
+   "index": 41.97,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 22.61,
+    "s2": 33.75,
+    "s3": 55.36,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 137,
+   "repo_id": 1235403234
+  },
+  {
+   "backfilled": false,
+   "category": "agent-framework",
+   "contrib": {
+    "s1": 3.23,
+    "s2": 9.98,
+    "s3": 17.83,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "Shubhamsaboo/awesome-llm-apps",
+   "gain_rank": 170,
+   "index": 41.16,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 15.08,
+    "s2": 46.56,
+    "s3": 49.92,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 138,
+   "repo_id": 793375104
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 14.0,
+    "s2": 0.94,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 21.08
+   },
+   "full_name": "HKUDS/CLI-Anything",
+   "gain_rank": 70,
+   "index": 41.01,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 65.33,
+    "s2": 4.38,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 98.37
+   },
+   "rank": 139,
+   "repo_id": 1176011916
+  },
+  {
+   "backfilled": false,
+   "category": "multimodal",
+   "contrib": {
+    "s1": 5.34,
+    "s2": 0.0,
+    "s3": 22.65,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "jamiepine/voicebox",
+   "gain_rank": 161,
+   "index": 40.88,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 19.6,
+    "s2": null,
+    "s3": 49.83,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 140,
+   "repo_id": 1141782198
+  },
+  {
+   "backfilled": false,
+   "category": "other-ai",
+   "contrib": {
+    "s1": 3.29,
+    "s2": 0.0,
+    "s3": 24.67,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "ThreatDefence/agentic-attack-detections",
+   "gain_rank": 176,
+   "index": 40.84,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 12.06,
+    "s2": null,
+    "s3": 54.27,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 141,
+   "repo_id": 1464795219
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 12.71,
+    "s2": 12.99,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "addyosmani/agent-skills",
+   "gain_rank": 82,
+   "index": 40.81,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 59.3,
+    "s2": 60.62,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 142,
+   "repo_id": 1158722119
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 10.98,
+    "s2": 10.25,
+    "s3": 9.33,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "gamedev-skills/awesome-gamedev-agent-skills",
+   "gain_rank": 98,
+   "index": 40.68,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 51.26,
+    "s2": 47.81,
+    "s3": 26.13,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 143,
+   "repo_id": 1278883735
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 13.24,
+    "s2": 1.54,
+    "s3": 15.61,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "cursor/plugins",
+   "gain_rank": 77,
+   "index": 40.52,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 61.81,
+    "s2": 7.19,
+    "s3": 43.72,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 144,
+   "repo_id": 1140229822
+  },
+  {
+   "backfilled": false,
+   "category": "inference",
+   "contrib": {
+    "s1": 17.13,
+    "s2": 0.0,
+    "s3": 10.13,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "Zagitta/gpu-unlock",
+   "gain_rank": 75,
+   "index": 40.14,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 62.81,
+    "s2": null,
+    "s3": 22.28,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 145,
+   "repo_id": 1423892373
+  },
+  {
+   "backfilled": false,
+   "category": "computer-use",
+   "contrib": {
+    "s1": 9.05,
+    "s2": 4.29,
+    "s3": 16.57,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "citrolabs/ego-lite",
+   "gain_rank": 116,
+   "index": 40.02,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 42.21,
+    "s2": 20.0,
+    "s3": 46.4,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 146,
+   "repo_id": 1212503250
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 1.4,
+    "s2": 1.74,
+    "s3": 26.32,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "tw93/Mole",
+   "gain_rank": 187,
+   "index": 39.59,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 6.53,
+    "s2": 8.12,
+    "s3": 73.7,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 147,
+   "repo_id": 1062356571
+  },
+  {
+   "backfilled": false,
+   "category": "multimodal",
+   "contrib": {
+    "s1": 3.66,
+    "s2": 9.11,
+    "s3": 16.63,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "cjpais/Handy",
+   "gain_rank": 166,
+   "index": 39.52,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 17.09,
+    "s2": 42.5,
+    "s3": 46.57,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 148,
+   "repo_id": 931888694
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 8.83,
+    "s2": 15.2,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "msitarzewski/agency-agents",
+   "gain_rank": 118,
+   "index": 39.15,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 41.21,
+    "s2": 70.94,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 149,
+   "repo_id": 1075372545
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 4.47,
+    "s2": 1.88,
+    "s3": 22.64,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "tradermonty/claude-trading-skills",
+   "gain_rank": 159,
+   "index": 39.11,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 20.85,
+    "s2": 8.75,
+    "s3": 63.4,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 150,
+   "repo_id": 1079356098
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 11.76,
+    "s2": 13.22,
+    "s3": 6.83,
+    "s4": 0.0,
+    "s5": 7.09
+   },
+   "full_name": "andrewyng/openworker",
+   "gain_rank": 44,
+   "index": 38.89,
+   "missing": [],
+   "pct": {
+    "s1": 78.39,
+    "s2": 88.12,
+    "s3": 27.3,
+    "s4": 0.0,
+    "s5": 47.24
+   },
+   "rank": 151,
+   "repo_id": 1306128367
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 2.71,
+    "s2": 3.42,
+    "s3": 15.62,
+    "s4": 9.66,
+    "s5": 7.09
+   },
+   "full_name": "gary23w/f-ck_data_brokers",
+   "gain_rank": 164,
+   "index": 38.5,
+   "missing": [],
+   "pct": {
+    "s1": 18.09,
+    "s2": 22.81,
+    "s3": 62.48,
+    "s4": 32.18,
+    "s5": 47.24
+   },
+   "rank": 152,
+   "repo_id": 1473500322
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 11.84,
+    "s2": 11.38,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "xikhar/papercraft",
+   "gain_rank": 90,
+   "index": 38.35,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 55.28,
+    "s2": 53.12,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 153,
+   "repo_id": 1466035287
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 6.03,
+    "s2": 5.09,
+    "s3": 16.96,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "nexu-io/open-design",
+   "gain_rank": 144,
+   "index": 38.2,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 28.14,
+    "s2": 23.75,
+    "s3": 47.49,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 154,
+   "repo_id": 1223170290
+  },
+  {
+   "backfilled": false,
+   "category": "multimodal",
+   "contrib": {
+    "s1": 18.91,
+    "s2": 0.0,
+    "s3": 6.36,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "baidu/Unlimited-SVG",
+   "gain_rank": 62,
+   "index": 38.15,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 69.35,
+    "s2": null,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 155,
+   "repo_id": 1471167766
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 14.64,
+    "s2": 6.16,
+    "s3": 7.15,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "obsidianmd/obsidian-skills",
+   "gain_rank": 64,
+   "index": 38.08,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 68.34,
+    "s2": 28.75,
+    "s3": 20.02,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 156,
+   "repo_id": 1126947080
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 15.94,
+    "s2": 1.07,
+    "s3": 10.44,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "elementalsouls/Claude-BugHunter",
+   "gain_rank": 52,
+   "index": 37.57,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 74.37,
+    "s2": 5.0,
+    "s3": 29.23,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 157,
+   "repo_id": 1229774092
+  },
+  {
+   "backfilled": false,
+   "category": "ai-apps",
+   "contrib": {
+    "s1": 5.81,
+    "s2": 8.71,
+    "s3": 12.83,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "usestrix/strix",
+   "gain_rank": 146,
+   "index": 37.47,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 27.14,
+    "s2": 40.62,
+    "s3": 35.93,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 158,
+   "repo_id": 1032808806
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 4.09,
+    "s2": 2.81,
+    "s3": 19.83,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "Imbad0202/academic-research-skills",
+   "gain_rank": 162,
+   "index": 36.86,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 19.1,
+    "s2": 13.12,
+    "s3": 55.53,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 159,
+   "repo_id": 1167300963
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 3.55,
+    "s2": 4.49,
+    "s3": 17.59,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "rtk-ai/rtk",
+   "gain_rank": 167,
+   "index": 35.75,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 16.58,
+    "s2": 20.94,
+    "s3": 49.25,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 160,
+   "repo_id": 1139971460
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 3.34,
+    "s2": 14.67,
+    "s3": 7.15,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "Jakeschincariol/day-trader-skill",
+   "gain_rank": 169,
+   "index": 35.27,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 15.58,
+    "s2": 68.44,
+    "s3": 20.02,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 161,
+   "repo_id": 1427126014
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 0.0,
+    "s2": 4.89,
+    "s3": 20.13,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "guillaumemeyer/watermarks-remover",
+   "gain_rank": 200,
+   "index": 35.14,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 0.0,
+    "s2": 22.81,
+    "s3": 56.37,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 162,
+   "repo_id": 1331135699
+  },
+  {
+   "backfilled": false,
+   "category": "llmops",
+   "contrib": {
+    "s1": 1.06,
+    "s2": 4.08,
+    "s3": 9.36,
+    "s4": 12.99,
+    "s5": 7.09
+   },
+   "full_name": "NVIDIA/SkillSpector",
+   "gain_rank": 186,
+   "index": 34.57,
+   "missing": [],
+   "pct": {
+    "s1": 7.04,
+    "s2": 27.19,
+    "s3": 37.44,
+    "s4": 43.3,
+    "s5": 47.24
+   },
+   "rank": 163,
+   "repo_id": 1187630119
+  },
+  {
+   "backfilled": false,
+   "category": "coding-agent",
+   "contrib": {
+    "s1": 6.35,
+    "s2": 3.62,
+    "s3": 14.42,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "herdrdev/herdr",
+   "gain_rank": 141,
+   "index": 34.51,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 29.65,
+    "s2": 16.88,
+    "s3": 40.37,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 164,
+   "repo_id": 1193909050
+  },
+  {
+   "backfilled": false,
+   "category": "multimodal",
+   "contrib": {
+    "s1": 0.75,
+    "s2": 3.75,
+    "s3": 10.57,
+    "s4": 12.32,
+    "s5": 7.09
+   },
+   "full_name": "hypit-ai/hypit",
+   "gain_rank": 190,
+   "index": 34.48,
+   "missing": [],
+   "pct": {
+    "s1": 5.03,
+    "s2": 25.0,
+    "s3": 42.29,
+    "s4": 41.07,
+    "s5": 47.24
+   },
+   "rank": 165,
+   "repo_id": 1316470719
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 11.2,
+    "s2": 3.01,
+    "s3": 10.14,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "JuliusBrussee/caveman",
+   "gain_rank": 96,
+   "index": 34.47,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 52.26,
+    "s2": 14.06,
+    "s3": 28.39,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 166,
+   "repo_id": 1201173969
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 9.91,
+    "s2": 0.0,
+    "s3": 14.36,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "google-labs-code/stitch-skills",
+   "gain_rank": 108,
+   "index": 34.39,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 46.23,
+    "s2": 0.0,
+    "s3": 40.2,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 167,
+   "repo_id": 1135847870
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 5.92,
+    "s2": 6.29,
+    "s3": 11.49,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "arjun988/blender-skills",
+   "gain_rank": 145,
+   "index": 33.83,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 27.64,
+    "s2": 29.38,
+    "s3": 32.16,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 168,
+   "repo_id": 1289817225
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 4.47,
+    "s2": 5.62,
+    "s3": 13.46,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "EL4CTEO/blender-skills",
+   "gain_rank": 158,
+   "index": 33.68,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 20.85,
+    "s2": 26.25,
+    "s3": 37.69,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 169,
+   "repo_id": 1419708427
+  },
+  {
+   "backfilled": false,
+   "category": "llmops",
+   "contrib": {
+    "s1": 8.18,
+    "s2": 1.21,
+    "s3": 14.12,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "experientiallabs/experiential",
+   "gain_rank": 124,
+   "index": 33.63,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 38.19,
+    "s2": 5.62,
+    "s3": 39.53,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 170,
+   "repo_id": 1279659344
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 3.98,
+    "s2": 14.4,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "Jakeschincariol/youtube-agent-skill",
+   "gain_rank": 163,
+   "index": 33.5,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 18.59,
+    "s2": 67.19,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 171,
+   "repo_id": 1373084533
+  },
+  {
+   "backfilled": false,
+   "category": "coding-agent",
+   "contrib": {
+    "s1": 1.58,
+    "s2": 2.44,
+    "s3": 13.04,
+    "s4": 9.32,
+    "s5": 7.09
+   },
+   "full_name": "EL4CTEO/fast-anything",
+   "gain_rank": 179,
+   "index": 33.47,
+   "missing": [],
+   "pct": {
+    "s1": 10.55,
+    "s2": 16.25,
+    "s3": 52.18,
+    "s4": 31.07,
+    "s5": 47.24
+   },
+   "rank": 172,
+   "repo_id": 1466635339
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 12.88,
+    "s2": 0.0,
+    "s3": 6.36,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "Minglink/dsh-jailbreak-workflow",
+   "gain_rank": 106,
+   "index": 32.12,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 47.24,
+    "s2": null,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 173,
+   "repo_id": 1441494479
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 7.32,
+    "s2": 9.58,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "patch-gg/pixelfx",
+   "gain_rank": 132,
+   "index": 32.02,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 34.17,
+    "s2": 44.69,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 174,
+   "repo_id": 1439372976
+  },
+  {
+   "backfilled": false,
+   "category": "inference",
+   "contrib": {
+    "s1": 12.2,
+    "s2": 0.0,
+    "s3": 6.36,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "Edge0-AI/Edge0",
+   "gain_rank": 111,
+   "index": 31.44,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 44.72,
+    "s2": null,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 175,
+   "repo_id": 1361439328
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 11.92,
+    "s2": 0.0,
+    "s3": 6.36,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "monid-ai/monid",
+   "gain_rank": 113,
+   "index": 31.16,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 43.72,
+    "s2": null,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 176,
+   "repo_id": 1346870728
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 4.95,
+    "s2": 10.98,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "Jakeschincariol/instagram-agent-skill",
+   "gain_rank": 154,
+   "index": 31.05,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 23.12,
+    "s2": 51.25,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 177,
+   "repo_id": 1368447577
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 3.12,
+    "s2": 12.66,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "AgriciDaniel/claude-seo",
+   "gain_rank": 171,
+   "index": 30.9,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 14.57,
+    "s2": 59.06,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 178,
+   "repo_id": 1152014594
+  },
+  {
+   "backfilled": false,
+   "category": "agent-framework",
+   "contrib": {
+    "s1": 7.11,
+    "s2": 8.44,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "google-research/harness2",
+   "gain_rank": 134,
+   "index": 30.66,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 33.17,
+    "s2": 39.38,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 179,
+   "repo_id": 1407951147
+  },
+  {
+   "backfilled": false,
+   "category": "coding-agent",
+   "contrib": {
+    "s1": 5.06,
+    "s2": 2.08,
+    "s3": 13.34,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "RMvdesi/obsidian-prism",
+   "gain_rank": 153,
+   "index": 30.6,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 23.62,
+    "s2": 9.69,
+    "s3": 37.35,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 180,
+   "repo_id": 1460834967
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 4.68,
+    "s2": 10.25,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "Donchitos/Claude-Code-Game-Studios",
+   "gain_rank": 156,
+   "index": 30.05,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 21.86,
+    "s2": 47.81,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 181,
+   "repo_id": 1155965274
+  },
+  {
+   "backfilled": false,
+   "category": "multimodal",
+   "contrib": {
+    "s1": 4.3,
+    "s2": 4.08,
+    "s3": 5.57,
+    "s4": 8.66,
+    "s5": 7.09
+   },
+   "full_name": "ruvnet/RuView",
+   "gain_rank": 143,
+   "index": 29.68,
+   "missing": [],
+   "pct": {
+    "s1": 28.64,
+    "s2": 27.19,
+    "s3": 22.28,
+    "s4": 28.85,
+    "s5": 47.24
+   },
+   "rank": 182,
+   "repo_id": 997737944
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 2.06,
+    "s2": 0.0,
+    "s3": 14.73,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "every-app/open-seo",
+   "gain_rank": 185,
+   "index": 29.67,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 7.54,
+    "s2": null,
+    "s3": 32.41,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 183,
+   "repo_id": 1168753718
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 3.02,
+    "s2": 0.0,
+    "s3": 13.7,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "KKKKhazix/khazix-skills",
+   "gain_rank": 178,
+   "index": 29.6,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 11.06,
+    "s2": null,
+    "s3": 30.15,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 184,
+   "repo_id": 1202599845
+  },
+  {
+   "backfilled": false,
+   "category": "agent-framework",
+   "contrib": {
+    "s1": 3.02,
+    "s2": 6.56,
+    "s3": 5.57,
+    "s4": 7.32,
+    "s5": 7.09
+   },
+   "full_name": "TauricResearch/TradingAgents",
+   "gain_rank": 160,
+   "index": 29.55,
+   "missing": [],
+   "pct": {
+    "s1": 20.1,
+    "s2": 43.75,
+    "s3": 22.28,
+    "s4": 24.41,
+    "s5": 47.24
+   },
+   "rank": 185,
+   "repo_id": 909213664
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 0.14,
+    "s2": 0.0,
+    "s3": 15.87,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "f/prompts.chat",
+   "gain_rank": 199,
+   "index": 28.89,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 0.5,
+    "s2": null,
+    "s3": 34.92,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 186,
+   "repo_id": 574523116
+  },
+  {
+   "backfilled": false,
+   "category": "agent-framework",
+   "contrib": {
+    "s1": 9.18,
+    "s2": 0.0,
+    "s3": 6.36,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "datawhalechina/hello-agents",
+   "gain_rank": 133,
+   "index": 28.42,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 33.67,
+    "s2": null,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 187,
+   "repo_id": 1052050442
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 8.63,
+    "s2": 0.0,
+    "s3": 6.36,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "MengTo/Skills",
+   "gain_rank": 137,
+   "index": 27.87,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 31.66,
+    "s2": null,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 188,
+   "repo_id": 1148744000
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 7.75,
+    "s2": 4.69,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "GoogleChrome/modern-web-guidance",
+   "gain_rank": 128,
+   "index": 27.56,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 36.18,
+    "s2": 21.88,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 189,
+   "repo_id": 1189825116
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 2.69,
+    "s2": 2.68,
+    "s3": 11.49,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "Egonex-AI/Understand-Anything",
+   "gain_rank": 175,
+   "index": 26.98,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 12.56,
+    "s2": 12.5,
+    "s3": 32.16,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 190,
+   "repo_id": 1182081931
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 2.8,
+    "s2": 2.28,
+    "s3": 11.22,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "Yuan1z0825/nature-skills",
+   "gain_rank": 174,
+   "index": 26.42,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 13.07,
+    "s2": 10.62,
+    "s3": 31.41,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 191,
+   "repo_id": 1219596233
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 3.02,
+    "s2": 6.03,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "wheresryan22/anatomy",
+   "gain_rank": 172,
+   "index": 24.16,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 14.07,
+    "s2": 28.12,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 192,
+   "repo_id": 1410124849
+  },
+  {
+   "backfilled": false,
+   "category": "training",
+   "contrib": {
+    "s1": 6.89,
+    "s2": 0.54,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "jingyaogong/minimind",
+   "gain_rank": 136,
+   "index": 22.54,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 32.16,
+    "s2": 2.5,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 193,
+   "repo_id": 834369920
+  },
+  {
+   "backfilled": false,
+   "category": "mcp-tools",
+   "contrib": {
+    "s1": 2.74,
+    "s2": 0.0,
+    "s3": 6.36,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "heardlabs/heard",
+   "gain_rank": 180,
+   "index": 21.98,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 10.05,
+    "s2": null,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 194,
+   "repo_id": 1219748199
+  },
+  {
+   "backfilled": false,
+   "category": "training",
+   "contrib": {
+    "s1": 2.19,
+    "s2": 0.0,
+    "s3": 6.36,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "karpathy/autoresearch",
+   "gain_rank": 184,
+   "index": 21.43,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 8.04,
+    "s2": null,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 195,
+   "repo_id": 1174820787
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 0.22,
+    "s2": 5.22,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "bradautomates/claude-video",
+   "gain_rank": 198,
+   "index": 20.56,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 1.01,
+    "s2": 24.38,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 196,
+   "repo_id": 1219644159
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 1.1,
+    "s2": 0.0,
+    "s3": 6.36,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "latent-spaces/brag",
+   "gain_rank": 192,
+   "index": 20.34,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 4.02,
+    "s2": null,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 197,
+   "repo_id": 1271560627
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 1.83,
+    "s2": 3.28,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "K-Dense-AI/scientific-agent-skills",
+   "gain_rank": 183,
+   "index": 20.23,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 8.54,
+    "s2": 15.31,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 198,
+   "repo_id": 1079456184
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 0.55,
+    "s2": 0.0,
+    "s3": 6.36,
+    "s4": 0.0,
+    "s5": 12.88
+   },
+   "full_name": "kaankiziltug/logo-design-skill",
+   "gain_rank": 196,
+   "index": 19.79,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 2.01,
+    "s2": null,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 199,
+   "repo_id": 1388867993
+  },
+  {
+   "backfilled": false,
+   "category": "agent-skills",
+   "contrib": {
+    "s1": 0.54,
+    "s2": 0.13,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "full_name": "mjmirza/app-store-compliance",
+   "gain_rank": 195,
+   "index": 15.79,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 2.51,
+    "s2": 0.62,
+    "s3": 13.99,
+    "s4": null,
+    "s5": 47.24
+   },
+   "rank": 200,
+   "repo_id": 1261204838
+  }
+ ],
+ "top": [
+  1410961834,
+  1183888342,
+  1153130349,
+  1024554267,
+  1407972121,
+  1449548089,
+  1481116531,
+  1086419061,
+  1209966933,
+  1177402105
+ ],
+ "week": "2026-12-05",
+ "weights": {
+  "s1": 15,
+  "s2": 15,
+  "s3": 25,
+  "s4": 30,
+  "s5": 15
+ },
+ "weights_version": 1
+}

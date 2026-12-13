@@ -197,35 +197,48 @@
    "index": 53.56,
    "rank": 80,
    "week": "2026-11-28"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 5.6,
+    "s2": 14.93,
+    "s3": 23.69,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "index": 54.34,
+   "rank": 73,
+   "week": "2026-12-05"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 22.2개",
+   "big": "스타 100개당 포크 21.2개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 165개 중 13위 — 직접 고쳐 쓰려는 수요가 큰 편입니다.",
+   "text": "포크 증가가 있는 후보 161개 중 12위 — 직접 고쳐 쓰려는 수요가 큰 편입니다.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 10명",
+   "big": "PR 작성자 12명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 28명, 12주 첫 주 3명.",
+   "text": "4주 전 16명, 12주 첫 주 18명 — 기여하는 사람이 줄었습니다.",
    "title": "기여 폭"
   },
   {
-   "big": "12주 HN 1건 · 4점",
+   "big": "12주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "92위 → 80위",
+   "big": "80위 → 73위",
    "id": "I7",
    "signal": "index",
-   "text": "12주 최고 3위(09-13 주), 최저 92위(11-21 주).",
+   "text": "12주 최고 21위(09-20 주), 최저 92위(11-21 주).",
    "title": "순위 이동"
   }
  ],
@@ -235,33 +248,33 @@
   "backfilled": false,
   "category": "AI 앱·서비스",
   "contrib": {
-   "s1": 5.49,
-   "s2": 13.33,
-   "s3": 24.62,
+   "s1": 5.6,
+   "s2": 14.93,
+   "s3": 23.69,
    "s4": 0.0,
    "s5": 10.12
   },
   "full_name": "bilawalsidhu/gods-eye-view",
-  "index": 53.56,
+  "index": 54.34,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 25.63,
-   "s2": 62.2,
-   "s3": 68.93,
+   "s1": 26.13,
+   "s2": 69.69,
+   "s3": 66.33,
    "s4": null,
    "s5": 47.24
   },
-  "prev_rank": 92,
-  "rank": 80,
+  "prev_rank": 80,
+  "rank": 73,
   "raw": {
-   "s1_stars_gain": 987,
-   "s2_fork_delta": 219,
-   "s2_forks": 13582,
-   "s3_closed_issues": 12,
-   "s3_merged_prs": 134,
-   "s3_pr_authors": 10,
+   "s1_stars_gain": 972,
+   "s2_fork_delta": 206,
+   "s2_forks": 13788,
+   "s3_closed_issues": 3,
+   "s3_merged_prs": 118,
+   "s3_pr_authors": 12,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -271,14 +284,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1277471539,
-  "star_rank": 149,
+  "star_rank": 148,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-28"
+  "week": "2026-12-05"
  },
  "mentions": {
   "week": {
@@ -290,8 +303,8 @@
   "window": {
    "gn_points": 0,
    "gn_topics": 0,
-   "hn_points": 4,
-   "hn_stories": 1,
+   "hn_points": 0,
+   "hn_stories": 0,
    "weeks": 12
   }
  },
@@ -312,40 +325,40 @@
  ],
  "trend": [
   {
-   "avg": "62위",
+   "avg": "71위",
    "key": "종합 순위",
-   "now": "80위",
-   "prev": "92위"
+   "now": "73위",
+   "prev": "80위"
   },
   {
-   "avg": "58.2",
+   "avg": "56.1",
    "key": "지수",
-   "now": "53.6",
-   "prev": "51.6"
+   "now": "54.3",
+   "prev": "53.6"
   },
   {
-   "avg": "1,455",
+   "avg": "1,291",
    "key": "스타 증가",
-   "now": "987",
-   "prev": "1,132"
+   "now": "972",
+   "prev": "987"
   },
   {
-   "avg": "94",
+   "avg": "108",
    "key": "머지 PR",
-   "now": "134",
-   "prev": "70"
+   "now": "118",
+   "prev": "134"
   },
   {
-   "avg": "17",
+   "avg": "13",
    "key": "PR 작성자",
-   "now": "10",
+   "now": "12",
    "prev": "10"
   },
   {
-   "avg": "8",
+   "avg": "7",
    "key": "닫힌 이슈",
-   "now": "12",
-   "prev": "0"
+   "now": "3",
+   "prev": "12"
   },
   {
    "avg": "0",
@@ -354,16 +367,16 @@
    "prev": "0"
   },
   {
-   "avg": "13,018",
+   "avg": "13,232",
    "key": "포크 (누적)",
-   "now": "13,582",
-   "prev": "13,363"
+   "now": "13,788",
+   "prev": "13,582"
   },
   {
-   "avg": "242",
+   "avg": "235",
    "key": "포크 증가",
-   "now": "219",
-   "prev": "259"
+   "now": "206",
+   "prev": "219"
   }
  ]
 }

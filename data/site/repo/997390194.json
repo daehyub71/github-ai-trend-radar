@@ -1,0 +1,194 @@
+{
+ "category": "에이전트 프레임워크",
+ "description": "Autonomous Hacking Agent for Red Team",
+ "full_name": "BitterSecurity/Decepticon",
+ "history": [
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 15.7,
+    "s2": 0.0,
+    "s3": 17.93,
+    "s4": 9.4,
+    "s5": 8.34
+   },
+   "index": 51.36,
+   "rank": 88,
+   "week": "2026-12-05"
+  }
+ ],
+ "insights": [
+  {
+   "big": "스타 1개당 다운로드 0회",
+   "id": "I1",
+   "signal": "s4",
+   "text": "패키지가 있는 후보 46개 중 43위 — 다운로드에 비해 관심이 큰 저장소입니다.",
+   "title": "사용 대비 관심"
+  },
+  {
+   "big": "누적 포크 2,013",
+   "id": "I3",
+   "signal": "s2",
+   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "title": "포크 비율"
+  },
+  {
+   "big": "PR 작성자 3명",
+   "id": "I4",
+   "signal": "s3",
+   "text": "",
+   "title": "기여 폭"
+  },
+  {
+   "big": "1주 언급 0건",
+   "id": "I5",
+   "signal": "s5",
+   "text": "언급 점수 합이 10 미만 — 커뮤니티 화제보다 사용으로 오른 저장소입니다.",
+   "title": "언급"
+  },
+  {
+   "big": "88위 (처음)",
+   "id": "I7",
+   "signal": "index",
+   "text": "",
+   "title": "순위 이동"
+  }
+ ],
+ "insights_version": 1,
+ "language": "Python",
+ "latest": {
+  "backfilled": false,
+  "category": "에이전트 프레임워크",
+  "contrib": {
+   "s1": 15.7,
+   "s2": 0.0,
+   "s3": 17.93,
+   "s4": 9.4,
+   "s5": 8.34
+  },
+  "full_name": "BitterSecurity/Decepticon",
+  "index": 51.36,
+  "missing": [
+   "s2"
+  ],
+  "pct": {
+   "s1": 88.94,
+   "s2": null,
+   "s3": 60.97,
+   "s4": 26.63,
+   "s5": 47.24
+  },
+  "prev_rank": null,
+  "rank": 88,
+  "raw": {
+   "s1_stars_gain": 3791,
+   "s2_fork_delta": null,
+   "s2_forks": 2013,
+   "s3_closed_issues": 15,
+   "s3_merged_prs": 60,
+   "s3_pr_authors": 3,
+   "s4_dependents": 0,
+   "s4_downloads": 215,
+   "s4_packages": "pypi:decepticon",
+   "s5_gn_points": 0,
+   "s5_gn_topics": 0,
+   "s5_hn_points": 0,
+   "s5_hn_stories": 0
+  },
+  "repo_id": 997390194,
+  "star_rank": 23,
+  "status": {
+   "s2_status": "ok",
+   "s3_status": "ok",
+   "s4_status": "ok",
+   "s5_status": "ok"
+  },
+  "week": "2026-12-05"
+ },
+ "mentions": {
+  "week": {
+   "gn_points": 0,
+   "gn_topics": 0,
+   "hn_points": 0,
+   "hn_stories": 0
+  },
+  "window": {
+   "gn_points": 0,
+   "gn_topics": 0,
+   "hn_points": 0,
+   "hn_stories": 0,
+   "weeks": 1
+  }
+ },
+ "repo_id": 997390194,
+ "topics": [
+  "agent",
+  "ai",
+  "ai-penetration-testing",
+  "autonomous-exploit-testing",
+  "cybersecurity",
+  "generative-ai",
+  "hacking",
+  "langchain",
+  "langgraph",
+  "llm",
+  "pentest",
+  "pentesting"
+ ],
+ "trend": [
+  {
+   "avg": "—",
+   "key": "종합 순위",
+   "now": "88위",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "지수",
+   "now": "51.4",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "스타 증가",
+   "now": "3,791",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "주간 다운로드",
+   "now": "215",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "머지 PR",
+   "now": "60",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "PR 작성자",
+   "now": "3",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "닫힌 이슈",
+   "now": "15",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "HN·GeekNews 글",
+   "now": "0",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "포크 (누적)",
+   "now": "2,013",
+   "prev": "—"
+  }
+ ]
+}

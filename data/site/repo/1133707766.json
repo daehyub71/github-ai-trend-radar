@@ -171,21 +171,34 @@
    "index": 63.5,
    "rank": 39,
    "week": "2026-11-28"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 6.68,
+    "s2": 7.77,
+    "s3": 31.23,
+    "s4": 0.0,
+    "s5": 20.89
+   },
+   "index": 66.56,
+   "rank": 28,
+   "week": "2026-12-05"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 12.2개",
+   "big": "스타 100개당 포크 10.0개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 165개 중 63위.",
+   "text": "포크 증가가 있는 후보 161개 중 84위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 22명",
+   "big": "PR 작성자 36명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 41명, 12주 첫 주 24명 — 기여하는 사람이 줄었습니다.",
+   "text": "4주 전 36명, 12주 첫 주 27명.",
    "title": "기여 폭"
   },
   {
@@ -196,10 +209,10 @@
    "title": "언급"
   },
   {
-   "big": "49위 → 39위",
+   "big": "39위 → 28위",
    "id": "I7",
    "signal": "index",
-   "text": "12주 최고 39위(이번 주), 최저 76위(11-14 주).",
+   "text": "12주 최고 28위(이번 주), 최저 76위(11-14 주).",
    "title": "순위 이동"
   }
  ],
@@ -209,63 +222,63 @@
   "backfilled": false,
   "category": "코딩 에이전트·IDE",
   "contrib": {
-   "s1": 6.35,
-   "s2": 8.1,
-   "s3": 28.51,
+   "s1": 6.68,
+   "s2": 7.77,
+   "s3": 31.23,
    "s4": 0.0,
-   "s5": 20.54
+   "s5": 20.89
   },
   "full_name": "multica-ai/multica",
-  "index": 63.5,
+  "index": 66.56,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 29.65,
-   "s2": 37.8,
-   "s3": 79.82,
+   "s1": 31.16,
+   "s2": 36.25,
+   "s3": 87.44,
    "s4": null,
-   "s5": 95.85
+   "s5": 97.49
   },
-  "prev_rank": 49,
-  "rank": 39,
+  "prev_rank": 39,
+  "rank": 28,
   "raw": {
-   "s1_stars_gain": 1041,
-   "s2_fork_delta": 127,
-   "s2_forks": 7799,
-   "s3_closed_issues": 33,
-   "s3_merged_prs": 124,
-   "s3_pr_authors": 22,
+   "s1_stars_gain": 1055,
+   "s2_fork_delta": 106,
+   "s2_forks": 7905,
+   "s3_closed_issues": 85,
+   "s3_merged_prs": 202,
+   "s3_pr_authors": 36,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
    "s5_gn_points": 0,
    "s5_gn_topics": 0,
-   "s5_hn_points": 1,
+   "s5_hn_points": 4,
    "s5_hn_stories": 1
   },
   "repo_id": 1133707766,
-  "star_rank": 141,
+  "star_rank": 138,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-28"
+  "week": "2026-12-05"
  },
  "mentions": {
   "week": {
    "gn_points": 0,
    "gn_topics": 0,
-   "hn_points": 1,
+   "hn_points": 4,
    "hn_stories": 1
   },
   "window": {
    "gn_points": 0,
    "gn_topics": 0,
-   "hn_points": 1,
-   "hn_stories": 1,
+   "hn_points": 5,
+   "hn_stories": 2,
    "weeks": 12
   }
  },
@@ -273,58 +286,58 @@
  "topics": [],
  "trend": [
   {
-   "avg": "64위",
+   "avg": "55위",
    "key": "종합 순위",
-   "now": "39위",
-   "prev": "49위"
+   "now": "28위",
+   "prev": "39위"
   },
   {
-   "avg": "57.6",
+   "avg": "59.8",
    "key": "지수",
-   "now": "63.5",
-   "prev": "61.7"
+   "now": "66.6",
+   "prev": "63.5"
   },
   {
-   "avg": "1,007",
+   "avg": "1,058",
    "key": "스타 증가",
-   "now": "1,041",
-   "prev": "1,291"
+   "now": "1,055",
+   "prev": "1,041"
   },
   {
-   "avg": "282",
+   "avg": "272",
    "key": "머지 PR",
-   "now": "124",
-   "prev": "358"
+   "now": "202",
+   "prev": "124"
   },
   {
-   "avg": "34",
+   "avg": "29",
    "key": "PR 작성자",
-   "now": "22",
-   "prev": "24"
+   "now": "36",
+   "prev": "22"
   },
   {
-   "avg": "86",
+   "avg": "80",
    "key": "닫힌 이슈",
-   "now": "33",
-   "prev": "68"
+   "now": "85",
+   "prev": "33"
   },
   {
    "avg": "0",
    "key": "HN·GeekNews 글",
    "now": "1",
-   "prev": "0"
+   "prev": "1"
   },
   {
-   "avg": "7,501",
+   "avg": "7,604",
    "key": "포크 (누적)",
-   "now": "7,799",
-   "prev": "7,672"
+   "now": "7,905",
+   "prev": "7,799"
   },
   {
-   "avg": "122",
+   "avg": "123",
    "key": "포크 증가",
-   "now": "127",
-   "prev": "154"
+   "now": "106",
+   "prev": "127"
   }
  ]
 }

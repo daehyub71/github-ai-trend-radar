@@ -119,35 +119,48 @@
    "index": 62.12,
    "rank": 41,
    "week": "2026-11-28"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 9.69,
+    "s2": 7.1,
+    "s3": 33.56,
+    "s4": 0.0,
+    "s5": 20.78
+   },
+   "index": 71.13,
+   "rank": 17,
+   "week": "2026-12-05"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 12.0개",
+   "big": "스타 100개당 포크 7.5개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 165개 중 66위.",
+   "text": "포크 증가가 있는 후보 161개 중 105위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 56명",
+   "big": "PR 작성자 38명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 84명, 9주 첫 주 173명 — 기여하는 사람이 줄었습니다.",
+   "text": "4주 전 88명, 10주 첫 주 173명 — 기여하는 사람이 줄었습니다.",
    "title": "기여 폭"
   },
   {
-   "big": "이번 주 언급 0건",
+   "big": "언급 점수의 100.0%가 글 하나",
    "id": "I5",
    "signal": "s5",
-   "text": "9주 동안 글 3건 · 156점 — 이번 주는 조용했습니다.",
+   "text": "글 하나가 이번 주 언급 신호를 만들었습니다.",
    "title": "언급"
   },
   {
-   "big": "46위 → 41위",
+   "big": "41위 → 17위",
    "id": "I7",
    "signal": "index",
-   "text": "9주 최고 1위(10-04 주), 최저 46위(11-21 주).",
+   "text": "10주 최고 1위(10-04 주), 최저 46위(11-21 주).",
    "title": "순위 이동"
   }
  ],
@@ -157,64 +170,64 @@
   "backfilled": false,
   "category": "MCP 서버·도구",
   "contrib": {
-   "s1": 8.72,
-   "s2": 8.75,
-   "s3": 34.52,
+   "s1": 9.69,
+   "s2": 7.1,
+   "s3": 33.56,
    "s4": 0.0,
-   "s5": 10.12
+   "s5": 20.78
   },
   "full_name": "storytold/photocraft",
-  "index": 62.12,
+  "index": 71.13,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 40.7,
-   "s2": 40.85,
-   "s3": 96.65,
+   "s1": 45.23,
+   "s2": 33.12,
+   "s3": 93.97,
    "s4": null,
-   "s5": 47.24
+   "s5": 96.98
   },
-  "prev_rank": 46,
-  "rank": 41,
+  "prev_rank": 41,
+  "rank": 17,
   "raw": {
-   "s1_stars_gain": 1242,
-   "s2_fork_delta": 149,
-   "s2_forks": 14558,
-   "s3_closed_issues": 766,
-   "s3_merged_prs": 931,
-   "s3_pr_authors": 56,
+   "s1_stars_gain": 1313,
+   "s2_fork_delta": 99,
+   "s2_forks": 14657,
+   "s3_closed_issues": 637,
+   "s3_merged_prs": 719,
+   "s3_pr_authors": 38,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
    "s5_gn_points": 0,
    "s5_gn_topics": 0,
-   "s5_hn_points": 0,
-   "s5_hn_stories": 0
+   "s5_hn_points": 3,
+   "s5_hn_stories": 1
   },
   "repo_id": 1398080271,
-  "star_rank": 119,
+  "star_rank": 110,
   "status": {
    "s2_status": "ok",
    "s3_status": "partial",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-28"
+  "week": "2026-12-05"
  },
  "mentions": {
   "week": {
    "gn_points": 0,
    "gn_topics": 0,
-   "hn_points": 0,
-   "hn_stories": 0
+   "hn_points": 3,
+   "hn_stories": 1
   },
   "window": {
    "gn_points": 9,
    "gn_topics": 1,
-   "hn_points": 147,
-   "hn_stories": 2,
-   "weeks": 9
+   "hn_points": 150,
+   "hn_stories": 3,
+   "weeks": 10
   }
  },
  "repo_id": 1398080271,
@@ -229,58 +242,58 @@
  ],
  "trend": [
   {
-   "avg": "26위",
+   "avg": "34위",
    "key": "종합 순위",
-   "now": "41위",
-   "prev": "46위"
+   "now": "17위",
+   "prev": "41위"
   },
   {
-   "avg": "69.6",
+   "avg": "66.0",
    "key": "지수",
-   "now": "62.1",
-   "prev": "62.6"
+   "now": "71.1",
+   "prev": "62.1"
   },
   {
-   "avg": "1,755",
+   "avg": "1,478",
    "key": "스타 증가",
-   "now": "1,242",
-   "prev": "1,222"
+   "now": "1,313",
+   "prev": "1,242"
   },
   {
-   "avg": "417",
+   "avg": "557",
    "key": "머지 PR",
-   "now": "931",
-   "prev": "395"
+   "now": "719",
+   "prev": "931"
   },
   {
-   "avg": "62",
+   "avg": "56",
    "key": "PR 작성자",
-   "now": "56",
-   "prev": "33"
+   "now": "38",
+   "prev": "56"
   },
   {
-   "avg": "510",
+   "avg": "552",
    "key": "닫힌 이슈",
-   "now": "766",
-   "prev": "466"
+   "now": "637",
+   "prev": "766"
   },
   {
    "avg": "0",
    "key": "HN·GeekNews 글",
-   "now": "0",
+   "now": "1",
    "prev": "0"
   },
   {
-   "avg": "14,174",
+   "avg": "14,322",
    "key": "포크 (누적)",
-   "now": "14,558",
-   "prev": "14,409"
+   "now": "14,657",
+   "prev": "14,558"
   },
   {
-   "avg": "164",
+   "avg": "159",
    "key": "포크 증가",
-   "now": "149",
-   "prev": "170"
+   "now": "99",
+   "prev": "149"
   }
  ]
 }

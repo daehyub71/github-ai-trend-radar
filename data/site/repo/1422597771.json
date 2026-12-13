@@ -93,35 +93,48 @@
    "index": 63.26,
    "rank": 40,
    "week": "2026-11-28"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 15.29,
+    "s2": 12.99,
+    "s3": 26.59,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "index": 65.0,
+   "rank": 31,
+   "week": "2026-12-05"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 9.9개",
+   "big": "스타 100개당 포크 8.2개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 165개 중 90위.",
+   "text": "포크 증가가 있는 후보 161개 중 100위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 12명",
+   "big": "PR 작성자 22명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 9명, 7주 첫 주 0명 — 기여하는 사람이 늘고 있습니다.",
+   "text": "4주 전 13명, 8주 첫 주 0명 — 기여하는 사람이 늘고 있습니다.",
    "title": "기여 폭"
   },
   {
    "big": "이번 주 언급 0건",
    "id": "I5",
    "signal": "s5",
-   "text": "7주 동안 글 2건 · 16점 — 이번 주는 조용했습니다.",
+   "text": "8주 동안 글 2건 · 16점 — 이번 주는 조용했습니다.",
    "title": "언급"
   },
   {
-   "big": "55위 → 40위",
+   "big": "40위 → 31위",
    "id": "I7",
    "signal": "index",
-   "text": "7주 최고 7위(10-25 주), 최저 170위(10-18 주).",
+   "text": "8주 최고 7위(10-25 주), 최저 170위(10-18 주).",
    "title": "순위 이동"
   }
  ],
@@ -131,33 +144,33 @@
   "backfilled": false,
   "category": "AI 앱·서비스",
   "contrib": {
-   "s1": 15.83,
-   "s2": 13.59,
-   "s3": 23.72,
+   "s1": 15.29,
+   "s2": 12.99,
+   "s3": 26.59,
    "s4": 0.0,
    "s5": 10.12
   },
   "full_name": "amosblomqvist/learnharness",
-  "index": 63.26,
+  "index": 65.0,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 73.87,
-   "s2": 63.41,
-   "s3": 66.42,
+   "s1": 71.36,
+   "s2": 60.62,
+   "s3": 74.46,
    "s4": null,
    "s5": 47.24
   },
-  "prev_rank": 55,
-  "rank": 40,
+  "prev_rank": 40,
+  "rank": 31,
   "raw": {
-   "s1_stars_gain": 2392,
-   "s2_fork_delta": 238,
-   "s2_forks": 1900,
-   "s3_closed_issues": 12,
-   "s3_merged_prs": 39,
-   "s3_pr_authors": 12,
+   "s1_stars_gain": 2155,
+   "s2_fork_delta": 176,
+   "s2_forks": 2076,
+   "s3_closed_issues": 20,
+   "s3_merged_prs": 55,
+   "s3_pr_authors": 22,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -167,14 +180,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1422597771,
-  "star_rank": 53,
+  "star_rank": 58,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-28"
+  "week": "2026-12-05"
  },
  "mentions": {
   "week": {
@@ -188,47 +201,47 @@
    "gn_topics": 0,
    "hn_points": 16,
    "hn_stories": 2,
-   "weeks": 7
+   "weeks": 8
   }
  },
  "repo_id": 1422597771,
  "topics": [],
  "trend": [
   {
-   "avg": "70위",
+   "avg": "60위",
    "key": "종합 순위",
-   "now": "40위",
-   "prev": "55위"
+   "now": "31위",
+   "prev": "40위"
   },
   {
-   "avg": "57.4",
+   "avg": "59.8",
    "key": "지수",
-   "now": "63.3",
-   "prev": "60.3"
+   "now": "65.0",
+   "prev": "63.3"
   },
   {
-   "avg": "2,180",
+   "avg": "2,352",
    "key": "스타 증가",
-   "now": "2,392",
-   "prev": "2,301"
+   "now": "2,155",
+   "prev": "2,392"
   },
   {
-   "avg": "11",
+   "avg": "18",
    "key": "머지 PR",
-   "now": "39",
-   "prev": "14"
-  },
-  {
-   "avg": "7",
-   "key": "PR 작성자",
-   "now": "12",
-   "prev": "7"
+   "now": "55",
+   "prev": "39"
   },
   {
    "avg": "8",
+   "key": "PR 작성자",
+   "now": "22",
+   "prev": "12"
+  },
+  {
+   "avg": "9",
    "key": "닫힌 이슈",
-   "now": "12",
-   "prev": "10"
+   "now": "20",
+   "prev": "12"
   },
   {
    "avg": "0",
@@ -237,16 +250,16 @@
    "prev": "0"
   },
   {
-   "avg": "1,397",
+   "avg": "1,570",
    "key": "포크 (누적)",
-   "now": "1,900",
-   "prev": "1,662"
+   "now": "2,076",
+   "prev": "1,900"
   },
   {
-   "avg": "188",
+   "avg": "205",
    "key": "포크 증가",
-   "now": "238",
-   "prev": "228"
+   "now": "176",
+   "prev": "238"
   }
  ]
 }

@@ -54,35 +54,48 @@
    "index": 34.42,
    "rank": 165,
    "week": "2026-11-28"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 7.75,
+    "s2": 4.69,
+    "s3": 5.0,
+    "s4": 0.0,
+    "s5": 10.12
+   },
+   "index": 27.56,
+   "rank": 189,
+   "week": "2026-12-05"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 5.0개",
+   "big": "스타 100개당 포크 5.9개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 165개 중 147위.",
+   "text": "포크 증가가 있는 후보 161개 중 124위.",
    "title": "포크 비율"
   },
   {
    "big": "PR 작성자 0명",
    "id": "I4",
    "signal": "s3",
-   "text": "",
+   "text": "4주 전 0명.",
    "title": "기여 폭"
   },
   {
    "big": "이번 주 언급 0건",
    "id": "I5",
    "signal": "s5",
-   "text": "4주 동안 글 2건 · 449점 — 이번 주는 조용했습니다.",
+   "text": "5주 동안 글 2건 · 449점 — 이번 주는 조용했습니다.",
    "title": "언급"
   },
   {
-   "big": "135위 → 165위",
+   "big": "165위 → 189위",
    "id": "I7",
    "signal": "index",
-   "text": "4주 최고 50위(11-08 주), 최저 165위(이번 주).",
+   "text": "5주 최고 50위(11-08 주), 최저 189위(이번 주).",
    "title": "순위 이동"
   }
  ],
@@ -92,30 +105,30 @@
   "backfilled": false,
   "category": "에이전트 스킬·프롬프트",
   "contrib": {
-   "s1": 14.11,
-   "s2": 5.62,
-   "s3": 4.58,
+   "s1": 7.75,
+   "s2": 4.69,
+   "s3": 5.0,
    "s4": 0.0,
    "s5": 10.12
   },
   "full_name": "GoogleChrome/modern-web-guidance",
-  "index": 34.42,
+  "index": 27.56,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 65.83,
-   "s2": 26.22,
-   "s3": 12.81,
+   "s1": 36.18,
+   "s2": 21.88,
+   "s3": 13.99,
    "s4": null,
    "s5": 47.24
   },
-  "prev_rank": 135,
-  "rank": 165,
+  "prev_rank": 165,
+  "rank": 189,
   "raw": {
-   "s1_stars_gain": 2044,
-   "s2_fork_delta": 102,
-   "s2_forks": 1286,
+   "s1_stars_gain": 1133,
+   "s2_fork_delta": 67,
+   "s2_forks": 1353,
    "s3_closed_issues": 0,
    "s3_merged_prs": 0,
    "s3_pr_authors": 0,
@@ -128,14 +141,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1189825116,
-  "star_rank": 69,
+  "star_rank": 128,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-28"
+  "week": "2026-12-05"
  },
  "mentions": {
   "week": {
@@ -149,29 +162,29 @@
    "gn_topics": 1,
    "hn_points": 447,
    "hn_stories": 1,
-   "weeks": 4
+   "weeks": 5
   }
  },
  "repo_id": 1189825116,
  "topics": [],
  "trend": [
   {
-   "avg": "88위",
+   "avg": "108위",
    "key": "종합 순위",
-   "now": "165위",
-   "prev": "135위"
+   "now": "189위",
+   "prev": "165위"
   },
   {
-   "avg": "52.2",
+   "avg": "47.8",
    "key": "지수",
-   "now": "34.4",
-   "prev": "42.6"
+   "now": "27.6",
+   "prev": "34.4"
   },
   {
-   "avg": "9,569",
+   "avg": "7,688",
    "key": "스타 증가",
-   "now": "2,044",
-   "prev": "3,100"
+   "now": "1,133",
+   "prev": "2,044"
   },
   {
    "avg": "0",
@@ -192,22 +205,22 @@
    "prev": "0"
   },
   {
-   "avg": "1",
+   "avg": "0",
    "key": "HN·GeekNews 글",
    "now": "0",
    "prev": "0"
   },
   {
-   "avg": "974",
+   "avg": "1,052",
    "key": "포크 (누적)",
-   "now": "1,286",
-   "prev": "1,184"
+   "now": "1,353",
+   "prev": "1,286"
   },
   {
-   "avg": "240",
+   "avg": "194",
    "key": "포크 증가",
-   "now": "102",
-   "prev": "151"
+   "now": "67",
+   "prev": "102"
   }
  ]
 }
