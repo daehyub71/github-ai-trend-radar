@@ -1,0 +1,54 @@
+{
+ "calls": {
+  "ecosystems": 52,
+  "geeknews": 24,
+  "gh_rest": 344,
+  "gh_search": 660,
+  "hn": 200,
+  "npm": 33,
+  "npm_registry": 98,
+  "pypi": 49,
+  "pypistats": 19
+ },
+ "candidates": 200,
+ "finished_at": "2026-12-20T15:17:40+00:00",
+ "geeknews": "ok",
+ "notes": [
+  "stablyai/orca S3: is:pr is:merged merged 2026-12-12 주 3,357건 — Search 상한 1,000건까지만 셌다; is:issue is:closed closed 2026-12-12 주 2,281건 — Search 상한 1,000건까지만 셌다",
+  "pingdotgg/t3code S3: is:pr is:merged merged 2026-12-12 주 2,641건 — Search 상한 1,000건까지만 셌다",
+  "morluto/rea S3: is:pr is:merged merged 2026-12-12 주 1,769건 — Search 상한 1,000건까지만 셌다",
+  "NousResearch/hermes-agent S3: is:pr is:merged merged 2026-12-12 주 1,007건 — Search 상한 1,000건까지만 셌다",
+  "anomalyco/opencode S3: is:pr is:merged merged 2026-12-12 주 1,286건 — Search 상한 1,000건까지만 셌다; is:issue is:closed closed 2026-12-12 주 1,144건 — Search 상한 1,000건까지만 셌다",
+  "anomalyco/rune S3: is:pr is:merged merged 2026-12-12 주 2,328건 — Search 상한 1,000건까지만 셌다; is:issue is:closed closed 2026-12-12 주 1,003건 — Search 상한 1,000건까지만 셌다",
+  "tangency-labs/solidcraft S3: is:pr is:merged merged 2026-12-12 주 1,533건 — Search 상한 1,000건까지만 셌다; is:issue is:closed closed 2026-12-12 주 1,556건 — Search 상한 1,000건까지만 셌다",
+  "storytold/photocraft S3: is:pr is:merged merged 2026-12-12 주 1,867건 — Search 상한 1,000건까지만 셌다; is:issue is:closed closed 2026-12-12 주 1,295건 — Search 상한 1,000건까지만 셌다",
+  "openclaw/openclaw S3: is:pr is:merged merged 2026-12-12 주 6,116건 — Search 상한 1,000건까지만 셌다; is:issue is:closed closed 2026-12-12 주 1,672건 — Search 상한 1,000건까지만 셌다",
+  "anthropics/claude-code S3: is:issue is:closed closed 2026-12-12 주 2,434건 — Search 상한 1,000건까지만 셌다"
+ ],
+ "sources": {
+  "s2": {
+   "failed": 0,
+   "ok": 200,
+   "partial": 0
+  },
+  "s3": {
+   "failed": 0,
+   "ok": 190,
+   "partial": 10
+  },
+  "s4": {
+   "failed": 0,
+   "none": 153,
+   "ok": 47,
+   "partial": 0
+  },
+  "s5": {
+   "failed": 0,
+   "ok": 200,
+   "partial": 0
+  }
+ },
+ "started_at": "2026-12-20T14:39:08+00:00",
+ "status": "partial",
+ "week": "2026-12-12"
+}

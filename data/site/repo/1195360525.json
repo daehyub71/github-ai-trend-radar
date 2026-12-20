@@ -236,21 +236,34 @@
    "index": 55.22,
    "rank": 68,
    "week": "2026-12-05"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 16.69,
+    "s2": 18.52,
+    "s3": 21.24,
+    "s4": 0.0,
+    "s5": 9.91
+   },
+   "index": 66.35,
+   "rank": 31,
+   "week": "2026-12-12"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 13.9개",
+   "big": "스타 100개당 포크 14.0개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 161개 중 43위.",
+   "text": "포크 증가가 있는 후보 163개 중 47위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 6명",
+   "big": "PR 작성자 10명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 55명, 12주 첫 주 1명.",
+   "text": "4주 전 0명, 12주 첫 주 1명 — 기여하는 사람이 늘고 있습니다.",
    "title": "기여 폭"
   },
   {
@@ -261,7 +274,7 @@
    "title": "언급"
   },
   {
-   "big": "107위 → 68위",
+   "big": "68위 → 31위",
    "id": "I7",
    "signal": "index",
    "text": "12주 최고 25위(11-08 주), 최저 121위(11-21 주).",
@@ -274,33 +287,33 @@
   "backfilled": false,
   "category": "멀티모달(이미지·음성·영상)",
   "contrib": {
-   "s1": 12.06,
-   "s2": 15.54,
-   "s3": 17.5,
+   "s1": 16.69,
+   "s2": 18.52,
+   "s3": 21.24,
    "s4": 0.0,
-   "s5": 10.12
+   "s5": 9.91
   },
   "full_name": "OpenMontageInc/OpenMontage",
-  "index": 55.22,
+  "index": 66.35,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 56.28,
-   "s2": 72.5,
-   "s3": 48.99,
+   "s1": 77.89,
+   "s2": 86.42,
+   "s3": 59.46,
    "s4": null,
-   "s5": 47.24
+   "s5": 46.23
   },
-  "prev_rank": 107,
-  "rank": 68,
+  "prev_rank": 68,
+  "rank": 31,
   "raw": {
-   "s1_stars_gain": 1562,
-   "s2_fork_delta": 217,
-   "s2_forks": 11961,
-   "s3_closed_issues": 3,
-   "s3_merged_prs": 6,
-   "s3_pr_authors": 6,
+   "s1_stars_gain": 2580,
+   "s2_fork_delta": 361,
+   "s2_forks": 12322,
+   "s3_closed_issues": 5,
+   "s3_merged_prs": 19,
+   "s3_pr_authors": 10,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -310,14 +323,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1195360525,
-  "star_rank": 88,
+  "star_rank": 45,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-12-05"
+  "week": "2026-12-12"
  },
  "mentions": {
   "week": {
@@ -358,40 +371,40 @@
  ],
  "trend": [
   {
-   "avg": "88위",
+   "avg": "99위",
    "key": "종합 순위",
-   "now": "68위",
-   "prev": "107위"
+   "now": "31위",
+   "prev": "68위"
   },
   {
-   "avg": "52.9",
+   "avg": "49.7",
    "key": "지수",
-   "now": "55.2",
-   "prev": "48.5"
+   "now": "66.3",
+   "prev": "55.2"
   },
   {
-   "avg": "1,936",
+   "avg": "1,764",
    "key": "스타 증가",
-   "now": "1,562",
-   "prev": "1,762"
+   "now": "2,580",
+   "prev": "1,562"
   },
   {
-   "avg": "24",
+   "avg": "2",
    "key": "머지 PR",
-   "now": "6",
-   "prev": "1"
+   "now": "19",
+   "prev": "6"
   },
   {
-   "avg": "14",
+   "avg": "2",
    "key": "PR 작성자",
-   "now": "6",
-   "prev": "1"
+   "now": "10",
+   "prev": "6"
   },
   {
-   "avg": "12",
+   "avg": "4",
    "key": "닫힌 이슈",
-   "now": "3",
-   "prev": "1"
+   "now": "5",
+   "prev": "3"
   },
   {
    "avg": "0",
@@ -400,16 +413,16 @@
    "prev": "0"
   },
   {
-   "avg": "11,335",
+   "avg": "11,594",
    "key": "포크 (누적)",
-   "now": "11,961",
-   "prev": "11,744"
+   "now": "12,322",
+   "prev": "11,961"
   },
   {
-   "avg": "273",
+   "avg": "259",
    "key": "포크 증가",
-   "now": "217",
-   "prev": "270"
+   "now": "361",
+   "prev": "217"
   }
  ]
 }

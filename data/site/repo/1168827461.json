@@ -28,14 +28,27 @@
    "index": 45.41,
    "rank": 119,
    "week": "2026-12-05"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 7.59,
+    "s2": 4.83,
+    "s3": 13.16,
+    "s4": 0.0,
+    "s5": 9.91
+   },
+   "index": 35.49,
+   "rank": 159,
+   "week": "2026-12-12"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 7.1개",
+   "big": "스타 100개당 포크 7.2개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 161개 중 113위.",
+   "text": "포크 증가가 있는 후보 163개 중 115위.",
    "title": "포크 비율"
   },
   {
@@ -46,17 +59,17 @@
    "title": "기여 폭"
   },
   {
-   "big": "2주 언급 0건",
+   "big": "3주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "131위 → 119위",
+   "big": "119위 → 159위",
    "id": "I7",
    "signal": "index",
-   "text": "2주 최고 119위(이번 주), 최저 131위(11-28 주).",
+   "text": "3주 최고 119위(12-05 주), 최저 159위(이번 주).",
    "title": "순위 이동"
   }
  ],
@@ -66,32 +79,32 @@
   "backfilled": false,
   "category": "에이전트 스킬·프롬프트",
   "contrib": {
-   "s1": 12.38,
-   "s2": 8.3,
-   "s3": 14.6,
+   "s1": 7.59,
+   "s2": 4.83,
+   "s3": 13.16,
    "s4": 0.0,
-   "s5": 10.12
+   "s5": 9.91
   },
   "full_name": "dickwu/apple-design-skill",
-  "index": 45.41,
+  "index": 35.49,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 57.79,
-   "s2": 38.75,
-   "s3": 40.87,
+   "s1": 35.43,
+   "s2": 22.53,
+   "s3": 36.85,
    "s4": null,
-   "s5": 47.24
+   "s5": 46.23
   },
-  "prev_rank": 131,
-  "rank": 119,
+  "prev_rank": 119,
+  "rank": 159,
   "raw": {
-   "s1_stars_gain": 1582,
-   "s2_fork_delta": 112,
-   "s2_forks": 605,
+   "s1_stars_gain": 1011,
+   "s2_fork_delta": 73,
+   "s2_forks": 678,
    "s3_closed_issues": 1,
-   "s3_merged_prs": 11,
+   "s3_merged_prs": 3,
    "s3_pr_authors": 2,
    "s4_dependents": null,
    "s4_downloads": null,
@@ -102,14 +115,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1168827461,
-  "star_rank": 85,
+  "star_rank": 130,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-12-05"
+  "week": "2026-12-12"
  },
  "mentions": {
   "week": {
@@ -123,7 +136,7 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 2
+   "weeks": 3
   }
  },
  "repo_id": 1168827461,
@@ -141,58 +154,58 @@
  ],
  "trend": [
   {
-   "avg": "—",
+   "avg": "125위",
    "key": "종합 순위",
-   "now": "119위",
-   "prev": "131위"
+   "now": "159위",
+   "prev": "119위"
   },
   {
-   "avg": "—",
+   "avg": "44.6",
    "key": "지수",
-   "now": "45.4",
-   "prev": "43.7"
+   "now": "35.5",
+   "prev": "45.4"
   },
   {
-   "avg": "—",
+   "avg": "1,967",
    "key": "스타 증가",
-   "now": "1,582",
-   "prev": "2,352"
+   "now": "1,011",
+   "prev": "1,582"
   },
   {
-   "avg": "—",
+   "avg": "6",
    "key": "머지 PR",
-   "now": "11",
-   "prev": "1"
+   "now": "3",
+   "prev": "11"
   },
   {
-   "avg": "—",
+   "avg": "2",
    "key": "PR 작성자",
    "now": "2",
+   "prev": "2"
+  },
+  {
+   "avg": "0",
+   "key": "닫힌 이슈",
+   "now": "1",
    "prev": "1"
   },
   {
-   "avg": "—",
-   "key": "닫힌 이슈",
-   "now": "1",
-   "prev": "0"
-  },
-  {
-   "avg": "—",
+   "avg": "0",
    "key": "HN·GeekNews 글",
    "now": "0",
    "prev": "0"
   },
   {
-   "avg": "—",
+   "avg": "549",
    "key": "포크 (누적)",
-   "now": "605",
-   "prev": "493"
+   "now": "678",
+   "prev": "605"
   },
   {
    "avg": "—",
    "key": "포크 증가",
-   "now": "112",
-   "prev": "—"
+   "now": "73",
+   "prev": "112"
   }
  ]
 }

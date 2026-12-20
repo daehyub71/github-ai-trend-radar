@@ -15,11 +15,31 @@
    "index": 38.75,
    "rank": 148,
    "week": "2026-09-06"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 23.71,
+    "s2": 0.0,
+    "s3": 14.62,
+    "s4": 0.0,
+    "s5": 12.61
+   },
+   "index": 50.94,
+   "rank": 86,
+   "week": "2026-12-12"
   }
  ],
  "insights": [
   {
-   "big": "PR 작성자 2명",
+   "big": "누적 포크 1,455",
+   "id": "I3",
+   "signal": "s2",
+   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "title": "포크 비율"
+  },
+  {
+   "big": "PR 작성자 3명",
    "id": "I4",
    "signal": "s3",
    "text": "",
@@ -33,7 +53,7 @@
    "title": "언급"
   },
   {
-   "big": "148위 (처음)",
+   "big": "86위 (처음)",
    "id": "I7",
    "signal": "index",
    "text": "",
@@ -43,37 +63,37 @@
  "insights_version": 1,
  "language": "JavaScript",
  "latest": {
-  "backfilled": true,
+  "backfilled": false,
   "category": "MCP 서버·도구",
   "contrib": {
-   "s1": 12.14,
+   "s1": 23.71,
    "s2": 0.0,
-   "s3": 14.12,
+   "s3": 14.62,
    "s4": 0.0,
-   "s5": 12.48
+   "s5": 12.61
   },
   "full_name": "openai/plugins",
-  "index": 38.75,
+  "index": 50.94,
   "missing": [
    "s2",
    "s4"
   ],
   "pct": {
-   "s1": 44.53,
+   "s1": 86.93,
    "s2": null,
-   "s3": 31.07,
+   "s3": 32.16,
    "s4": null,
-   "s5": 45.77
+   "s5": 46.23
   },
   "prev_rank": null,
-  "rank": 148,
+  "rank": 86,
   "raw": {
-   "s1_stars_gain": 1155,
+   "s1_stars_gain": 3503,
    "s2_fork_delta": null,
-   "s2_forks": null,
+   "s2_forks": 1455,
    "s3_closed_issues": 0,
-   "s3_merged_prs": 2,
-   "s3_pr_authors": 2,
+   "s3_merged_prs": 4,
+   "s3_pr_authors": 3,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -83,14 +103,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1172963839,
-  "star_rank": 113,
+  "star_rank": 27,
   "status": {
-   "s2_status": "none",
+   "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-09-06"
+  "week": "2026-12-12"
  },
  "mentions": {
   "week": {
@@ -113,31 +133,31 @@
   {
    "avg": "—",
    "key": "종합 순위",
-   "now": "148위",
+   "now": "86위",
    "prev": "—"
   },
   {
    "avg": "—",
    "key": "지수",
-   "now": "38.8",
+   "now": "50.9",
    "prev": "—"
   },
   {
    "avg": "—",
    "key": "스타 증가",
-   "now": "1,155",
+   "now": "3,503",
    "prev": "—"
   },
   {
    "avg": "—",
    "key": "머지 PR",
-   "now": "2",
+   "now": "4",
    "prev": "—"
   },
   {
    "avg": "—",
    "key": "PR 작성자",
-   "now": "2",
+   "now": "3",
    "prev": "—"
   },
   {
@@ -150,6 +170,12 @@
    "avg": "—",
    "key": "HN·GeekNews 글",
    "now": "0",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "포크 (누적)",
+   "now": "1,455",
    "prev": "—"
   }
  ]

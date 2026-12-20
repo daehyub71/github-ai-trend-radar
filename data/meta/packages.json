@@ -35,7 +35,7 @@
   "status": "ok"
  },
  "1011567289": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-20",
   "full_name": "shiyu-coder/Kronos",
   "packages": [],
   "status": "ok"
@@ -254,7 +254,7 @@
   "status": "ok"
  },
  "1065059442": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-20",
   "full_name": "KeygraphHQ/shannon",
   "packages": [],
   "status": "ok"
@@ -371,7 +371,7 @@
   "status": "ok"
  },
  "1087192965": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-20",
   "full_name": "shanraisshan/claude-code-best-practice",
   "packages": [],
   "status": "ok"
@@ -411,7 +411,7 @@
   "status": "ok"
  },
  "1103643573": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-20",
   "full_name": "openai/skills",
   "packages": [],
   "status": "ok"
@@ -636,8 +636,14 @@
   "packages": [],
   "status": "ok"
  },
+ "1135492298": {
+  "checked": "2026-12-20",
+  "full_name": "jlcodes99/cockpit-tools",
+  "packages": [],
+  "status": "ok"
+ },
  "1135847870": {
-  "checked": "2026-11-16",
+  "checked": "2026-12-20",
   "full_name": "google-labs-code/stitch-skills",
   "packages": [],
   "status": "ok"
@@ -700,8 +706,8 @@
   "status": "ok"
  },
  "1138946494": {
-  "checked": "2026-11-13",
-  "full_name": "irinabuht12-oss/marketing-skills",
+  "checked": "2026-12-20",
+  "full_name": "Ryze-AI-Adgent/marketing-engineering-skills",
   "packages": [],
   "status": "ok"
  },
@@ -783,7 +789,7 @@
   "status": "ok"
  },
  "1145022970": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-20",
   "full_name": "HBAI-Ltd/Toonflow-app",
   "packages": [],
   "status": "ok"
@@ -887,7 +893,7 @@
   "status": "ok"
  },
  "1158588224": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-20",
   "full_name": "AlexsJones/llmfit",
   "packages": [
    [
@@ -1096,7 +1102,7 @@
   "status": "ok"
  },
  "1172273835": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-20",
   "full_name": "SnailSploit/Claude-Red",
   "packages": [],
   "status": "ok"
@@ -1108,7 +1114,7 @@
   "status": "ok"
  },
  "1172963839": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-20",
   "full_name": "openai/plugins",
   "packages": [],
   "status": "ok"
@@ -1341,7 +1347,7 @@
   "status": "ok"
  },
  "1189825116": {
-  "checked": "2026-11-16",
+  "checked": "2026-12-20",
   "full_name": "GoogleChrome/modern-web-guidance",
   "packages": [],
   "status": "ok"
@@ -1525,7 +1531,7 @@
   "status": "ok"
  },
  "1202492868": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-20",
   "full_name": "irinabuht12-oss/google-ads-meta-ads-mcp",
   "packages": [],
   "status": "ok"
@@ -1578,7 +1584,7 @@
   "status": "ok"
  },
  "1206531299": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-20",
   "full_name": "heartleo/zlib",
   "packages": [],
   "status": "ok"
@@ -1902,9 +1908,14 @@
   "status": "ok"
  },
  "1229774092": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-20",
   "full_name": "elementalsouls/Claude-BugHunter",
-  "packages": [],
+  "packages": [
+   [
+    "pypi",
+    "claude-bughunter"
+   ]
+  ],
   "status": "ok"
  },
  "1230751102": {
@@ -1925,8 +1936,14 @@
   "packages": [],
   "status": "ok"
  },
+ "1233142602": {
+  "checked": "2026-12-20",
+  "full_name": "dimthink/PriceAI",
+  "packages": [],
+  "status": "ok"
+ },
  "1235403234": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-20",
   "full_name": "nexu-io/openmotion",
   "packages": [],
   "status": "ok"
@@ -2085,7 +2102,7 @@
   "status": "ok"
  },
  "1256690992": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-20",
   "full_name": "zhishile/codex-auth-helper",
   "packages": [],
   "status": "ok"
@@ -2326,7 +2343,7 @@
   "status": "ok"
  },
  "1289817225": {
-  "checked": "2026-11-16",
+  "checked": "2026-12-20",
   "full_name": "arjun988/blender-skills",
   "packages": [],
   "status": "ok"
@@ -2990,7 +3007,7 @@
   "status": "ok"
  },
  "1336114531": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-20",
   "full_name": "elysia395/dsh-wallpaper-engine",
   "packages": [
    [
@@ -3155,7 +3172,7 @@
   "status": "ok"
  },
  "1346970181": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-20",
   "full_name": "wide-trace/open-higgsfield",
   "packages": [],
   "status": "ok"
@@ -3163,6 +3180,12 @@
  "1347394075": {
   "checked": "2026-12-05",
   "full_name": "whitecircle/halo",
+  "packages": [],
+  "status": "ok"
+ },
+ "1348005664": {
+  "checked": "2026-12-20",
+  "full_name": "microsoft/Agensh",
   "packages": [],
   "status": "ok"
  },
@@ -3197,8 +3220,8 @@
   "status": "ok"
  },
  "1350978527": {
-  "checked": "2026-11-13",
-  "full_name": "Ryze-AI-Adgent/open-seo-mcp-skills",
+  "checked": "2026-12-20",
+  "full_name": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
   "packages": [],
   "status": "ok"
  },
@@ -3250,7 +3273,7 @@
   "status": "ok"
  },
  "1356077516": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-20",
   "full_name": "kajisho5/ffmpeg-skill",
   "packages": [
    [
@@ -3303,7 +3326,7 @@
   "status": "ok"
  },
  "1359648985": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-20",
   "full_name": "eternity4719/HowToLiveBetter",
   "packages": [],
   "status": "ok"
@@ -3568,6 +3591,12 @@
   "packages": [],
   "status": "ok"
  },
+ "1393935935": {
+  "checked": "2026-12-20",
+  "full_name": "Leonxlnx/cinetic",
+  "packages": [],
+  "status": "ok"
+ },
  "1393965829": {
   "checked": "2026-11-13",
   "full_name": "KKKKhazix/AIHOT",
@@ -3610,7 +3639,7 @@
   "status": "ok"
  },
  "1398086162": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-20",
   "full_name": "storytold/pdfcraft",
   "packages": [],
   "status": "ok"
@@ -3716,7 +3745,7 @@
   "status": "ok"
  },
  "1407950271": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-20",
   "full_name": "openai/math",
   "packages": [],
   "status": "ok"
@@ -3821,7 +3850,7 @@
   "status": "ok"
  },
  "1410961834": {
-  "checked": "2026-11-16",
+  "checked": "2026-12-20",
   "full_name": "BaaRai/ARTEX",
   "packages": [],
   "status": "ok"
@@ -3835,6 +3864,12 @@
     "dsh-windows-mcp"
    ]
   ],
+  "status": "ok"
+ },
+ "1414867785": {
+  "checked": "2026-12-20",
+  "full_name": "Zaneris/passenger",
+  "packages": [],
   "status": "ok"
  },
  "1415214046": {
@@ -3855,9 +3890,14 @@
   "status": "ok"
  },
  "1419708427": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-20",
   "full_name": "EL4CTEO/blender-skills",
-  "packages": [],
+  "packages": [
+   [
+    "npm",
+    "@el4cteo/blender-skills"
+   ]
+  ],
   "status": "ok"
  },
  "1420743720": {
@@ -3944,7 +3984,7 @@
   "status": "ok"
  },
  "1429303647": {
-  "checked": "2026-11-16",
+  "checked": "2026-12-20",
   "full_name": "anomalyco/rune",
   "packages": [],
   "status": "ok"
@@ -3984,6 +4024,12 @@
   "packages": [],
   "status": "ok"
  },
+ "1435216227": {
+  "checked": "2026-12-20",
+  "full_name": "Zen-Labs-Corp/hatamoto",
+  "packages": [],
+  "status": "ok"
+ },
  "1435695423": {
   "checked": "2026-11-13",
   "full_name": "anhao/ai-pose-gallery-zh",
@@ -4015,7 +4061,7 @@
   "status": "ok"
  },
  "1438661890": {
-  "checked": "2026-11-16",
+  "checked": "2026-12-20",
   "full_name": "JuneYaooo/rea-video",
   "packages": [],
   "status": "ok"
@@ -4079,10 +4125,27 @@
   "packages": [],
   "status": "ok"
  },
+ "1444126358": {
+  "checked": "2026-12-20",
+  "full_name": "chaonengluo1999-prog/mmrt",
+  "packages": [],
+  "status": "ok"
+ },
  "1444573070": {
-  "checked": "2026-11-16",
+  "checked": "2026-12-20",
   "full_name": "janestreet/agent_skills",
   "packages": [],
+  "status": "ok"
+ },
+ "1448751736": {
+  "checked": "2026-12-20",
+  "full_name": "brianlee0113/hire-your-mck",
+  "packages": [
+   [
+    "pypi",
+    "hire-your-mck"
+   ]
+  ],
   "status": "ok"
  },
  "1449548089": {
@@ -4140,7 +4203,7 @@
   "status": "ok"
  },
  "1459971684": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-20",
   "full_name": "erkamyaman/rust-anything",
   "packages": [
    [
@@ -4179,6 +4242,12 @@
   ],
   "status": "ok"
  },
+ "1462376421": {
+  "checked": "2026-12-20",
+  "full_name": "Taku-OS/taku-os",
+  "packages": [],
+  "status": "ok"
+ },
  "1463683138": {
   "checked": "2026-12-05",
   "full_name": "INK-Q/agy-fast",
@@ -4186,6 +4255,17 @@
    [
     "npm",
     "agy-fast"
+   ]
+  ],
+  "status": "ok"
+ },
+ "1463802251": {
+  "checked": "2026-12-20",
+  "full_name": "PopostAI/popost",
+  "packages": [
+   [
+    "npm",
+    "popost"
    ]
   ],
   "status": "ok"
@@ -4217,6 +4297,12 @@
     "@el4cteo/fast-anything"
    ]
   ],
+  "status": "ok"
+ },
+ "1467736489": {
+  "checked": "2026-12-20",
+  "full_name": "clipy-recorder/clipy",
+  "packages": [],
   "status": "ok"
  },
  "1468649172": {
@@ -4254,6 +4340,12 @@
   ],
   "status": "ok"
  },
+ "1480724426": {
+  "checked": "2026-12-20",
+  "full_name": "mrnote-ai/MRNote",
+  "packages": [],
+  "status": "ok"
+ },
  "1481116531": {
   "checked": "2026-12-05",
   "full_name": "wrong-nebula/forma",
@@ -4271,9 +4363,32 @@
   "packages": [],
   "status": "ok"
  },
+ "1488390077": {
+  "checked": "2026-12-20",
+  "full_name": "anshpay/simbox",
+  "packages": [
+   [
+    "pypi",
+    "simbox"
+   ]
+  ],
+  "status": "ok"
+ },
  "1491559010": {
   "checked": "2026-12-12",
   "full_name": "51bodila/all-uncensored-ai",
+  "packages": [],
+  "status": "ok"
+ },
+ "1492178819": {
+  "checked": "2026-12-20",
+  "full_name": "ACE-Music/ACE-Music-V1-Flash",
+  "packages": [],
+  "status": "ok"
+ },
+ "1496974666": {
+  "checked": "2026-12-20",
+  "full_name": "saadkamal/opensky",
   "packages": [],
   "status": "ok"
  },
@@ -4426,7 +4541,7 @@
   "status": "ok"
  },
  "585146387": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-20",
   "full_name": "shadcn-ui/ui",
   "packages": [],
   "status": "ok"
@@ -4588,6 +4703,12 @@
  "793784055": {
   "checked": "2026-11-13",
   "full_name": "google-research/timesfm",
+  "packages": [],
+  "status": "ok"
+ },
+ "799527113": {
+  "checked": "2026-12-20",
+  "full_name": "abhinavxd/libredesk",
   "packages": [],
   "status": "ok"
  },
@@ -4781,6 +4902,12 @@
     "@anthropic-ai/claude-code"
    ]
   ],
+  "status": "ok"
+ },
+ "937970237": {
+  "checked": "2026-12-20",
+  "full_name": "yikart/AiToEarn",
+  "packages": [],
   "status": "ok"
  },
  "942867788": {

@@ -132,35 +132,48 @@
    "index": 43.21,
    "rank": 133,
    "week": "2026-12-05"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 2.15,
+    "s2": 7.94,
+    "s3": 30.72,
+    "s4": 0.0,
+    "s5": 9.91
+   },
+   "index": 50.72,
+   "rank": 88,
+   "week": "2026-12-12"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 15.6개",
+   "big": "스타 100개당 포크 15.8개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 161개 중 34위.",
+   "text": "포크 증가가 있는 후보 163개 중 36위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 0명",
+   "big": "PR 작성자 36명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 17명, 10주 첫 주 34명 — 기여하는 사람이 줄었습니다.",
+   "text": "4주 전 16명, 11주 첫 주 34명 — 기여하는 사람이 늘고 있습니다.",
    "title": "기여 폭"
   },
   {
-   "big": "언급 점수의 100.0%가 글 하나",
+   "big": "11주 HN 1건 · 3점",
    "id": "I5",
    "signal": "s5",
-   "text": "글 하나가 이번 주 언급 신호를 만들었습니다.",
+   "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "96위 → 133위",
+   "big": "133위 → 88위",
    "id": "I7",
    "signal": "index",
-   "text": "10주 최고 13위(10-04 주), 최저 133위(이번 주).",
+   "text": "11주 최고 13위(10-04 주), 최저 133위(12-05 주).",
    "title": "순위 이동"
   }
  ],
@@ -170,64 +183,64 @@
   "backfilled": false,
   "category": "MCP 서버·도구",
   "contrib": {
-   "s1": 3.77,
-   "s2": 9.78,
-   "s3": 8.88,
+   "s1": 2.15,
+   "s2": 7.94,
+   "s3": 30.72,
    "s4": 0.0,
-   "s5": 20.78
+   "s5": 9.91
   },
   "full_name": "DuarteSantos8/openGym",
-  "index": 43.21,
+  "index": 50.72,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 17.59,
-   "s2": 45.62,
-   "s3": 24.87,
+   "s1": 10.05,
+   "s2": 37.04,
+   "s3": 86.01,
    "s4": null,
-   "s5": 96.98
+   "s5": 46.23
   },
-  "prev_rank": 96,
-  "rank": 133,
+  "prev_rank": 133,
+  "rank": 88,
   "raw": {
-   "s1_stars_gain": 852,
-   "s2_fork_delta": 133,
-   "s2_forks": 3620,
-   "s3_closed_issues": 4,
-   "s3_merged_prs": 0,
-   "s3_pr_authors": 0,
+   "s1_stars_gain": 683,
+   "s2_fork_delta": 108,
+   "s2_forks": 3728,
+   "s3_closed_issues": 131,
+   "s3_merged_prs": 85,
+   "s3_pr_authors": 36,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
    "s5_gn_points": 0,
    "s5_gn_topics": 0,
-   "s5_hn_points": 3,
-   "s5_hn_stories": 1
+   "s5_hn_points": 0,
+   "s5_hn_stories": 0
   },
   "repo_id": 1305213943,
-  "star_rank": 165,
+  "star_rank": 180,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-12-05"
+  "week": "2026-12-12"
  },
  "mentions": {
   "week": {
    "gn_points": 0,
    "gn_topics": 0,
-   "hn_points": 3,
-   "hn_stories": 1
+   "hn_points": 0,
+   "hn_stories": 0
   },
   "window": {
    "gn_points": 0,
    "gn_topics": 0,
    "hn_points": 3,
    "hn_stories": 1,
-   "weeks": 10
+   "weeks": 11
   }
  },
  "repo_id": 1305213943,
@@ -255,58 +268,58 @@
  ],
  "trend": [
   {
-   "avg": "74위",
+   "avg": "88위",
    "key": "종합 순위",
-   "now": "133위",
-   "prev": "96위"
+   "now": "88위",
+   "prev": "133위"
   },
   {
-   "avg": "55.7",
+   "avg": "53.0",
    "key": "지수",
-   "now": "43.2",
-   "prev": "50.5"
+   "now": "50.7",
+   "prev": "43.2"
   },
   {
-   "avg": "1,387",
+   "avg": "1,298",
    "key": "스타 증가",
-   "now": "852",
-   "prev": "1,079"
+   "now": "683",
+   "prev": "852"
   },
   {
-   "avg": "31",
+   "avg": "19",
    "key": "머지 PR",
-   "now": "0",
-   "prev": "10"
+   "now": "85",
+   "prev": "0"
   },
   {
-   "avg": "10",
+   "avg": "6",
    "key": "PR 작성자",
-   "now": "0",
-   "prev": "6"
+   "now": "36",
+   "prev": "0"
   },
   {
-   "avg": "57",
+   "avg": "56",
    "key": "닫힌 이슈",
-   "now": "4",
-   "prev": "132"
+   "now": "131",
+   "prev": "4"
   },
   {
    "avg": "0",
    "key": "HN·GeekNews 글",
-   "now": "1",
-   "prev": "0"
+   "now": "0",
+   "prev": "1"
   },
   {
-   "avg": "3,204",
+   "avg": "3,381",
    "key": "포크 (누적)",
-   "now": "3,620",
-   "prev": "3,487"
+   "now": "3,728",
+   "prev": "3,620"
   },
   {
-   "avg": "192",
+   "avg": "178",
    "key": "포크 증가",
-   "now": "133",
-   "prev": "172"
+   "now": "108",
+   "prev": "133"
   }
  ]
 }

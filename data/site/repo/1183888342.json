@@ -1,6 +1,6 @@
 {
  "category": "코딩 에이전트·IDE",
- "description": "Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code). Run any coding agent with your own subscription. Available on desktop, mobile and remote runtime.",
+ "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
  "full_name": "stablyai/orca",
  "history": [
   {
@@ -236,21 +236,34 @@
    "index": 87.59,
    "rank": 2,
    "week": "2026-12-05"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 21.43,
+    "s2": 21.16,
+    "s3": 34.79,
+    "s4": 0.0,
+    "s5": 9.91
+   },
+   "index": 87.29,
+   "rank": 4,
+   "week": "2026-12-12"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 6.4개",
+   "big": "스타 100개당 포크 7.1개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 161개 중 118위.",
+   "text": "포크 증가가 있는 후보 163개 중 118위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 82명",
+   "big": "PR 작성자 74명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 32명, 12주 첫 주 17명 — 기여하는 사람이 늘고 있습니다.",
+   "text": "4주 전 85명, 12주 첫 주 31명.",
    "title": "기여 폭"
   },
   {
@@ -261,7 +274,7 @@
    "title": "언급"
   },
   {
-   "big": "1위 → 2위",
+   "big": "2위 → 4위",
    "id": "I7",
    "signal": "index",
    "text": "12주 최고 1위(11-28 주), 최저 10위(10-11 주).",
@@ -276,31 +289,31 @@
   "contrib": {
    "s1": 21.43,
    "s2": 21.16,
-   "s3": 34.88,
+   "s3": 34.79,
    "s4": 0.0,
-   "s5": 10.12
+   "s5": 9.91
   },
   "full_name": "stablyai/orca",
-  "index": 87.59,
+  "index": 87.29,
   "missing": [
    "s4"
   ],
   "pct": {
    "s1": 100.0,
-   "s2": 98.75,
-   "s3": 97.65,
+   "s2": 98.77,
+   "s3": 97.4,
    "s4": null,
-   "s5": 47.24
+   "s5": 46.23
   },
-  "prev_rank": 1,
-  "rank": 2,
+  "prev_rank": 2,
+  "rank": 4,
   "raw": {
-   "s1_stars_gain": 19681,
-   "s2_fork_delta": 1268,
-   "s2_forks": 11464,
-   "s3_closed_issues": 996,
-   "s3_merged_prs": 974,
-   "s3_pr_authors": 82,
+   "s1_stars_gain": 19057,
+   "s2_fork_delta": 1358,
+   "s2_forks": 12822,
+   "s3_closed_issues": 997,
+   "s3_merged_prs": 965,
+   "s3_pr_authors": 74,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -317,7 +330,7 @@
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-12-05"
+  "week": "2026-12-12"
  },
  "mentions": {
   "week": {
@@ -347,52 +360,52 @@
   "grok-bot",
   "hermes-agent",
   "mobile-app",
-  "muse",
   "openclaw",
   "opencode",
   "orchestration",
   "pi",
   "runtime",
+  "swarm",
   "terminal",
   "worktrees",
   "yc-backed"
  ],
  "trend": [
   {
-   "avg": "3위",
+   "avg": "2위",
    "key": "종합 순위",
-   "now": "2위",
-   "prev": "1위"
+   "now": "4위",
+   "prev": "2위"
   },
   {
-   "avg": "85.3",
+   "avg": "86.9",
    "key": "지수",
-   "now": "87.6",
-   "prev": "87.5"
+   "now": "87.3",
+   "prev": "87.6"
   },
   {
-   "avg": "9,988",
+   "avg": "13,240",
    "key": "스타 증가",
-   "now": "19,681",
-   "prev": "14,409"
+   "now": "19,057",
+   "prev": "19,681"
   },
   {
-   "avg": "924",
+   "avg": "922",
    "key": "머지 PR",
-   "now": "974",
-   "prev": "969"
+   "now": "965",
+   "prev": "974"
   },
   {
-   "avg": "60",
+   "avg": "73",
    "key": "PR 작성자",
-   "now": "82",
-   "prev": "67"
+   "now": "74",
+   "prev": "82"
   },
   {
-   "avg": "778",
+   "avg": "915",
    "key": "닫힌 이슈",
-   "now": "996",
-   "prev": "986"
+   "now": "997",
+   "prev": "996"
   },
   {
    "avg": "0",
@@ -401,16 +414,16 @@
    "prev": "0"
   },
   {
-   "avg": "8,961",
+   "avg": "9,829",
    "key": "포크 (누적)",
-   "now": "11,464",
-   "prev": "10,196"
+   "now": "12,822",
+   "prev": "11,464"
   },
   {
-   "avg": "735",
+   "avg": "868",
    "key": "포크 증가",
-   "now": "1,268",
-   "prev": "973"
+   "now": "1,358",
+   "prev": "1,268"
   }
  ]
 }

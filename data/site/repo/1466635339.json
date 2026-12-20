@@ -1,6 +1,6 @@
 {
- "category": "코딩 에이전트·IDE",
- "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+ "category": "MCP 서버·도구",
+ "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
  "full_name": "EL4CTEO/fast-anything",
  "history": [
   {
@@ -28,42 +28,62 @@
    "index": 33.47,
    "rank": 172,
    "week": "2026-12-05"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 0.57,
+    "s2": 2.31,
+    "s3": 12.58,
+    "s4": 6.75,
+    "s5": 6.93
+   },
+   "index": 29.15,
+   "rank": 177,
+   "week": "2026-12-12"
   }
  ],
  "insights": [
   {
-   "big": "스타 1개당 다운로드 3회",
+   "big": "스타 1개당 다운로드 5회",
    "id": "I1",
    "signal": "s4",
-   "text": "패키지가 있는 후보 46개 중 34위.",
+   "text": "패키지가 있는 후보 47개 중 29위.",
    "title": "사용 대비 관심"
   },
   {
-   "big": "스타 100개당 포크 7.2개",
+   "big": "4주 평균의 0.92배",
+   "id": "I2",
+   "signal": "s4",
+   "text": "",
+   "title": "다운로드 추세"
+  },
+  {
+   "big": "스타 100개당 포크 9.4개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 161개 중 110위.",
+   "text": "포크 증가가 있는 후보 163개 중 87위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 6명",
+   "big": "PR 작성자 5명",
    "id": "I4",
    "signal": "s3",
    "text": "",
    "title": "기여 폭"
   },
   {
-   "big": "2주 언급 0건",
+   "big": "3주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제보다 사용으로 오른 저장소입니다.",
    "title": "언급"
   },
   {
-   "big": "97위 → 172위",
+   "big": "172위 → 177위",
    "id": "I7",
    "signal": "index",
-   "text": "2주 최고 97위(11-28 주), 최저 172위(이번 주).",
+   "text": "3주 최고 97위(11-28 주), 최저 177위(이번 주).",
    "title": "순위 이동"
   }
  ],
@@ -71,35 +91,35 @@
  "language": "Rust",
  "latest": {
   "backfilled": false,
-  "category": "코딩 에이전트·IDE",
+  "category": "MCP 서버·도구",
   "contrib": {
-   "s1": 1.58,
-   "s2": 2.44,
-   "s3": 13.04,
-   "s4": 9.32,
-   "s5": 7.09
+   "s1": 0.57,
+   "s2": 2.31,
+   "s3": 12.58,
+   "s4": 6.75,
+   "s5": 6.93
   },
   "full_name": "EL4CTEO/fast-anything",
-  "index": 33.47,
+  "index": 29.15,
   "missing": [],
   "pct": {
-   "s1": 10.55,
-   "s2": 16.25,
-   "s3": 52.18,
-   "s4": 31.07,
-   "s5": 47.24
+   "s1": 3.77,
+   "s2": 15.43,
+   "s3": 50.34,
+   "s4": 22.51,
+   "s5": 46.23
   },
-  "prev_rank": 97,
-  "rank": 172,
+  "prev_rank": 172,
+  "rank": 177,
   "raw": {
-   "s1_stars_gain": 790,
-   "s2_fork_delta": 57,
-   "s2_forks": 579,
-   "s3_closed_issues": 7,
-   "s3_merged_prs": 7,
-   "s3_pr_authors": 6,
+   "s1_stars_gain": 628,
+   "s2_fork_delta": 59,
+   "s2_forks": 638,
+   "s3_closed_issues": 4,
+   "s3_merged_prs": 9,
+   "s3_pr_authors": 5,
    "s4_dependents": 0,
-   "s4_downloads": 2575,
+   "s4_downloads": 3055,
    "s4_packages": "npm:@el4cteo/fast-anything",
    "s5_gn_points": 0,
    "s5_gn_topics": 0,
@@ -107,14 +127,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1466635339,
-  "star_rank": 179,
+  "star_rank": 192,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "ok",
    "s5_status": "ok"
   },
-  "week": "2026-12-05"
+  "week": "2026-12-12"
  },
  "mentions": {
   "week": {
@@ -128,92 +148,92 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 2
+   "weeks": 3
   }
  },
  "repo_id": 1466635339,
  "topics": [
   "agent-skills",
   "ai-agents",
+  "benchmark",
   "claude-code",
   "claude-code-plugin",
+  "cli",
   "codex",
   "developer-tools",
-  "ffi",
   "mcp",
   "mcp-server",
-  "napi-rs",
-  "nodejs",
+  "memory-leak",
   "optimization",
   "performance",
+  "performance-testing",
   "profiler",
-  "pyo3",
+  "profiling",
   "python",
-  "rewrite-it-in-rust",
-  "ruby",
+  "regression-testing",
   "rust",
   "typescript"
  ],
  "trend": [
   {
-   "avg": "—",
+   "avg": "134위",
    "key": "종합 순위",
-   "now": "172위",
-   "prev": "97위"
+   "now": "177위",
+   "prev": "172위"
   },
   {
-   "avg": "—",
+   "avg": "41.9",
    "key": "지수",
-   "now": "33.5",
-   "prev": "50.4"
+   "now": "29.1",
+   "prev": "33.5"
   },
   {
-   "avg": "—",
+   "avg": "1,394",
    "key": "스타 증가",
-   "now": "790",
-   "prev": "1,997"
+   "now": "628",
+   "prev": "790"
   },
   {
-   "avg": "—",
+   "avg": "3,328",
    "key": "주간 다운로드",
-   "now": "2,575",
-   "prev": "4,080"
+   "now": "3,055",
+   "prev": "2,575"
   },
   {
-   "avg": "—",
+   "avg": "11",
    "key": "머지 PR",
-   "now": "7",
-   "prev": "15"
+   "now": "9",
+   "prev": "7"
   },
   {
-   "avg": "—",
+   "avg": "8",
    "key": "PR 작성자",
-   "now": "6",
-   "prev": "10"
+   "now": "5",
+   "prev": "6"
   },
   {
-   "avg": "—",
+   "avg": "14",
    "key": "닫힌 이슈",
-   "now": "7",
-   "prev": "22"
+   "now": "4",
+   "prev": "7"
   },
   {
-   "avg": "—",
+   "avg": "0",
    "key": "HN·GeekNews 글",
    "now": "0",
    "prev": "0"
   },
   {
-   "avg": "—",
+   "avg": "550",
    "key": "포크 (누적)",
-   "now": "579",
-   "prev": "522"
+   "now": "638",
+   "prev": "579"
   },
   {
    "avg": "—",
    "key": "포크 증가",
-   "now": "57",
-   "prev": "—"
+   "now": "59",
+   "prev": "57"
   }
  ]
 }

@@ -1,0 +1,190 @@
+{
+ "category": "브라우저·컴퓨터 사용 자동화",
+ "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+ "full_name": "saadkamal/opensky",
+ "history": [
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 25.9,
+    "s2": 0.0,
+    "s3": 37.5,
+    "s4": 0.0,
+    "s5": 27.14
+   },
+   "index": 90.54,
+   "rank": 2,
+   "week": "2026-12-12"
+  }
+ ],
+ "insights": [
+  {
+   "big": "누적 포크 927",
+   "id": "I3",
+   "signal": "s2",
+   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "title": "포크 비율"
+  },
+  {
+   "big": "PR 작성자 31명",
+   "id": "I4",
+   "signal": "s3",
+   "text": "",
+   "title": "기여 폭"
+  },
+  {
+   "big": "이번 주 글 3건 · 627점",
+   "id": "I5",
+   "signal": "s5",
+   "text": "Hacker News 2건(612점) · GeekNews 1건(15점).",
+   "title": "언급"
+  },
+  {
+   "big": "2위 (처음)",
+   "id": "I7",
+   "signal": "index",
+   "text": "",
+   "title": "순위 이동"
+  }
+ ],
+ "insights_version": 1,
+ "language": "JavaScript",
+ "latest": {
+  "backfilled": false,
+  "category": "브라우저·컴퓨터 사용 자동화",
+  "contrib": {
+   "s1": 25.9,
+   "s2": 0.0,
+   "s3": 37.5,
+   "s4": 0.0,
+   "s5": 27.14
+  },
+  "full_name": "saadkamal/opensky",
+  "index": 90.54,
+  "missing": [
+   "s2",
+   "s4"
+  ],
+  "pct": {
+   "s1": 94.97,
+   "s2": null,
+   "s3": 82.5,
+   "s4": null,
+   "s5": 99.5
+  },
+  "prev_rank": null,
+  "rank": 2,
+  "raw": {
+   "s1_stars_gain": 5851,
+   "s2_fork_delta": null,
+   "s2_forks": 927,
+   "s3_closed_issues": 26,
+   "s3_merged_prs": 161,
+   "s3_pr_authors": 31,
+   "s4_dependents": null,
+   "s4_downloads": null,
+   "s4_packages": null,
+   "s5_gn_points": 15,
+   "s5_gn_topics": 1,
+   "s5_hn_points": 612,
+   "s5_hn_stories": 2
+  },
+  "repo_id": 1496974666,
+  "star_rank": 11,
+  "status": {
+   "s2_status": "ok",
+   "s3_status": "ok",
+   "s4_status": "none",
+   "s5_status": "ok"
+  },
+  "week": "2026-12-12"
+ },
+ "mentions": {
+  "week": {
+   "gn_points": 15,
+   "gn_topics": 1,
+   "hn_points": 612,
+   "hn_stories": 2
+  },
+  "window": {
+   "gn_points": 15,
+   "gn_topics": 1,
+   "hn_points": 612,
+   "hn_stories": 2,
+   "weeks": 1
+  }
+ },
+ "repo_id": 1496974666,
+ "topics": [
+  "ai-agent",
+  "chatgpt",
+  "codex",
+  "computer-use",
+  "desktop-agent",
+  "desktop-automation",
+  "electron",
+  "gemini-live",
+  "hyprland",
+  "linux",
+  "macos",
+  "ollama",
+  "omarchy",
+  "openai-skydive",
+  "openrouter",
+  "skydive",
+  "skydive-alternative",
+  "voice-assistant",
+  "voice-control",
+  "windows"
+ ],
+ "trend": [
+  {
+   "avg": "—",
+   "key": "종합 순위",
+   "now": "2위",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "지수",
+   "now": "90.5",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "스타 증가",
+   "now": "5,851",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "머지 PR",
+   "now": "161",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "PR 작성자",
+   "now": "31",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "닫힌 이슈",
+   "now": "26",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "HN·GeekNews 글",
+   "now": "3",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "포크 (누적)",
+   "now": "927",
+   "prev": "—"
+  }
+ ]
+}

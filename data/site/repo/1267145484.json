@@ -1,6 +1,6 @@
 {
  "category": "추론·서빙",
- "description": "Open source inference engine that tunes its kernels on your hardware to find the fastest way to run each model. 2x faster than Ollama. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+ "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
  "full_name": "magnitudedev/magnitude",
  "history": [
   {
@@ -67,35 +67,48 @@
    "index": 69.37,
    "rank": 18,
    "week": "2026-12-05"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 19.71,
+    "s2": 18.65,
+    "s3": 27.46,
+    "s4": 0.0,
+    "s5": 9.91
+   },
+   "index": 75.72,
+   "rank": 14,
+   "week": "2026-12-12"
   }
  ],
  "insights": [
   {
-   "big": "누적 포크 1,563",
+   "big": "스타 100개당 포크 8.1개",
    "id": "I3",
    "signal": "s2",
-   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "text": "포크 증가가 있는 후보 163개 중 98위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 10명",
+   "big": "PR 작성자 19명",
    "id": "I4",
    "signal": "s3",
-   "text": "11주 첫 주 2명 — 기여하는 사람이 늘고 있습니다.",
+   "text": "12주 첫 주 2명 — 기여하는 사람이 늘고 있습니다.",
    "title": "기여 폭"
   },
   {
    "big": "이번 주 언급 0건",
    "id": "I5",
    "signal": "s5",
-   "text": "11주 동안 글 1건 · 194점 — 이번 주는 조용했습니다.",
+   "text": "12주 동안 글 1건 · 194점 — 이번 주는 조용했습니다.",
    "title": "언급"
   },
   {
-   "big": "18위 (처음)",
+   "big": "18위 → 14위",
    "id": "I7",
    "signal": "index",
-   "text": "11주 최고 18위(이번 주), 최저 107위(11-21 주).",
+   "text": "12주 최고 14위(이번 주), 최저 107위(11-21 주).",
    "title": "순위 이동"
   }
  ],
@@ -105,34 +118,33 @@
   "backfilled": false,
   "category": "추론·서빙",
   "contrib": {
-   "s1": 26.45,
-   "s2": 0.0,
-   "s3": 30.04,
+   "s1": 19.71,
+   "s2": 18.65,
+   "s3": 27.46,
    "s4": 0.0,
-   "s5": 12.88
+   "s5": 9.91
   },
   "full_name": "magnitudedev/magnitude",
-  "index": 69.37,
+  "index": 75.72,
   "missing": [
-   "s2",
    "s4"
   ],
   "pct": {
-   "s1": 96.98,
-   "s2": null,
-   "s3": 66.08,
+   "s1": 91.96,
+   "s2": 87.04,
+   "s3": 76.88,
    "s4": null,
-   "s5": 47.24
+   "s5": 46.23
   },
-  "prev_rank": null,
-  "rank": 18,
+  "prev_rank": 18,
+  "rank": 14,
   "raw": {
-   "s1_stars_gain": 8093,
-   "s2_fork_delta": null,
-   "s2_forks": 1563,
-   "s3_closed_issues": 39,
-   "s3_merged_prs": 16,
-   "s3_pr_authors": 10,
+   "s1_stars_gain": 4763,
+   "s2_fork_delta": 385,
+   "s2_forks": 1948,
+   "s3_closed_issues": 85,
+   "s3_merged_prs": 31,
+   "s3_pr_authors": 19,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -142,14 +154,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1267145484,
-  "star_rank": 7,
+  "star_rank": 17,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-12-05"
+  "week": "2026-12-12"
  },
  "mentions": {
   "week": {
@@ -163,58 +175,64 @@
    "gn_topics": 0,
    "hn_points": 194,
    "hn_stories": 1,
-   "weeks": 11
+   "weeks": 12
   }
  },
  "repo_id": 1267145484,
  "topics": [],
  "trend": [
   {
-   "avg": "—",
+   "avg": "62위",
    "key": "종합 순위",
-   "now": "18위",
-   "prev": "—"
+   "now": "14위",
+   "prev": "18위"
   },
   {
-   "avg": "—",
+   "avg": "58.5",
    "key": "지수",
-   "now": "69.4",
-   "prev": "—"
+   "now": "75.7",
+   "prev": "69.4"
   },
   {
-   "avg": "—",
+   "avg": "4,622",
    "key": "스타 증가",
-   "now": "8,093",
-   "prev": "—"
+   "now": "4,763",
+   "prev": "8,093"
   },
   {
-   "avg": "—",
+   "avg": "10",
    "key": "머지 PR",
-   "now": "16",
-   "prev": "—"
+   "now": "31",
+   "prev": "16"
   },
   {
-   "avg": "—",
+   "avg": "7",
    "key": "PR 작성자",
-   "now": "10",
-   "prev": "—"
+   "now": "19",
+   "prev": "10"
   },
   {
-   "avg": "—",
+   "avg": "28",
    "key": "닫힌 이슈",
-   "now": "39",
-   "prev": "—"
+   "now": "85",
+   "prev": "39"
   },
   {
-   "avg": "—",
+   "avg": "0",
    "key": "HN·GeekNews 글",
    "now": "0",
-   "prev": "—"
+   "prev": "0"
+  },
+  {
+   "avg": "1,120",
+   "key": "포크 (누적)",
+   "now": "1,948",
+   "prev": "1,563"
   },
   {
    "avg": "—",
-   "key": "포크 (누적)",
-   "now": "1,563",
+   "key": "포크 증가",
+   "now": "385",
    "prev": "—"
   }
  ]

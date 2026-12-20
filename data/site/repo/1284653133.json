@@ -93,35 +93,48 @@
    "index": 52.08,
    "rank": 85,
    "week": "2026-12-05"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 9.69,
+    "s2": 0.79,
+    "s3": 26.56,
+    "s4": 0.0,
+    "s5": 9.91
+   },
+   "index": 46.95,
+   "rank": 105,
+   "week": "2026-12-12"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 0.2개",
+   "big": "스타 100개당 포크 -4.3개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 161개 중 155위.",
+   "text": "포크 증가가 있는 후보 163개 중 159위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 13명",
+   "big": "PR 작성자 6명",
    "id": "I4",
    "signal": "s3",
-   "text": "10주 첫 주 7명 — 기여하는 사람이 늘고 있습니다.",
+   "text": "11주 첫 주 7명 — 기여하는 사람이 줄었습니다.",
    "title": "기여 폭"
   },
   {
-   "big": "10주 언급 0건",
+   "big": "11주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "112위 → 85위",
+   "big": "85위 → 105위",
    "id": "I7",
    "signal": "index",
-   "text": "10주 최고 8위(11-21 주), 최저 112위(11-28 주).",
+   "text": "11주 최고 8위(11-21 주), 최저 112위(11-28 주).",
    "title": "순위 이동"
   }
  ],
@@ -131,33 +144,33 @@
   "backfilled": false,
   "category": "RAG·검색",
   "contrib": {
-   "s1": 19.38,
-   "s2": 0.8,
-   "s3": 21.78,
+   "s1": 9.69,
+   "s2": 0.79,
+   "s3": 26.56,
    "s4": 0.0,
-   "s5": 10.12
+   "s5": 9.91
   },
   "full_name": "xerj-org/xerj",
-  "index": 52.08,
+  "index": 46.95,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 90.45,
-   "s2": 3.75,
-   "s3": 60.97,
+   "s1": 45.23,
+   "s2": 3.7,
+   "s3": 74.37,
    "s4": null,
-   "s5": 47.24
+   "s5": 46.23
   },
-  "prev_rank": 112,
-  "rank": 85,
+  "prev_rank": 85,
+  "rank": 105,
   "raw": {
-   "s1_stars_gain": 4347,
-   "s2_fork_delta": 8,
-   "s2_forks": 1405,
-   "s3_closed_issues": 1,
-   "s3_merged_prs": 64,
-   "s3_pr_authors": 13,
+   "s1_stars_gain": 1172,
+   "s2_fork_delta": -50,
+   "s2_forks": 1355,
+   "s3_closed_issues": 58,
+   "s3_merged_prs": 98,
+   "s3_pr_authors": 6,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -167,14 +180,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1284653133,
-  "star_rank": 20,
+  "star_rank": 110,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-12-05"
+  "week": "2026-12-12"
  },
  "mentions": {
   "week": {
@@ -188,7 +201,7 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 10
+   "weeks": 11
   }
  },
  "repo_id": 1284653133,
@@ -216,40 +229,40 @@
  ],
  "trend": [
   {
-   "avg": "60위",
+   "avg": "68위",
    "key": "종합 순위",
-   "now": "85위",
-   "prev": "112위"
+   "now": "105위",
+   "prev": "85위"
   },
   {
-   "avg": "62.8",
+   "avg": "59.3",
    "key": "지수",
-   "now": "52.1",
-   "prev": "47.4"
+   "now": "47.0",
+   "prev": "52.1"
   },
   {
-   "avg": "2,451",
+   "avg": "3,083",
    "key": "스타 증가",
-   "now": "4,347",
-   "prev": "1,531"
+   "now": "1,172",
+   "prev": "4,347"
   },
   {
-   "avg": "178",
+   "avg": "140",
    "key": "머지 PR",
-   "now": "64",
-   "prev": "55"
+   "now": "98",
+   "prev": "64"
   },
   {
-   "avg": "69",
+   "avg": "50",
    "key": "PR 작성자",
-   "now": "13",
+   "now": "6",
    "prev": "13"
   },
   {
-   "avg": "58",
+   "avg": "39",
    "key": "닫힌 이슈",
-   "now": "1",
-   "prev": "25"
+   "now": "58",
+   "prev": "1"
   },
   {
    "avg": "0",
@@ -258,16 +271,16 @@
    "prev": "0"
   },
   {
-   "avg": "1,388",
+   "avg": "1,394",
    "key": "포크 (누적)",
-   "now": "1,405",
-   "prev": "1,397"
+   "now": "1,355",
+   "prev": "1,405"
   },
   {
-   "avg": "—",
+   "avg": "13",
    "key": "포크 증가",
-   "now": "8",
-   "prev": "18"
+   "now": "-50",
+   "prev": "8"
   }
  ]
 }

@@ -15,35 +15,48 @@
    "index": 79.93,
    "rank": 5,
    "week": "2026-12-05"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 15.29,
+    "s2": 18.12,
+    "s3": 34.04,
+    "s4": 0.0,
+    "s5": 9.91
+   },
+   "index": 77.36,
+   "rank": 12,
+   "week": "2026-12-12"
   }
  ],
  "insights": [
   {
-   "big": "누적 포크 1,132",
+   "big": "스타 100개당 포크 15.0개",
    "id": "I3",
    "signal": "s2",
-   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "text": "포크 증가가 있는 후보 163개 중 42위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 198명",
+   "big": "PR 작성자 177명",
    "id": "I4",
    "signal": "s3",
    "text": "",
    "title": "기여 폭"
   },
   {
-   "big": "1주 언급 0건",
+   "big": "2주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "5위 (처음)",
+   "big": "5위 → 12위",
    "id": "I7",
    "signal": "index",
-   "text": "",
+   "text": "2주 최고 5위(12-05 주), 최저 12위(이번 주).",
    "title": "순위 이동"
   }
  ],
@@ -53,34 +66,33 @@
   "backfilled": false,
   "category": "추론·서빙",
   "contrib": {
-   "s1": 23.57,
-   "s2": 0.0,
-   "s3": 43.47,
+   "s1": 15.29,
+   "s2": 18.12,
+   "s3": 34.04,
    "s4": 0.0,
-   "s5": 12.88
+   "s5": 9.91
   },
   "full_name": "jesdga95/basalt",
-  "index": 79.93,
+  "index": 77.36,
   "missing": [
-   "s2",
    "s4"
   ],
   "pct": {
-   "s1": 86.43,
-   "s2": null,
-   "s3": 95.64,
+   "s1": 71.36,
+   "s2": 84.57,
+   "s3": 95.31,
    "s4": null,
-   "s5": 47.24
+   "s5": 46.23
   },
-  "prev_rank": null,
-  "rank": 5,
+  "prev_rank": 5,
+  "rank": 12,
   "raw": {
-   "s1_stars_gain": 3325,
-   "s2_fork_delta": null,
-   "s2_forks": 1132,
-   "s3_closed_issues": 185,
-   "s3_merged_prs": 475,
-   "s3_pr_authors": 198,
+   "s1_stars_gain": 2180,
+   "s2_fork_delta": 328,
+   "s2_forks": 1460,
+   "s3_closed_issues": 165,
+   "s3_merged_prs": 507,
+   "s3_pr_authors": 177,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -90,14 +102,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1407972121,
-  "star_rank": 28,
+  "star_rank": 58,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-12-05"
+  "week": "2026-12-12"
  },
  "mentions": {
   "week": {
@@ -111,58 +123,71 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 1
+   "weeks": 2
   }
  },
  "repo_id": 1407972121,
- "topics": [],
+ "topics": [
+  "blackwell",
+  "cuda",
+  "llm-inference",
+  "local-llm",
+  "moe",
+  "nvidia"
+ ],
  "trend": [
   {
    "avg": "—",
    "key": "종합 순위",
-   "now": "5위",
-   "prev": "—"
+   "now": "12위",
+   "prev": "5위"
   },
   {
    "avg": "—",
    "key": "지수",
-   "now": "79.9",
-   "prev": "—"
+   "now": "77.4",
+   "prev": "79.9"
   },
   {
    "avg": "—",
    "key": "스타 증가",
-   "now": "3,325",
-   "prev": "—"
+   "now": "2,180",
+   "prev": "3,325"
   },
   {
    "avg": "—",
    "key": "머지 PR",
-   "now": "475",
-   "prev": "—"
+   "now": "507",
+   "prev": "475"
   },
   {
    "avg": "—",
    "key": "PR 작성자",
-   "now": "198",
-   "prev": "—"
+   "now": "177",
+   "prev": "198"
   },
   {
    "avg": "—",
    "key": "닫힌 이슈",
-   "now": "185",
-   "prev": "—"
+   "now": "165",
+   "prev": "185"
   },
   {
    "avg": "—",
    "key": "HN·GeekNews 글",
    "now": "0",
-   "prev": "—"
+   "prev": "0"
   },
   {
    "avg": "—",
    "key": "포크 (누적)",
-   "now": "1,132",
+   "now": "1,460",
+   "prev": "1,132"
+  },
+  {
+   "avg": "—",
+   "key": "포크 증가",
+   "now": "328",
    "prev": "—"
   }
  ]

@@ -41,35 +41,48 @@
    "index": 78.84,
    "rank": 6,
    "week": "2026-12-05"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 17.66,
+    "s2": 16.53,
+    "s3": 32.63,
+    "s4": 0.0,
+    "s5": 20.57
+   },
+   "index": 87.39,
+   "rank": 3,
+   "week": "2026-12-12"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 9.2개",
+   "big": "스타 100개당 포크 9.1개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 161개 중 89위.",
+   "text": "포크 증가가 있는 후보 163개 중 90위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 64명",
+   "big": "PR 작성자 44명",
    "id": "I4",
    "signal": "s3",
    "text": "",
    "title": "기여 폭"
   },
   {
-   "big": "3주 HN 1건 · 2점",
+   "big": "언급 점수의 100.0%가 글 하나",
    "id": "I5",
    "signal": "s5",
-   "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
+   "text": "글 하나가 이번 주 언급 신호를 만들었습니다.",
    "title": "언급"
   },
   {
-   "big": "7위 → 6위",
+   "big": "6위 → 3위",
    "id": "I7",
    "signal": "index",
-   "text": "3주 최고 2위(11-21 주), 최저 7위(11-28 주).",
+   "text": "4주 최고 2위(11-21 주), 최저 7위(11-28 주).",
    "title": "순위 이동"
   }
  ],
@@ -79,64 +92,64 @@
   "backfilled": false,
   "category": "AI 앱·서비스",
   "contrib": {
-   "s1": 18.63,
-   "s2": 17.54,
-   "s3": 32.54,
+   "s1": 17.66,
+   "s2": 16.53,
+   "s3": 32.63,
    "s4": 0.0,
-   "s5": 10.12
+   "s5": 20.57
   },
   "full_name": "ersinkoc/phonebox",
-  "index": 78.84,
+  "index": 87.39,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 86.93,
-   "s2": 81.88,
-   "s3": 91.12,
+   "s1": 82.41,
+   "s2": 77.16,
+   "s3": 91.37,
    "s4": null,
-   "s5": 47.24
+   "s5": 95.98
   },
-  "prev_rank": 7,
-  "rank": 6,
+  "prev_rank": 6,
+  "rank": 3,
   "raw": {
-   "s1_stars_gain": 3341,
-   "s2_fork_delta": 308,
-   "s2_forks": 1567,
-   "s3_closed_issues": 129,
-   "s3_merged_prs": 195,
-   "s3_pr_authors": 64,
+   "s1_stars_gain": 2880,
+   "s2_fork_delta": 263,
+   "s2_forks": 1830,
+   "s3_closed_issues": 131,
+   "s3_merged_prs": 243,
+   "s3_pr_authors": 44,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
-   "s5_gn_points": 0,
-   "s5_gn_topics": 0,
+   "s5_gn_points": 10,
+   "s5_gn_topics": 1,
    "s5_hn_points": 0,
    "s5_hn_stories": 0
   },
   "repo_id": 1449548089,
-  "star_rank": 27,
+  "star_rank": 36,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-12-05"
+  "week": "2026-12-12"
  },
  "mentions": {
   "week": {
-   "gn_points": 0,
-   "gn_topics": 0,
+   "gn_points": 10,
+   "gn_topics": 1,
    "hn_points": 0,
    "hn_stories": 0
   },
   "window": {
-   "gn_points": 0,
-   "gn_topics": 0,
+   "gn_points": 10,
+   "gn_topics": 1,
    "hn_points": 2,
    "hn_stories": 1,
-   "weeks": 3
+   "weeks": 4
   }
  },
  "repo_id": 1449548089,
@@ -161,58 +174,58 @@
  ],
  "trend": [
   {
-   "avg": "4위",
+   "avg": "5위",
    "key": "종합 순위",
-   "now": "6위",
-   "prev": "7위"
+   "now": "3위",
+   "prev": "6위"
   },
   {
-   "avg": "84.5",
+   "avg": "82.6",
    "key": "지수",
-   "now": "78.8",
-   "prev": "77.6"
+   "now": "87.4",
+   "prev": "78.8"
   },
   {
-   "avg": "3,908",
+   "avg": "3,719",
    "key": "스타 증가",
-   "now": "3,341",
-   "prev": "4,290"
+   "now": "2,880",
+   "prev": "3,341"
   },
   {
-   "avg": "230",
+   "avg": "218",
    "key": "머지 PR",
-   "now": "195",
-   "prev": "224"
+   "now": "243",
+   "prev": "195"
   },
   {
-   "avg": "33",
+   "avg": "43",
    "key": "PR 작성자",
-   "now": "64",
-   "prev": "17"
+   "now": "44",
+   "prev": "64"
   },
   {
-   "avg": "148",
+   "avg": "142",
    "key": "닫힌 이슈",
-   "now": "129",
-   "prev": "178"
+   "now": "131",
+   "prev": "129"
   },
   {
    "avg": "0",
    "key": "HN·GeekNews 글",
-   "now": "0",
+   "now": "1",
    "prev": "0"
   },
   {
-   "avg": "1,094",
+   "avg": "1,252",
    "key": "포크 (누적)",
-   "now": "1,567",
-   "prev": "1,259"
+   "now": "1,830",
+   "prev": "1,567"
   },
   {
-   "avg": "—",
+   "avg": "319",
    "key": "포크 증가",
-   "now": "308",
-   "prev": "330"
+   "now": "263",
+   "prev": "308"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "category": "에이전트 프레임워크",
- "description": "ARTEX - AI autonomous penetration testing system (English translation; upstream: Autumn-27/ARTEX, AGPL-3.0)",
+ "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
  "full_name": "BaaRai/ARTEX",
  "history": [
   {
@@ -67,21 +67,34 @@
    "index": 93.88,
    "rank": 1,
    "week": "2026-12-05"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 20.89,
+    "s2": 21.43,
+    "s3": 31.11,
+    "s4": 0.0,
+    "s5": 20.67
+   },
+   "index": 94.1,
+   "rank": 1,
+   "week": "2026-12-12"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 42.5개",
+   "big": "스타 100개당 포크 33.6개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 161개 중 3위 — 직접 고쳐 쓰려는 수요가 큰 편입니다.",
+   "text": "포크 증가가 있는 후보 163개 중 3위 — 직접 고쳐 쓰려는 수요가 큰 편입니다.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 56명",
+   "big": "PR 작성자 47명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 4명 — 기여하는 사람이 늘고 있습니다.",
+   "text": "4주 전 28명, 6주 첫 주 4명 — 기여하는 사람이 늘고 있습니다.",
    "title": "기여 폭"
   },
   {
@@ -92,10 +105,10 @@
    "title": "언급"
   },
   {
-   "big": "4위 → 1위",
+   "big": "1위 → 1위",
    "id": "I7",
    "signal": "index",
-   "text": "5주 최고 1위(이번 주), 최저 89위(11-08 주).",
+   "text": "6주 최고 1위(이번 주), 최저 89위(11-08 주).",
    "title": "순위 이동"
   }
  ],
@@ -105,70 +118,71 @@
   "backfilled": false,
   "category": "에이전트 프레임워크",
   "contrib": {
-   "s1": 20.24,
+   "s1": 20.89,
    "s2": 21.43,
-   "s3": 31.08,
+   "s3": 31.11,
    "s4": 0.0,
-   "s5": 21.13
+   "s5": 20.67
   },
   "full_name": "BaaRai/ARTEX",
-  "index": 93.88,
+  "index": 94.1,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 94.47,
+   "s1": 97.49,
    "s2": 100.0,
-   "s3": 87.02,
+   "s3": 87.1,
    "s4": null,
-   "s5": 98.62
+   "s5": 96.48
   },
-  "prev_rank": 4,
+  "prev_rank": 1,
   "rank": 1,
   "raw": {
-   "s1_stars_gain": 6021,
-   "s2_fork_delta": 2561,
-   "s2_forks": 14345,
-   "s3_closed_issues": 49,
-   "s3_merged_prs": 170,
-   "s3_pr_authors": 56,
+   "s1_stars_gain": 8067,
+   "s2_fork_delta": 2711,
+   "s2_forks": 17056,
+   "s3_closed_issues": 55,
+   "s3_merged_prs": 191,
+   "s3_pr_authors": 47,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
-   "s5_gn_points": 0,
-   "s5_gn_topics": 0,
-   "s5_hn_points": 211,
-   "s5_hn_stories": 1
+   "s5_gn_points": 13,
+   "s5_gn_topics": 1,
+   "s5_hn_points": 0,
+   "s5_hn_stories": 0
   },
   "repo_id": 1410961834,
-  "star_rank": 12,
+  "star_rank": 6,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-12-05"
+  "week": "2026-12-12"
  },
  "mentions": {
   "week": {
-   "gn_points": 0,
-   "gn_topics": 0,
-   "hn_points": 211,
-   "hn_stories": 1
+   "gn_points": 13,
+   "gn_topics": 1,
+   "hn_points": 0,
+   "hn_stories": 0
   },
   "window": {
-   "gn_points": 0,
-   "gn_topics": 0,
+   "gn_points": 13,
+   "gn_topics": 1,
    "hn_points": 215,
    "hn_stories": 3,
-   "weeks": 5
+   "weeks": 6
   }
  },
  "repo_id": 1410961834,
  "topics": [
   "ai",
   "ai-agents",
+  "artex",
   "autonomous-agents",
   "bug-bounty",
   "docker",
@@ -181,7 +195,6 @@
   "pentest",
   "postgresql",
   "rea",
-  "react",
   "red-team",
   "security",
   "security-automation",
@@ -190,58 +203,58 @@
  ],
  "trend": [
   {
-   "avg": "24위",
+   "avg": "2위",
    "key": "종합 순위",
    "now": "1위",
-   "prev": "4위"
+   "prev": "1위"
   },
   {
-   "avg": "78.0",
+   "avg": "88.3",
    "key": "지수",
-   "now": "93.9",
-   "prev": "83.4"
+   "now": "94.1",
+   "prev": "93.9"
   },
   {
-   "avg": "7,843",
+   "avg": "8,916",
    "key": "스타 증가",
-   "now": "6,021",
-   "prev": "8,616"
+   "now": "8,067",
+   "prev": "6,021"
   },
   {
-   "avg": "125",
+   "avg": "149",
    "key": "머지 PR",
-   "now": "170",
-   "prev": "176"
+   "now": "191",
+   "prev": "170"
   },
   {
-   "avg": "28",
+   "avg": "41",
    "key": "PR 작성자",
-   "now": "56",
-   "prev": "46"
+   "now": "47",
+   "prev": "56"
   },
   {
-   "avg": "30",
+   "avg": "42",
    "key": "닫힌 이슈",
-   "now": "49",
-   "prev": "43"
+   "now": "55",
+   "prev": "49"
   },
   {
-   "avg": "0",
+   "avg": "1",
    "key": "HN·GeekNews 글",
    "now": "1",
-   "prev": "0"
+   "prev": "1"
   },
   {
-   "avg": "7,158",
+   "avg": "10,292",
    "key": "포크 (누적)",
-   "now": "14,345",
-   "prev": "11,784"
+   "now": "17,056",
+   "prev": "14,345"
   },
   {
-   "avg": "3,325",
+   "avg": "3,134",
    "key": "포크 증가",
-   "now": "2,561",
-   "prev": "2,653"
+   "now": "2,711",
+   "prev": "2,561"
   }
  ]
 }

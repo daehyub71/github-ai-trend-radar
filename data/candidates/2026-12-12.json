@@ -1,0 +1,1402 @@
+[
+ {
+  "full_name": "stablyai/orca",
+  "gain": 19057,
+  "gain_rank": 1,
+  "id": 1183888342,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "ccch1mneyyy/dsh-Go",
+  "gain": 17172,
+  "gain_rank": 2,
+  "id": 1432967563,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "wrong-nebula/sculta",
+  "gain": 13936,
+  "gain_rank": 3,
+  "id": 1481116531,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "heygen-com/hyperframes",
+  "gain": 11593,
+  "gain_rank": 4,
+  "id": 1177402105,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "BitterSecurity/Decepticon",
+  "gain": 9083,
+  "gain_rank": 5,
+  "id": 997390194,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "BaaRai/ARTEX",
+  "gain": 8067,
+  "gain_rank": 6,
+  "id": 1410961834,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "pingdotgg/t3code",
+  "gain": 7964,
+  "gain_rank": 7,
+  "id": 1153130349,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "morluto/rea",
+  "gain": 7799,
+  "gain_rank": 8,
+  "id": 1209966933,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "mattpocock/skills",
+  "gain": 7450,
+  "gain_rank": 9,
+  "id": 1148788086,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "DietrichGebert/ponytail",
+  "gain": 6733,
+  "gain_rank": 10,
+  "id": 1266797999,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "saadkamal/opensky",
+  "gain": 5851,
+  "gain_rank": 11,
+  "id": 1496974666,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "mksglu/context-mode",
+  "gain": 5600,
+  "gain_rank": 12,
+  "id": 1164477708,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "chaonengluo1999-prog/mmrt",
+  "gain": 5353,
+  "gain_rank": 13,
+  "id": 1444126358,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "gary23w/f-ck_data_brokers",
+  "gain": 5290,
+  "gain_rank": 14,
+  "id": 1473500322,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Niko1221/Strata",
+  "gain": 5250,
+  "gain_rank": 15,
+  "id": 1385946301,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "PopostAI/popost",
+  "gain": 5165,
+  "gain_rank": 16,
+  "id": 1463802251,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "magnitudedev/magnitude",
+  "gain": 4763,
+  "gain_rank": 17,
+  "id": 1267145484,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "ACE-Music/ACE-Music-V1-Flash",
+  "gain": 4522,
+  "gain_rank": 18,
+  "id": 1492178819,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "obra/superpowers",
+  "gain": 4316,
+  "gain_rank": 19,
+  "id": 1073224795,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "tt-a1i/archify",
+  "gain": 4163,
+  "gain_rank": 20,
+  "id": 1211139949,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "hindsightai/hindsight",
+  "gain": 4083,
+  "gain_rank": 21,
+  "id": 1086419061,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "shanraisshan/claude-code-best-practice",
+  "gain": 4026,
+  "gain_rank": 22,
+  "id": 1087192965,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "deepseek-ai/deepseek-harness",
+  "gain": 3981,
+  "gain_rank": 23,
+  "id": 1333065091,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "debpalash/VoiceStudio",
+  "gain": 3931,
+  "gain_rank": 24,
+  "id": 1206390571,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "NousResearch/hermes-agent",
+  "gain": 3914,
+  "gain_rank": 25,
+  "id": 1024554267,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "affaan-m/ECC",
+  "gain": 3608,
+  "gain_rank": 26,
+  "id": 1136590548,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "openai/plugins",
+  "gain": 3503,
+  "gain_rank": 27,
+  "id": 1172963839,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "VoltAgent/awesome-design-md",
+  "gain": 3400,
+  "gain_rank": 28,
+  "id": 1197515131,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "cloudflare/security-audit-skill",
+  "gain": 3342,
+  "gain_rank": 29,
+  "id": 1273427276,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "wide-trace/open-higgsfield",
+  "gain": 3169,
+  "gain_rank": 30,
+  "id": 1346970181,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Ebony-Vinyl/dsh-our-free-model",
+  "gain": 3004,
+  "gain_rank": 31,
+  "id": 1385896447,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "kingcharleslzy-ai/dsh-purge",
+  "gain": 2964,
+  "gain_rank": 32,
+  "id": 1421822085,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "VUILabsAI/Luna-Translator",
+  "gain": 2917,
+  "gain_rank": 33,
+  "id": 1436894722,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "cursor/plugins",
+  "gain": 2895,
+  "gain_rank": 34,
+  "id": 1140229822,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "microsoft/FreeHand",
+  "gain": 2888,
+  "gain_rank": 35,
+  "id": 1461163610,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "ersinkoc/phonebox",
+  "gain": 2880,
+  "gain_rank": 36,
+  "id": 1449548089,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "pbakaus/impeccable",
+  "gain": 2855,
+  "gain_rank": 37,
+  "id": 1097346685,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "gain": 2848,
+  "gain_rank": 38,
+  "id": 1106996539,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Leonxlnx/taste-skill",
+  "gain": 2782,
+  "gain_rank": 39,
+  "id": 1162099055,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "51bodila/all-uncensored-ai",
+  "gain": 2720,
+  "gain_rank": 40,
+  "id": 1491559010,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "msitarzewski/agency-agents",
+  "gain": 2702,
+  "gain_rank": 41,
+  "id": 1075372545,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "blader/humanizer",
+  "gain": 2665,
+  "gain_rank": 42,
+  "id": 1136666433,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Graphify-Labs/graphify",
+  "gain": 2662,
+  "gain_rank": 43,
+  "id": 1200597263,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "koala73/worldmonitor",
+  "gain": 2604,
+  "gain_rank": 44,
+  "id": 1130564872,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "OpenMontageInc/OpenMontage",
+  "gain": 2580,
+  "gain_rank": 45,
+  "id": 1195360525,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "anthropics/skills",
+  "gain": 2571,
+  "gain_rank": 46,
+  "id": 1061953414,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Leonxlnx/cinetic",
+  "gain": 2566,
+  "gain_rank": 47,
+  "id": 1393935935,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Panniantong/Agent-Reach",
+  "gain": 2463,
+  "gain_rank": 48,
+  "id": 1165277268,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "heydamir/unslop",
+  "gain": 2435,
+  "gain_rank": 49,
+  "id": 1438623288,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "yetone/magpie",
+  "gain": 2421,
+  "gain_rank": 50,
+  "id": 1383809012,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "firecrawl/firecrawl",
+  "gain": 2405,
+  "gain_rank": 51,
+  "id": 787076358,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "lemomo-ai/lemo-opuscar",
+  "gain": 2365,
+  "gain_rank": 52,
+  "id": 1389011744,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "tashfeenahmed/freellmapi",
+  "gain": 2364,
+  "gain_rank": 53,
+  "id": 1217040185,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "openai/math",
+  "gain": 2342,
+  "gain_rank": 54,
+  "id": 1407950271,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Alishahryar1/free-claude-code",
+  "gain": 2274,
+  "gain_rank": 55,
+  "id": 1144520675,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "experientiallabs/experiential",
+  "gain": 2241,
+  "gain_rank": 56,
+  "id": 1279659344,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "janestreet/agent_skills",
+  "gain": 2219,
+  "gain_rank": 57,
+  "id": 1444573070,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "jesdga95/basalt",
+  "gain": 2180,
+  "gain_rank": 58,
+  "id": 1407972121,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "mvanhorn/last30days-skill",
+  "gain": 2173,
+  "gain_rank": 59,
+  "id": 1140843380,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "storytold/craft-anything",
+  "gain": 2156,
+  "gain_rank": 60,
+  "id": 1440956372,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "HKUDS/Game-Anything",
+  "gain": 2145,
+  "gain_rank": 61,
+  "id": 1485412935,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "RinDig/icm-architect",
+  "gain": 2113,
+  "gain_rank": 62,
+  "id": 1304957651,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "anomalyco/opencode",
+  "gain": 2061,
+  "gain_rank": 63,
+  "id": 975734319,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "farion1231/cc-switch",
+  "gain": 2045,
+  "gain_rank": 64,
+  "id": 1031912724,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "google-research/harness2",
+  "gain": 2039,
+  "gain_rank": 65,
+  "id": 1407951147,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "JuneYaooo/rea-video",
+  "gain": 1978,
+  "gain_rank": 66,
+  "id": 1438661890,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "elementalsouls/Claude-BugHunter",
+  "gain": 1950,
+  "gain_rank": 67,
+  "id": 1229774092,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "emilkowalski/skills",
+  "gain": 1940,
+  "gain_rank": 68,
+  "id": 1183325896,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "jub0t/Concat",
+  "gain": 1936,
+  "gain_rank": 69,
+  "id": 1346499044,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "anomalyco/rune",
+  "gain": 1927,
+  "gain_rank": 70,
+  "id": 1429303647,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "multica-ai/andrej-karpathy-skills",
+  "gain": 1922,
+  "gain_rank": 71,
+  "id": 1142983825,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "HKUDS/CLI-Anything",
+  "gain": 1919,
+  "gain_rank": 72,
+  "id": 1176011916,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "KeygraphHQ/shannon",
+  "gain": 1899,
+  "gain_rank": 73,
+  "id": 1065059442,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "paperclipai/paperclip",
+  "gain": 1879,
+  "gain_rank": 74,
+  "id": 1170821064,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "alesha-pro/llm.asm",
+  "gain": 1875,
+  "gain_rank": 75,
+  "id": 1471422729,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "PurpleDoubleD/locally-uncensored",
+  "gain": 1857,
+  "gain_rank": 76,
+  "id": 1191052193,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "AlexsJones/llmfit",
+  "gain": 1845,
+  "gain_rank": 77,
+  "id": 1158588224,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Nutlope/hallmark",
+  "gain": 1843,
+  "gain_rank": 78,
+  "id": 1222917575,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "abhinavxd/libredesk",
+  "gain": 1797,
+  "gain_rank": 79,
+  "id": 799527113,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "microsoft/markitdown",
+  "gain": 1736,
+  "gain_rank": 80,
+  "id": 888092115,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "gamedev-skills/awesome-gamedev-agent-skills",
+  "gain": 1725,
+  "gain_rank": 81,
+  "id": 1278883735,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "kajisho5/ffmpeg-skill",
+  "gain": 1719,
+  "gain_rank": 82,
+  "id": 1356077516,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "h4ckf0r0day/obscura",
+  "gain": 1683,
+  "gain_rank": 83,
+  "id": 1209343409,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "DeadInternetStudios/100x-engineer-skill",
+  "gain": 1681,
+  "gain_rank": 84,
+  "id": 1468649172,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "thesysdev/openui",
+  "gain": 1641,
+  "gain_rank": 85,
+  "id": 897268988,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "arjun988/blender-skills",
+  "gain": 1638,
+  "gain_rank": 86,
+  "id": 1289817225,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "clipy-recorder/clipy",
+  "gain": 1626,
+  "gain_rank": 87,
+  "id": 1467736489,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "usemoss/moss",
+  "gain": 1588,
+  "gain_rank": 88,
+  "id": 1069927724,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "hugohe3/ppt-master",
+  "gain": 1585,
+  "gain_rank": 89,
+  "id": 1113573066,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "mrnote-ai/MRNote",
+  "gain": 1524,
+  "gain_rank": 90,
+  "id": 1480724426,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "addyosmani/agent-skills",
+  "gain": 1513,
+  "gain_rank": 91,
+  "id": 1158722119,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "career-ops-hq/career-ops",
+  "gain": 1458,
+  "gain_rank": 92,
+  "id": 1201476594,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "cheaper-inference/OmniRoute",
+  "gain": 1450,
+  "gain_rank": 93,
+  "id": 1157102282,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "JuliusBrussee/caveman",
+  "gain": 1432,
+  "gain_rank": 94,
+  "id": 1201173969,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "zhishile/codex-auth-helper",
+  "gain": 1428,
+  "gain_rank": 95,
+  "id": 1256690992,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "shiyu-coder/Kronos",
+  "gain": 1423,
+  "gain_rank": 96,
+  "id": 1011567289,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "anshpay/simbox",
+  "gain": 1396,
+  "gain_rank": 97,
+  "id": 1488390077,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "cathrynlavery/diagram-design",
+  "gain": 1384,
+  "gain_rank": 98,
+  "id": 1212769188,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "garrytan/gstack",
+  "gain": 1340,
+  "gain_rank": 99,
+  "id": 1179264259,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Vincentwei1021/video-shotcraft",
+  "gain": 1329,
+  "gain_rank": 100,
+  "id": 1305663861,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "coreyhaines31/marketingskills",
+  "gain": 1318,
+  "gain_rank": 101,
+  "id": 1135212071,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "remotion-dev/remotion",
+  "gain": 1305,
+  "gain_rank": 102,
+  "id": 274495425,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "erkamyaman/rust-anything",
+  "gain": 1304,
+  "gain_rank": 103,
+  "id": 1459971684,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "yikart/AiToEarn",
+  "gain": 1291,
+  "gain_rank": 104,
+  "id": 937970237,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "HKUDS/DeepTutor",
+  "gain": 1271,
+  "gain_rank": 105,
+  "id": 1124219907,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "openai/codex",
+  "gain": 1241,
+  "gain_rank": 106,
+  "id": 965415649,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "JustVugg/colibri",
+  "gain": 1231,
+  "gain_rank": 107,
+  "id": 1286080397,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Zaneris/passenger",
+  "gain": 1217,
+  "gain_rank": 108,
+  "id": 1414867785,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "ethanplusai/sellbird",
+  "gain": 1192,
+  "gain_rank": 109,
+  "id": 1179388779,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "xerj-org/xerj",
+  "gain": 1172,
+  "gain_rank": 110,
+  "id": 1284653133,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "CopilotKit/OpenBot",
+  "gain": 1142,
+  "gain_rank": 111,
+  "id": 1336502227,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "tangency-labs/solidcraft",
+  "gain": 1141,
+  "gain_rank": 112,
+  "id": 1409246014,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "antigravity-cn-community/Antigravity-Chinese-Localization",
+  "gain": 1140,
+  "gain_rank": 113,
+  "id": 1248716248,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "citrolabs/ego-lite",
+  "gain": 1131,
+  "gain_rank": 114,
+  "id": 1212503250,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Gathin23/cleanyourtv",
+  "gain": 1131,
+  "gain_rank": 115,
+  "id": 1423101235,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "apify/apify-mcp-server",
+  "gain": 1123,
+  "gain_rank": 116,
+  "id": 911256711,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Comfy-Org/ComfyUI",
+  "gain": 1107,
+  "gain_rank": 117,
+  "id": 589831718,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "obsidianmd/obsidian-skills",
+  "gain": 1093,
+  "gain_rank": 118,
+  "id": 1126947080,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "github/spec-kit",
+  "gain": 1091,
+  "gain_rank": 119,
+  "id": 1042367133,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "p-e-w/heretic",
+  "gain": 1087,
+  "gain_rank": 120,
+  "id": 1061041576,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Zen-Labs-Corp/hatamoto",
+  "gain": 1084,
+  "gain_rank": 121,
+  "id": 1435216227,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "openai/skills",
+  "gain": 1052,
+  "gain_rank": 122,
+  "id": 1103643573,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "EL4CTEO/blender-skills",
+  "gain": 1045,
+  "gain_rank": 123,
+  "id": 1419708427,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "usestrix/strix",
+  "gain": 1042,
+  "gain_rank": 124,
+  "id": 1032808806,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "THU-MAIC/OpenMAIC",
+  "gain": 1040,
+  "gain_rank": 125,
+  "id": 1178737655,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "storytold/photocraft",
+  "gain": 1023,
+  "gain_rank": 126,
+  "id": 1398080271,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "storytold/pdfcraft",
+  "gain": 1016,
+  "gain_rank": 127,
+  "id": 1398086162,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "harry0703/MoneyPrinterTurbo",
+  "gain": 1013,
+  "gain_rank": 128,
+  "id": 770153867,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "ayghri/i-have-adhd",
+  "gain": 1011,
+  "gain_rank": 129,
+  "id": 1238120057,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "dickwu/apple-design-skill",
+  "gain": 1011,
+  "gain_rank": 130,
+  "id": 1168827461,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "earendil-works/pi",
+  "gain": 990,
+  "gain_rank": 131,
+  "id": 1035029907,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "ai-job-search-dev/ai-job-search",
+  "gain": 980,
+  "gain_rank": 132,
+  "id": 1185389803,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Jakeschincariol/youtube-agent-skill",
+  "gain": 974,
+  "gain_rank": 133,
+  "id": 1373084533,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+  "gain": 974,
+  "gain_rank": 134,
+  "id": 1350978527,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "vercel-labs/skills",
+  "gain": 954,
+  "gain_rank": 135,
+  "id": 1134543109,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "GoogleChrome/modern-web-guidance",
+  "gain": 935,
+  "gain_rank": 136,
+  "id": 1189825116,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Shubhamsaboo/awesome-llm-apps",
+  "gain": 935,
+  "gain_rank": 137,
+  "id": 793375104,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "amosblomqvist/learnharness",
+  "gain": 934,
+  "gain_rank": 138,
+  "id": 1422597771,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "patch-gg/pixelfx",
+  "gain": 934,
+  "gain_rank": 139,
+  "id": 1439372976,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "ollama/ollama",
+  "gain": 933,
+  "gain_rank": 140,
+  "id": 658928958,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "t8y2/dbx",
+  "gain": 910,
+  "gain_rank": 141,
+  "id": 1224172037,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "cjpais/Handy",
+  "gain": 901,
+  "gain_rank": 142,
+  "id": 931888694,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "genspark-ai/genoffice",
+  "gain": 893,
+  "gain_rank": 143,
+  "id": 1318187016,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "milind-soni/OpenMausBot",
+  "gain": 887,
+  "gain_rank": 144,
+  "id": 1331261687,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "thedotmack/claude-mem",
+  "gain": 869,
+  "gain_rank": 145,
+  "id": 1048065319,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "n8n-io/n8n",
+  "gain": 867,
+  "gain_rank": 146,
+  "id": 193215554,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "D4Vinci/Scrapling",
+  "gain": 863,
+  "gain_rank": 147,
+  "id": 872119017,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "jingyaogong/minimind",
+  "gain": 860,
+  "gain_rank": 148,
+  "id": 834369920,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "baidu/Unlimited-SVG",
+  "gain": 847,
+  "gain_rank": 149,
+  "id": 1471167766,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "nexu-io/open-design",
+  "gain": 846,
+  "gain_rank": 150,
+  "id": 1223170290,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "dimthink/PriceAI",
+  "gain": 840,
+  "gain_rank": 151,
+  "id": 1233142602,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "KnowifyLab/Understand-Anything",
+  "gain": 839,
+  "gain_rank": 152,
+  "id": 1182081931,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "rtk-ai/rtk",
+  "gain": 831,
+  "gain_rank": 153,
+  "id": 1139971460,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "elysia395/dsh-wallpaper-engine",
+  "gain": 828,
+  "gain_rank": 154,
+  "id": 1336114531,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "heartleo/zlib",
+  "gain": 815,
+  "gain_rank": 155,
+  "id": 1206531299,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "openclaw/openclaw",
+  "gain": 800,
+  "gain_rank": 156,
+  "id": 1103012935,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "multica-ai/multica",
+  "gain": 797,
+  "gain_rank": 157,
+  "id": 1133707766,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Anil-matcha/Open-Generative-AI",
+  "gain": 794,
+  "gain_rank": 158,
+  "id": 638513786,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "google/elephant-goldfish-model",
+  "gain": 767,
+  "gain_rank": 159,
+  "id": 1368596582,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Jakeschincariol/day-trader-skill",
+  "gain": 764,
+  "gain_rank": 160,
+  "id": 1427126014,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Donchitos/Claude-Code-Game-Studios",
+  "gain": 757,
+  "gain_rank": 161,
+  "id": 1155965274,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "AgriciDaniel/claude-seo",
+  "gain": 756,
+  "gain_rank": 162,
+  "id": 1152014594,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "anthropics/claude-code",
+  "gain": 756,
+  "gain_rank": 163,
+  "id": 937253475,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "AgenticOrgLab/ExecOrchestra",
+  "gain": 752,
+  "gain_rank": 164,
+  "id": 1455261455,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "WhiteBr1ck/agy-powertools",
+  "gain": 741,
+  "gain_rank": 165,
+  "id": 1460598165,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Jakeschincariol/instagram-agent-skill",
+  "gain": 740,
+  "gain_rank": 166,
+  "id": 1368447577,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "jlcodes99/cockpit-tools",
+  "gain": 732,
+  "gain_rank": 167,
+  "id": 1135492298,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "irinabuht12-oss/google-ads-meta-ads-mcp",
+  "gain": 730,
+  "gain_rank": 168,
+  "id": 1202492868,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "anomalyco/hex",
+  "gain": 729,
+  "gain_rank": 169,
+  "id": 1304469751,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Imbad0202/academic-research-skills",
+  "gain": 722,
+  "gain_rank": 170,
+  "id": 1167300963,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "MengTo/Skills",
+  "gain": 719,
+  "gain_rank": 171,
+  "id": 1148744000,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "zhouxiaoka/autoclip",
+  "gain": 709,
+  "gain_rank": 172,
+  "id": 1015815983,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "K-Dense-AI/scientific-agent-skills",
+  "gain": 708,
+  "gain_rank": 173,
+  "id": 1079456184,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "robbietilton/Editroom",
+  "gain": 708,
+  "gain_rank": 174,
+  "id": 1459487673,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "meta/astryx",
+  "gain": 701,
+  "gain_rank": 175,
+  "id": 1131202426,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "herdrdev/herdr",
+  "gain": 700,
+  "gain_rank": 176,
+  "id": 1193909050,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "nexu-io/openmotion",
+  "gain": 698,
+  "gain_rank": 177,
+  "id": 1235403234,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Yuan1z0825/nature-skills",
+  "gain": 698,
+  "gain_rank": 178,
+  "id": 1219596233,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "wheresryan22/anatomy",
+  "gain": 684,
+  "gain_rank": 179,
+  "id": 1410124849,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "DuarteSantos8/openGym",
+  "gain": 683,
+  "gain_rank": 180,
+  "id": 1305213943,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "andrewyng/openworker",
+  "gain": 680,
+  "gain_rank": 181,
+  "id": 1306128367,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "ruvnet/RuView",
+  "gain": 670,
+  "gain_rank": 182,
+  "id": 997737944,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "bilawalsidhu/gods-eye-view",
+  "gain": 662,
+  "gain_rank": 183,
+  "id": 1277471539,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "open-webui/open-webui",
+  "gain": 660,
+  "gain_rank": 184,
+  "id": 701547123,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "TauricResearch/TradingAgents",
+  "gain": 659,
+  "gain_rank": 185,
+  "id": 909213664,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "SnailSploit/Claude-Red",
+  "gain": 653,
+  "gain_rank": 186,
+  "id": 1172273835,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "google-gemini/demolab",
+  "gain": 647,
+  "gain_rank": 187,
+  "id": 1426842914,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "brianlee0113/hire-your-mck",
+  "gain": 646,
+  "gain_rank": 188,
+  "id": 1448751736,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "KKKKhazix/khazix-skills",
+  "gain": 640,
+  "gain_rank": 189,
+  "id": 1202599845,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "microsoft/Agensh",
+  "gain": 631,
+  "gain_rank": 190,
+  "id": 1348005664,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "eternity4719/HowToLiveBetter",
+  "gain": 629,
+  "gain_rank": 191,
+  "id": 1359648985,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "EL4CTEO/fast-anything",
+  "gain": 628,
+  "gain_rank": 192,
+  "id": 1466635339,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "google-labs-code/stitch-skills",
+  "gain": 628,
+  "gain_rank": 193,
+  "id": 1135847870,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "ruvnet/ruflo",
+  "gain": 619,
+  "gain_rank": 194,
+  "id": 995029641,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "rohitg00/ai-engineering-from-scratch",
+  "gain": 618,
+  "gain_rank": 195,
+  "id": 1185590488,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "microsoft/ai-agents-for-beginners",
+  "gain": 610,
+  "gain_rank": 196,
+  "id": 895508656,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Ryze-AI-Adgent/marketing-engineering-skills",
+  "gain": 605,
+  "gain_rank": 197,
+  "id": 1138946494,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "Taku-OS/taku-os",
+  "gain": 600,
+  "gain_rank": 198,
+  "id": 1462376421,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "HBAI-Ltd/Toonflow-app",
+  "gain": 599,
+  "gain_rank": 199,
+  "id": 1145022970,
+  "reason": "gain_top"
+ },
+ {
+  "full_name": "shadcn-ui/ui",
+  "gain": 599,
+  "gain_rank": 200,
+  "id": 585146387,
+  "reason": "gain_top"
+ }
+]

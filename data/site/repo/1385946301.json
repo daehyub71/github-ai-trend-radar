@@ -1,6 +1,6 @@
 {
  "category": "로컬 LLM 실행",
- "description": "Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.",
+ "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
  "full_name": "Niko1221/Strata",
  "history": [
   {
@@ -145,35 +145,48 @@
    "index": 66.7,
    "rank": 27,
    "week": "2026-12-05"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 19.92,
+    "s2": 19.18,
+    "s3": 25.66,
+    "s4": 0.0,
+    "s5": 9.91
+   },
+   "index": 74.67,
+   "rank": 16,
+   "week": "2026-12-12"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 10.2개",
+   "big": "스타 100개당 포크 7.9개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 161개 중 82위.",
+   "text": "포크 증가가 있는 후보 163개 중 101위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 0명",
+   "big": "PR 작성자 8명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 0명, 11주 첫 주 17명.",
+   "text": "4주 전 3명, 12주 첫 주 17명.",
    "title": "기여 폭"
   },
   {
    "big": "이번 주 언급 0건",
    "id": "I5",
    "signal": "s5",
-   "text": "11주 동안 글 4건 · 953점 — 이번 주는 조용했습니다.",
+   "text": "12주 동안 글 4건 · 953점 — 이번 주는 조용했습니다.",
    "title": "언급"
   },
   {
-   "big": "11위 → 27위",
+   "big": "27위 → 16위",
    "id": "I7",
    "signal": "index",
-   "text": "11주 최고 4위(09-27 주), 최저 99위(11-08 주).",
+   "text": "12주 최고 4위(09-27 주), 최저 99위(11-08 주).",
    "title": "순위 이동"
   }
  ],
@@ -183,33 +196,33 @@
   "backfilled": false,
   "category": "로컬 LLM 실행",
   "contrib": {
-   "s1": 21.11,
-   "s2": 20.76,
-   "s3": 14.72,
+   "s1": 19.92,
+   "s2": 19.18,
+   "s3": 25.66,
    "s4": 0.0,
-   "s5": 10.12
+   "s5": 9.91
   },
   "full_name": "Niko1221/Strata",
-  "index": 66.7,
+  "index": 74.67,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 98.49,
-   "s2": 96.88,
-   "s3": 41.21,
+   "s1": 92.96,
+   "s2": 89.51,
+   "s3": 71.86,
    "s4": null,
-   "s5": 47.24
+   "s5": 46.23
   },
-  "prev_rank": 11,
-  "rank": 27,
+  "prev_rank": 27,
+  "rank": 16,
   "raw": {
-   "s1_stars_gain": 9776,
-   "s2_fork_delta": 1002,
-   "s2_forks": 7023,
-   "s3_closed_issues": 340,
-   "s3_merged_prs": 0,
-   "s3_pr_authors": 0,
+   "s1_stars_gain": 5250,
+   "s2_fork_delta": 416,
+   "s2_forks": 7439,
+   "s3_closed_issues": 187,
+   "s3_merged_prs": 16,
+   "s3_pr_authors": 8,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -219,14 +232,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1385946301,
-  "star_rank": 4,
+  "star_rank": 15,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-12-05"
+  "week": "2026-12-12"
  },
  "mentions": {
   "week": {
@@ -240,47 +253,47 @@
    "gn_topics": 1,
    "hn_points": 948,
    "hn_stories": 3,
-   "weeks": 11
+   "weeks": 12
   }
  },
  "repo_id": 1385946301,
  "topics": [],
  "trend": [
   {
-   "avg": "55위",
+   "avg": "37위",
    "key": "종합 순위",
-   "now": "27위",
-   "prev": "11위"
+   "now": "16위",
+   "prev": "27위"
   },
   {
-   "avg": "61.5",
+   "avg": "65.7",
    "key": "지수",
-   "now": "66.7",
-   "prev": "73.7"
+   "now": "74.7",
+   "prev": "66.7"
   },
   {
-   "avg": "2,567",
+   "avg": "4,331",
    "key": "스타 증가",
-   "now": "9,776",
-   "prev": "2,557"
+   "now": "5,250",
+   "prev": "9,776"
   },
   {
    "avg": "8",
    "key": "머지 PR",
-   "now": "0",
-   "prev": "28"
+   "now": "16",
+   "prev": "0"
   },
   {
    "avg": "7",
    "key": "PR 작성자",
-   "now": "0",
-   "prev": "26"
+   "now": "8",
+   "prev": "0"
   },
   {
-   "avg": "215",
+   "avg": "283",
    "key": "닫힌 이슈",
-   "now": "340",
-   "prev": "254"
+   "now": "187",
+   "prev": "340"
   },
   {
    "avg": "0",
@@ -289,16 +302,16 @@
    "prev": "0"
   },
   {
-   "avg": "5,426",
+   "avg": "5,949",
    "key": "포크 (누적)",
-   "now": "7,023",
-   "prev": "6,021"
+   "now": "7,439",
+   "prev": "7,023"
   },
   {
-   "avg": "364",
+   "avg": "524",
    "key": "포크 증가",
-   "now": "1,002",
-   "prev": "464"
+   "now": "416",
+   "prev": "1,002"
   }
  ]
 }

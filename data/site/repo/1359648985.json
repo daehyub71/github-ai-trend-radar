@@ -145,35 +145,48 @@
    "index": 25.9,
    "rank": 186,
    "week": "2026-11-21"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 1.23,
+    "s2": 0.0,
+    "s3": 6.4,
+    "s4": 0.0,
+    "s5": 12.61
+   },
+   "index": 20.24,
+   "rank": 192,
+   "week": "2026-12-12"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 6.0개",
+   "big": "누적 포크 7,070",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 166개 중 148위.",
+   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
    "title": "포크 비율"
   },
   {
    "big": "PR 작성자 0명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 0명, 11주 첫 주 0명.",
+   "text": "4주 전 1명, 12주 첫 주 2명 — 기여하는 사람이 줄었습니다.",
    "title": "기여 폭"
   },
   {
-   "big": "11주 언급 0건",
+   "big": "12주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "159위 → 186위",
+   "big": "192위 (처음)",
    "id": "I7",
    "signal": "index",
-   "text": "11주 최고 41위(10-04 주), 최저 186위(이번 주).",
+   "text": "12주 최고 41위(10-04 주), 최저 192위(이번 주).",
    "title": "순위 이동"
   }
  ],
@@ -183,31 +196,32 @@
   "backfilled": false,
   "category": "에이전트 스킬·프롬프트",
   "contrib": {
-   "s1": 6.21,
-   "s2": 2.34,
-   "s3": 6.85,
+   "s1": 1.23,
+   "s2": 0.0,
+   "s3": 6.4,
    "s4": 0.0,
-   "s5": 10.5
+   "s5": 12.61
   },
   "full_name": "eternity4719/HowToLiveBetter",
-  "index": 25.9,
+  "index": 20.24,
   "missing": [
+   "s2",
    "s4"
   ],
   "pct": {
-   "s1": 29.0,
-   "s2": 10.91,
-   "s3": 19.17,
+   "s1": 4.52,
+   "s2": null,
+   "s3": 14.07,
    "s4": null,
-   "s5": 49.0
+   "s5": 46.23
   },
-  "prev_rank": 159,
-  "rank": 186,
+  "prev_rank": null,
+  "rank": 192,
   "raw": {
-   "s1_stars_gain": 1035,
-   "s2_fork_delta": 62,
-   "s2_forks": 6891,
-   "s3_closed_issues": 1,
+   "s1_stars_gain": 629,
+   "s2_fork_delta": null,
+   "s2_forks": 7070,
+   "s3_closed_issues": 0,
    "s3_merged_prs": 0,
    "s3_pr_authors": 0,
    "s4_dependents": null,
@@ -219,14 +233,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1359648985,
-  "star_rank": 143,
+  "star_rank": 191,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-21"
+  "week": "2026-12-12"
  },
  "mentions": {
   "week": {
@@ -240,65 +254,59 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 11
+   "weeks": 12
   }
  },
  "repo_id": 1359648985,
  "topics": [],
  "trend": [
   {
-   "avg": "124위",
+   "avg": "172위",
    "key": "종합 순위",
-   "now": "186위",
-   "prev": "159위"
+   "now": "192위",
+   "prev": "—"
   },
   {
-   "avg": "43.9",
+   "avg": "30.6",
    "key": "지수",
-   "now": "25.9",
-   "prev": "35.4"
+   "now": "20.2",
+   "prev": "—"
   },
   {
-   "avg": "2,149",
+   "avg": "1,160",
    "key": "스타 증가",
-   "now": "1,035",
-   "prev": "1,286"
+   "now": "629",
+   "prev": "—"
   },
   {
-   "avg": "2",
+   "avg": "0",
    "key": "머지 PR",
    "now": "0",
-   "prev": "1"
+   "prev": "—"
   },
   {
-   "avg": "2",
+   "avg": "0",
    "key": "PR 작성자",
    "now": "0",
-   "prev": "1"
+   "prev": "—"
   },
   {
-   "avg": "4",
+   "avg": "1",
    "key": "닫힌 이슈",
-   "now": "1",
-   "prev": "1"
+   "now": "0",
+   "prev": "—"
   },
   {
    "avg": "0",
    "key": "HN·GeekNews 글",
    "now": "0",
-   "prev": "0"
+   "prev": "—"
   },
   {
-   "avg": "6,751",
+   "avg": "6,860",
    "key": "포크 (누적)",
-   "now": "6,891",
-   "prev": "6,829"
-  },
-  {
-   "avg": "—",
-   "key": "포크 증가",
-   "now": "62",
-   "prev": "84"
+   "now": "7,070",
+   "prev": "—"
   }
  ]
 }
