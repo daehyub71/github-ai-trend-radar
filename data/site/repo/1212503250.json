@@ -184,35 +184,48 @@
    "index": 41.72,
    "rank": 135,
    "week": "2026-12-12"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 10.01,
+    "s2": 5.53,
+    "s3": 21.48,
+    "s4": 0.0,
+    "s5": 10.18
+   },
+   "index": 47.19,
+   "rank": 109,
+   "week": "2026-12-19"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 7.0개",
+   "big": "스타 100개당 포크 5.6개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 163개 중 121위.",
+   "text": "포크 증가가 있는 후보 160개 중 123위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 2명",
+   "big": "PR 작성자 6명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 3명, 9주 첫 주 2명.",
+   "text": "4주 전 2명, 10주 첫 주 2명 — 기여하는 사람이 늘고 있습니다.",
    "title": "기여 폭"
   },
   {
-   "big": "9주 언급 0건",
+   "big": "10주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "146위 → 135위",
+   "big": "135위 → 109위",
    "id": "I7",
    "signal": "index",
-   "text": "9주 최고 59위(10-25 주), 최저 166위(11-21 주).",
+   "text": "10주 최고 59위(10-25 주), 최저 166위(11-21 주).",
    "title": "순위 이동"
   }
  ],
@@ -222,33 +235,33 @@
   "backfilled": false,
   "category": "브라우저·컴퓨터 사용 자동화",
   "contrib": {
-   "s1": 9.21,
-   "s2": 5.22,
-   "s3": 17.38,
+   "s1": 10.01,
+   "s2": 5.53,
+   "s3": 21.48,
    "s4": 0.0,
-   "s5": 9.91
+   "s5": 10.18
   },
   "full_name": "citrolabs/ego-lite",
-  "index": 41.72,
+  "index": 47.19,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 42.96,
-   "s2": 24.38,
-   "s3": 48.66,
+   "s1": 46.73,
+   "s2": 25.79,
+   "s3": 60.13,
    "s4": null,
-   "s5": 46.23
+   "s5": 47.49
   },
-  "prev_rank": 146,
-  "rank": 135,
+  "prev_rank": 135,
+  "rank": 109,
   "raw": {
-   "s1_stars_gain": 1131,
-   "s2_fork_delta": 79,
-   "s2_forks": 1627,
-   "s3_closed_issues": 9,
-   "s3_merged_prs": 8,
-   "s3_pr_authors": 2,
+   "s1_stars_gain": 1266,
+   "s2_fork_delta": 71,
+   "s2_forks": 1698,
+   "s3_closed_issues": 7,
+   "s3_merged_prs": 21,
+   "s3_pr_authors": 6,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -258,14 +271,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1212503250,
-  "star_rank": 114,
+  "star_rank": 107,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-12-12"
+  "week": "2026-12-19"
  },
  "mentions": {
   "week": {
@@ -279,7 +292,7 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 9
+   "weeks": 10
   }
  },
  "repo_id": 1212503250,
@@ -299,38 +312,38 @@
   {
    "avg": "150위",
    "key": "종합 순위",
-   "now": "135위",
-   "prev": "146위"
+   "now": "109위",
+   "prev": "135위"
   },
   {
-   "avg": "38.1",
+   "avg": "38.6",
    "key": "지수",
-   "now": "41.7",
-   "prev": "40.0"
+   "now": "47.2",
+   "prev": "41.7"
   },
   {
-   "avg": "1,214",
+   "avg": "1,212",
    "key": "스타 증가",
-   "now": "1,131",
-   "prev": "1,242"
+   "now": "1,266",
+   "prev": "1,131"
   },
   {
-   "avg": "8",
+   "avg": "7",
    "key": "머지 PR",
-   "now": "8",
-   "prev": "4"
+   "now": "21",
+   "prev": "8"
   },
   {
    "avg": "2",
    "key": "PR 작성자",
-   "now": "2",
+   "now": "6",
    "prev": "2"
   },
   {
    "avg": "8",
    "key": "닫힌 이슈",
-   "now": "9",
-   "prev": "10"
+   "now": "7",
+   "prev": "9"
   },
   {
    "avg": "0",
@@ -339,16 +352,16 @@
    "prev": "0"
   },
   {
-   "avg": "1,452",
+   "avg": "1,518",
    "key": "포크 (누적)",
-   "now": "1,627",
-   "prev": "1,548"
+   "now": "1,698",
+   "prev": "1,627"
   },
   {
-   "avg": "62",
+   "avg": "67",
    "key": "포크 증가",
-   "now": "79",
-   "prev": "65"
+   "now": "71",
+   "prev": "79"
   }
  ]
 }

@@ -15,14 +15,27 @@
    "index": 32.16,
    "rank": 170,
    "week": "2026-12-12"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 2.32,
+    "s2": 12.94,
+    "s3": 5.5,
+    "s4": 0.0,
+    "s5": 10.18
+   },
+   "index": 30.93,
+   "rank": 180,
+   "week": "2026-12-19"
   }
  ],
  "insights": [
   {
-   "big": "누적 포크 5,220",
+   "big": "스타 100개당 포크 24.4개",
    "id": "I3",
    "signal": "s2",
-   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "text": "포크 증가가 있는 후보 160개 중 5위 — 직접 고쳐 쓰려는 수요가 큰 편입니다.",
    "title": "포크 비율"
   },
   {
@@ -33,17 +46,17 @@
    "title": "기여 폭"
   },
   {
-   "big": "1주 언급 0건",
+   "big": "2주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "170위 (처음)",
+   "big": "170위 → 180위",
    "id": "I7",
    "signal": "index",
-   "text": "",
+   "text": "2주 최고 170위(12-12 주), 최저 180위(이번 주).",
    "title": "순위 이동"
   }
  ],
@@ -53,31 +66,30 @@
   "backfilled": false,
   "category": "AI 앱·서비스",
   "contrib": {
-   "s1": 13.16,
-   "s2": 0.0,
-   "s3": 6.4,
+   "s1": 2.32,
+   "s2": 12.94,
+   "s3": 5.5,
    "s4": 0.0,
-   "s5": 12.61
+   "s5": 10.18
   },
   "full_name": "yikart/AiToEarn",
-  "index": 32.16,
+  "index": 30.93,
   "missing": [
-   "s2",
    "s4"
   ],
   "pct": {
-   "s1": 48.24,
-   "s2": null,
-   "s3": 14.07,
+   "s1": 10.8,
+   "s2": 60.38,
+   "s3": 15.41,
    "s4": null,
-   "s5": 46.23
+   "s5": 47.49
   },
-  "prev_rank": null,
-  "rank": 170,
+  "prev_rank": 170,
+  "rank": 180,
   "raw": {
-   "s1_stars_gain": 1291,
-   "s2_fork_delta": null,
-   "s2_forks": 5220,
+   "s1_stars_gain": 620,
+   "s2_fork_delta": 151,
+   "s2_forks": 5371,
    "s3_closed_issues": 0,
    "s3_merged_prs": 0,
    "s3_pr_authors": 0,
@@ -90,14 +102,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 937970237,
-  "star_rank": 104,
+  "star_rank": 180,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-12-12"
+  "week": "2026-12-19"
  },
  "mentions": {
   "week": {
@@ -111,7 +123,7 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 1
+   "weeks": 2
   }
  },
  "repo_id": 937970237,
@@ -120,49 +132,55 @@
   {
    "avg": "—",
    "key": "종합 순위",
-   "now": "170위",
-   "prev": "—"
+   "now": "180위",
+   "prev": "170위"
   },
   {
    "avg": "—",
    "key": "지수",
-   "now": "32.2",
-   "prev": "—"
+   "now": "30.9",
+   "prev": "32.2"
   },
   {
    "avg": "—",
    "key": "스타 증가",
-   "now": "1,291",
-   "prev": "—"
+   "now": "620",
+   "prev": "1,291"
   },
   {
    "avg": "—",
    "key": "머지 PR",
    "now": "0",
-   "prev": "—"
+   "prev": "0"
   },
   {
    "avg": "—",
    "key": "PR 작성자",
    "now": "0",
-   "prev": "—"
+   "prev": "0"
   },
   {
    "avg": "—",
    "key": "닫힌 이슈",
    "now": "0",
-   "prev": "—"
+   "prev": "0"
   },
   {
    "avg": "—",
    "key": "HN·GeekNews 글",
    "now": "0",
-   "prev": "—"
+   "prev": "0"
   },
   {
    "avg": "—",
    "key": "포크 (누적)",
-   "now": "5,220",
+   "now": "5,371",
+   "prev": "5,220"
+  },
+  {
+   "avg": "—",
+   "key": "포크 증가",
+   "now": "151",
    "prev": "—"
   }
  ]

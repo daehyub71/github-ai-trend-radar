@@ -145,35 +145,48 @@
    "index": 50.72,
    "rank": 88,
    "week": "2026-12-12"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 3.77,
+    "s2": 8.76,
+    "s3": 9.69,
+    "s4": 0.0,
+    "s5": 10.18
+   },
+   "index": 32.4,
+   "rank": 174,
+   "week": "2026-12-19"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 15.8개",
+   "big": "스타 100개당 포크 13.4개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 163개 중 36위.",
+   "text": "포크 증가가 있는 후보 160개 중 33위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 36명",
+   "big": "PR 작성자 0명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 16명, 11주 첫 주 34명 — 기여하는 사람이 늘고 있습니다.",
+   "text": "4주 전 3명, 12주 첫 주 34명 — 기여하는 사람이 줄었습니다.",
    "title": "기여 폭"
   },
   {
-   "big": "11주 HN 1건 · 3점",
+   "big": "12주 HN 1건 · 3점",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "133위 → 88위",
+   "big": "88위 → 174위",
    "id": "I7",
    "signal": "index",
-   "text": "11주 최고 13위(10-04 주), 최저 133위(12-05 주).",
+   "text": "12주 최고 13위(10-04 주), 최저 174위(이번 주).",
    "title": "순위 이동"
   }
  ],
@@ -183,33 +196,33 @@
   "backfilled": false,
   "category": "MCP 서버·도구",
   "contrib": {
-   "s1": 2.15,
-   "s2": 7.94,
-   "s3": 30.72,
+   "s1": 3.77,
+   "s2": 8.76,
+   "s3": 9.69,
    "s4": 0.0,
-   "s5": 9.91
+   "s5": 10.18
   },
   "full_name": "DuarteSantos8/openGym",
-  "index": 50.72,
+  "index": 32.4,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 10.05,
-   "s2": 37.04,
-   "s3": 86.01,
+   "s1": 17.59,
+   "s2": 40.88,
+   "s3": 27.14,
    "s4": null,
-   "s5": 46.23
+   "s5": 47.49
   },
-  "prev_rank": 133,
-  "rank": 88,
+  "prev_rank": 88,
+  "rank": 174,
   "raw": {
-   "s1_stars_gain": 683,
-   "s2_fork_delta": 108,
-   "s2_forks": 3728,
-   "s3_closed_issues": 131,
-   "s3_merged_prs": 85,
-   "s3_pr_authors": 36,
+   "s1_stars_gain": 737,
+   "s2_fork_delta": 99,
+   "s2_forks": 3827,
+   "s3_closed_issues": 4,
+   "s3_merged_prs": 0,
+   "s3_pr_authors": 0,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -219,14 +232,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1305213943,
-  "star_rank": 180,
+  "star_rank": 165,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-12-12"
+  "week": "2026-12-19"
  },
  "mentions": {
   "week": {
@@ -240,7 +253,7 @@
    "gn_topics": 0,
    "hn_points": 3,
    "hn_stories": 1,
-   "weeks": 11
+   "weeks": 12
   }
  },
  "repo_id": 1305213943,
@@ -268,58 +281,58 @@
  ],
  "trend": [
   {
-   "avg": "88위",
+   "avg": "100위",
    "key": "종합 순위",
-   "now": "88위",
-   "prev": "133위"
+   "now": "174위",
+   "prev": "88위"
   },
   {
-   "avg": "53.0",
+   "avg": "49.5",
    "key": "지수",
-   "now": "50.7",
-   "prev": "43.2"
+   "now": "32.4",
+   "prev": "50.7"
   },
   {
-   "avg": "1,298",
+   "avg": "1,014",
    "key": "스타 증가",
-   "now": "683",
-   "prev": "852"
+   "now": "737",
+   "prev": "683"
   },
   {
-   "avg": "19",
+   "avg": "30",
    "key": "머지 PR",
-   "now": "85",
-   "prev": "0"
+   "now": "0",
+   "prev": "85"
   },
   {
-   "avg": "6",
+   "avg": "11",
    "key": "PR 작성자",
-   "now": "36",
-   "prev": "0"
+   "now": "0",
+   "prev": "36"
   },
   {
-   "avg": "56",
+   "avg": "69",
    "key": "닫힌 이슈",
-   "now": "131",
-   "prev": "4"
+   "now": "4",
+   "prev": "131"
   },
   {
    "avg": "0",
    "key": "HN·GeekNews 글",
    "now": "0",
-   "prev": "1"
+   "prev": "0"
   },
   {
-   "avg": "3,381",
+   "avg": "3,538",
    "key": "포크 (누적)",
-   "now": "3,728",
-   "prev": "3,620"
+   "now": "3,827",
+   "prev": "3,728"
   },
   {
-   "avg": "178",
+   "avg": "156",
    "key": "포크 증가",
-   "now": "108",
-   "prev": "133"
+   "now": "99",
+   "prev": "108"
   }
  ]
 }

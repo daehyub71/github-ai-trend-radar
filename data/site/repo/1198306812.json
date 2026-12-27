@@ -80,80 +80,100 @@
    "index": 40.3,
    "rank": 146,
    "week": "2026-10-25"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 15.43,
+    "s2": 0.0,
+    "s3": 15.79,
+    "s4": 12.0,
+    "s5": 8.38
+   },
+   "index": 51.6,
+   "rank": 81,
+   "week": "2026-12-19"
   }
  ],
  "insights": [
   {
-   "big": "스타 1개당 다운로드 4회",
+   "big": "스타 1개당 다운로드 1회",
    "id": "I1",
    "signal": "s4",
-   "text": "패키지가 있는 후보 42개 중 30위.",
+   "text": "패키지가 있는 후보 51개 중 42위 — 다운로드에 비해 관심이 큰 저장소입니다.",
    "title": "사용 대비 관심"
   },
   {
-   "big": "4주 평균의 1.23배",
-   "id": "I2",
-   "signal": "s4",
-   "text": "10주 첫 주(08-23, 2,028)의 1.45배.",
-   "title": "다운로드 추세"
+   "big": "누적 포크 6,905",
+   "id": "I3",
+   "signal": "s2",
+   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 17명",
+   "big": "PR 작성자 2명",
    "id": "I4",
    "signal": "s3",
-   "text": "10주 첫 주 17명.",
+   "text": "12주 첫 주 14명 — 기여하는 사람이 줄었습니다.",
    "title": "기여 폭"
   },
   {
-   "big": "10주 언급 0건",
+   "big": "12주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제보다 사용으로 오른 저장소입니다.",
    "title": "언급"
   },
   {
-   "big": "157위 → 146위",
+   "big": "의존 패키지 1개",
+   "id": "I6",
+   "signal": "s4",
+   "text": "다른 패키지가 기대어 쓰는 저장소입니다 (ecosyste.ms).",
+   "title": "의존"
+  },
+  {
+   "big": "81위 (처음)",
    "id": "I7",
    "signal": "index",
-   "text": "10주 최고 117위(09-06 주), 최저 157위(10-18 주).",
+   "text": "12주 최고 81위(이번 주), 최저 157위(10-18 주).",
    "title": "순위 이동"
   }
  ],
  "insights_version": 1,
  "language": "Python",
  "latest": {
-  "backfilled": true,
+  "backfilled": false,
   "category": "AI 앱·서비스",
   "contrib": {
-   "s1": 2.13,
+   "s1": 15.43,
    "s2": 0.0,
-   "s3": 22.05,
-   "s4": 7.75,
+   "s3": 15.79,
+   "s4": 12.0,
    "s5": 8.38
   },
   "full_name": "HKUDS/Vibe-Trading",
-  "index": 40.3,
+  "index": 51.6,
   "missing": [
    "s2"
   ],
   "pct": {
-   "s1": 12.06,
+   "s1": 87.44,
    "s2": null,
-   "s3": 74.96,
-   "s4": 21.95,
+   "s3": 53.69,
+   "s4": 34.0,
    "s5": 47.49
   },
-  "prev_rank": 157,
-  "rank": 146,
+  "prev_rank": null,
+  "rank": 81,
   "raw": {
-   "s1_stars_gain": 752,
+   "s1_stars_gain": 3557,
    "s2_fork_delta": null,
-   "s2_forks": null,
-   "s3_closed_issues": 25,
-   "s3_merged_prs": 85,
-   "s3_pr_authors": 17,
-   "s4_dependents": null,
-   "s4_downloads": 2949,
+   "s2_forks": 6905,
+   "s3_closed_issues": 15,
+   "s3_merged_prs": 7,
+   "s3_pr_authors": 2,
+   "s4_dependents": 1,
+   "s4_downloads": 4881,
    "s4_packages": "pypi:vibe-trading-ai",
    "s5_gn_points": 0,
    "s5_gn_topics": 0,
@@ -161,14 +181,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1198306812,
-  "star_rank": 176,
+  "star_rank": 26,
   "status": {
-   "s2_status": "none",
+   "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "ok",
    "s5_status": "ok"
   },
-  "week": "2026-10-25"
+  "week": "2026-12-19"
  },
  "mentions": {
   "week": {
@@ -182,7 +202,7 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 10
+   "weeks": 12
   }
  },
  "repo_id": 1198306812,
@@ -200,52 +220,58 @@
  ],
  "trend": [
   {
-   "avg": "150위",
+   "avg": "—",
    "key": "종합 순위",
-   "now": "146위",
-   "prev": "157위"
+   "now": "81위",
+   "prev": "—"
   },
   {
-   "avg": "37.1",
+   "avg": "—",
    "key": "지수",
-   "now": "40.3",
-   "prev": "36.6"
+   "now": "51.6",
+   "prev": "—"
   },
   {
-   "avg": "783",
+   "avg": "—",
    "key": "스타 증가",
-   "now": "752",
-   "prev": "879"
+   "now": "3,557",
+   "prev": "—"
   },
   {
-   "avg": "2,400",
+   "avg": "—",
    "key": "주간 다운로드",
-   "now": "2,949",
-   "prev": "3,144"
+   "now": "4,881",
+   "prev": "—"
   },
   {
-   "avg": "72",
+   "avg": "—",
    "key": "머지 PR",
-   "now": "85",
-   "prev": "63"
+   "now": "7",
+   "prev": "—"
   },
   {
-   "avg": "14",
+   "avg": "—",
    "key": "PR 작성자",
-   "now": "17",
-   "prev": "15"
+   "now": "2",
+   "prev": "—"
   },
   {
-   "avg": "16",
+   "avg": "—",
    "key": "닫힌 이슈",
-   "now": "25",
-   "prev": "9"
+   "now": "15",
+   "prev": "—"
   },
   {
-   "avg": "0",
+   "avg": "—",
    "key": "HN·GeekNews 글",
    "now": "0",
-   "prev": "0"
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "포크 (누적)",
+   "now": "6,905",
+   "prev": "—"
   }
  ]
 }

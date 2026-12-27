@@ -93,35 +93,48 @@
    "index": 38.82,
    "rank": 147,
    "week": "2026-12-12"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 3.23,
+    "s2": 3.77,
+    "s3": 16.15,
+    "s4": 0.0,
+    "s5": 10.18
+   },
+   "index": 33.33,
+   "rank": 169,
+   "week": "2026-12-19"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 7.6개",
+   "big": "스타 100개당 포크 7.9개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 163개 중 108위.",
+   "text": "포크 증가가 있는 후보 160개 중 83위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 8명",
+   "big": "PR 작성자 2명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 4명, 7주 첫 주 11명.",
+   "text": "4주 전 5명, 8주 첫 주 11명 — 기여하는 사람이 줄었습니다.",
    "title": "기여 폭"
   },
   {
-   "big": "7주 HN 2건 · 2점",
+   "big": "8주 HN 2건 · 2점",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "49위 → 147위",
+   "big": "147위 → 169위",
    "id": "I7",
    "signal": "index",
-   "text": "7주 최고 4위(11-08 주), 최저 147위(이번 주).",
+   "text": "8주 최고 4위(11-08 주), 최저 169위(이번 주).",
    "title": "순위 이동"
   }
  ],
@@ -131,33 +144,33 @@
   "backfilled": false,
   "category": "에이전트 스킬·프롬프트",
   "contrib": {
-   "s1": 4.41,
-   "s2": 3.17,
-   "s3": 21.33,
+   "s1": 3.23,
+   "s2": 3.77,
+   "s3": 16.15,
    "s4": 0.0,
-   "s5": 9.91
+   "s5": 10.18
   },
   "full_name": "google/elephant-goldfish-model",
-  "index": 38.82,
+  "index": 33.33,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 20.6,
-   "s2": 14.81,
-   "s3": 59.72,
+   "s1": 15.08,
+   "s2": 17.61,
+   "s3": 45.23,
    "s4": null,
-   "s5": 46.23
+   "s5": 47.49
   },
-  "prev_rank": 49,
-  "rank": 147,
+  "prev_rank": 147,
+  "rank": 169,
   "raw": {
-   "s1_stars_gain": 767,
-   "s2_fork_delta": 58,
-   "s2_forks": 2066,
-   "s3_closed_issues": 8,
-   "s3_merged_prs": 16,
-   "s3_pr_authors": 8,
+   "s1_stars_gain": 647,
+   "s2_fork_delta": 51,
+   "s2_forks": 2117,
+   "s3_closed_issues": 1,
+   "s3_merged_prs": 11,
+   "s3_pr_authors": 2,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -167,14 +180,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1368596582,
-  "star_rank": 159,
+  "star_rank": 170,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-12-12"
+  "week": "2026-12-19"
  },
  "mentions": {
   "week": {
@@ -188,7 +201,7 @@
    "gn_topics": 0,
    "hn_points": 2,
    "hn_stories": 2,
-   "weeks": 7
+   "weeks": 8
   }
  },
  "repo_id": 1368596582,
@@ -212,40 +225,40 @@
  ],
  "trend": [
   {
-   "avg": "74위",
+   "avg": "91위",
    "key": "종합 순위",
-   "now": "147위",
-   "prev": "49위"
+   "now": "169위",
+   "prev": "147위"
   },
   {
-   "avg": "55.1",
+   "avg": "51.0",
    "key": "지수",
-   "now": "38.8",
-   "prev": "60.2"
+   "now": "33.3",
+   "prev": "38.8"
   },
   {
-   "avg": "2,062",
+   "avg": "1,495",
    "key": "스타 증가",
-   "now": "767",
-   "prev": "1,805"
+   "now": "647",
+   "prev": "767"
   },
   {
-   "avg": "22",
+   "avg": "24",
    "key": "머지 PR",
-   "now": "16",
-   "prev": "39"
+   "now": "11",
+   "prev": "16"
   },
   {
    "avg": "10",
    "key": "PR 작성자",
-   "now": "8",
-   "prev": "17"
+   "now": "2",
+   "prev": "8"
   },
   {
    "avg": "16",
    "key": "닫힌 이슈",
-   "now": "8",
-   "prev": "32"
+   "now": "1",
+   "prev": "8"
   },
   {
    "avg": "0",
@@ -254,16 +267,16 @@
    "prev": "0"
   },
   {
-   "avg": "1,810",
+   "avg": "1,922",
    "key": "포크 (누적)",
-   "now": "2,066",
-   "prev": "2,008"
+   "now": "2,117",
+   "prev": "2,066"
   },
   {
-   "avg": "132",
+   "avg": "112",
    "key": "포크 증가",
-   "now": "58",
-   "prev": "135"
+   "now": "51",
+   "prev": "58"
   }
  ]
 }

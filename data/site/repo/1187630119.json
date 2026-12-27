@@ -158,42 +158,62 @@
    "index": 34.57,
    "rank": 163,
    "week": "2026-12-05"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 2.93,
+    "s2": 0.0,
+    "s3": 4.53,
+    "s4": 17.29,
+    "s5": 8.38
+   },
+   "index": 33.13,
+   "rank": 170,
+   "week": "2026-12-19"
   }
  ],
  "insights": [
   {
-   "big": "스타 1개당 다운로드 18회",
+   "big": "스타 1개당 다운로드 37회",
    "id": "I1",
    "signal": "s4",
-   "text": "패키지가 있는 후보 46개 중 22위.",
+   "text": "패키지가 있는 후보 51개 중 23위.",
    "title": "사용 대비 관심"
   },
   {
-   "big": "스타 100개당 포크 11.4개",
+   "big": "누적 포크 2,836",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 161개 중 70위.",
+   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 2명",
+   "big": "PR 작성자 0명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 22명, 11주 첫 주 18명 — 기여하는 사람이 줄었습니다.",
+   "text": "4주 전 8명, 10주 첫 주 6명 — 기여하는 사람이 줄었습니다.",
    "title": "기여 폭"
   },
   {
-   "big": "11주 언급 0건",
+   "big": "10주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제보다 사용으로 오른 저장소입니다.",
    "title": "언급"
   },
   {
-   "big": "148위 → 163위",
+   "big": "의존 패키지 1개",
+   "id": "I6",
+   "signal": "s4",
+   "text": "다른 패키지가 기대어 쓰는 저장소입니다 (ecosyste.ms).",
+   "title": "의존"
+  },
+  {
+   "big": "170위 (처음)",
    "id": "I7",
    "signal": "index",
-   "text": "11주 최고 33위(10-25 주), 최저 163위(이번 주).",
+   "text": "10주 최고 33위(10-25 주), 최저 170위(이번 주).",
    "title": "순위 이동"
   }
  ],
@@ -203,33 +223,35 @@
   "backfilled": false,
   "category": "평가·관측(LLMOps)",
   "contrib": {
-   "s1": 1.06,
-   "s2": 4.08,
-   "s3": 9.36,
-   "s4": 12.99,
-   "s5": 7.09
+   "s1": 2.93,
+   "s2": 0.0,
+   "s3": 4.53,
+   "s4": 17.29,
+   "s5": 8.38
   },
   "full_name": "NVIDIA/SkillSpector",
-  "index": 34.57,
-  "missing": [],
+  "index": 33.13,
+  "missing": [
+   "s2"
+  ],
   "pct": {
-   "s1": 7.04,
-   "s2": 27.19,
-   "s3": 37.44,
-   "s4": 43.3,
-   "s5": 47.24
+   "s1": 16.58,
+   "s2": null,
+   "s3": 15.41,
+   "s4": 49.0,
+   "s5": 47.49
   },
-  "prev_rank": 148,
-  "rank": 163,
+  "prev_rank": null,
+  "rank": 170,
   "raw": {
-   "s1_stars_gain": 692,
-   "s2_fork_delta": 79,
-   "s2_forks": 2694,
-   "s3_closed_issues": 1,
-   "s3_merged_prs": 3,
-   "s3_pr_authors": 2,
-   "s4_dependents": 0,
-   "s4_downloads": 12502,
+   "s1_stars_gain": 665,
+   "s2_fork_delta": null,
+   "s2_forks": 2836,
+   "s3_closed_issues": 0,
+   "s3_merged_prs": 0,
+   "s3_pr_authors": 0,
+   "s4_dependents": 1,
+   "s4_downloads": 24439,
    "s4_packages": "pypi:skillspector",
    "s5_gn_points": 0,
    "s5_gn_topics": 0,
@@ -237,14 +259,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1187630119,
-  "star_rank": 186,
+  "star_rank": 167,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "ok",
    "s5_status": "ok"
   },
-  "week": "2026-12-05"
+  "week": "2026-12-19"
  },
  "mentions": {
   "week": {
@@ -258,7 +280,7 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 11
+   "weeks": 10
   }
  },
  "repo_id": 1187630119,
@@ -277,64 +299,58 @@
  ],
  "trend": [
   {
-   "avg": "115위",
+   "avg": "148위",
    "key": "종합 순위",
-   "now": "163위",
-   "prev": "148위"
+   "now": "170위",
+   "prev": "—"
   },
   {
-   "avg": "46.9",
+   "avg": "39.4",
    "key": "지수",
-   "now": "34.6",
-   "prev": "40.2"
+   "now": "33.1",
+   "prev": "—"
   },
   {
-   "avg": "1,054",
+   "avg": "813",
    "key": "스타 증가",
-   "now": "692",
-   "prev": "857"
+   "now": "665",
+   "prev": "—"
   },
   {
    "avg": "—",
    "key": "주간 다운로드",
-   "now": "12,502",
+   "now": "24,439",
    "prev": "—"
   },
   {
-   "avg": "29",
+   "avg": "15",
    "key": "머지 PR",
-   "now": "3",
-   "prev": "19"
+   "now": "0",
+   "prev": "—"
   },
   {
-   "avg": "13",
+   "avg": "8",
    "key": "PR 작성자",
-   "now": "2",
-   "prev": "13"
+   "now": "0",
+   "prev": "—"
   },
   {
-   "avg": "14",
+   "avg": "7",
    "key": "닫힌 이슈",
-   "now": "1",
-   "prev": "11"
+   "now": "0",
+   "prev": "—"
   },
   {
    "avg": "0",
    "key": "HN·GeekNews 글",
    "now": "0",
-   "prev": "0"
+   "prev": "—"
   },
   {
-   "avg": "2,473",
+   "avg": "2,611",
    "key": "포크 (누적)",
-   "now": "2,694",
-   "prev": "2,615"
-  },
-  {
-   "avg": "94",
-   "key": "포크 증가",
-   "now": "79",
-   "prev": "91"
+   "now": "2,836",
+   "prev": "—"
   }
  ]
 }

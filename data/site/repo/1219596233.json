@@ -249,21 +249,34 @@
    "index": 25.8,
    "rank": 188,
    "week": "2026-12-12"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 2.8,
+    "s2": 1.75,
+    "s3": 16.78,
+    "s4": 0.0,
+    "s5": 10.18
+   },
+   "index": 31.51,
+   "rank": 179,
+   "week": "2026-12-19"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 3.2개",
+   "big": "스타 100개당 포크 4.8개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 163개 중 143위.",
+   "text": "포크 증가가 있는 후보 160개 중 136위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 1명",
+   "big": "PR 작성자 2명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 4명, 12주 첫 주 2명 — 기여하는 사람이 줄었습니다.",
+   "text": "4주 전 1명, 12주 첫 주 4명.",
    "title": "기여 폭"
   },
   {
@@ -274,7 +287,7 @@
    "title": "언급"
   },
   {
-   "big": "191위 → 188위",
+   "big": "188위 → 179위",
    "id": "I7",
    "signal": "index",
    "text": "12주 최고 102위(10-18 주), 최저 191위(12-05 주).",
@@ -287,33 +300,33 @@
   "backfilled": false,
   "category": "에이전트 스킬·프롬프트",
   "contrib": {
-   "s1": 2.42,
-   "s2": 1.72,
-   "s3": 11.76,
+   "s1": 2.8,
+   "s2": 1.75,
+   "s3": 16.78,
    "s4": 0.0,
-   "s5": 9.91
+   "s5": 10.18
   },
   "full_name": "Yuan1z0825/nature-skills",
-  "index": 25.8,
+  "index": 31.51,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 11.31,
-   "s2": 8.02,
-   "s3": 32.91,
+   "s1": 13.07,
+   "s2": 8.18,
+   "s3": 46.98,
    "s4": null,
-   "s5": 46.23
+   "s5": 47.49
   },
-  "prev_rank": 191,
-  "rank": 188,
+  "prev_rank": 188,
+  "rank": 179,
   "raw": {
-   "s1_stars_gain": 698,
-   "s2_fork_delta": 22,
-   "s2_forks": 2947,
-   "s3_closed_issues": 1,
-   "s3_merged_prs": 1,
-   "s3_pr_authors": 1,
+   "s1_stars_gain": 628,
+   "s2_fork_delta": 30,
+   "s2_forks": 2977,
+   "s3_closed_issues": 3,
+   "s3_merged_prs": 5,
+   "s3_pr_authors": 2,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -323,14 +336,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1219596233,
-  "star_rank": 178,
+  "star_rank": 175,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-12-12"
+  "week": "2026-12-19"
  },
  "mentions": {
   "week": {
@@ -355,40 +368,40 @@
  ],
  "trend": [
   {
-   "avg": "183위",
+   "avg": "187위",
    "key": "종합 순위",
-   "now": "188위",
-   "prev": "191위"
+   "now": "179위",
+   "prev": "188위"
   },
   {
-   "avg": "27.6",
+   "avg": "25.8",
    "key": "지수",
-   "now": "25.8",
-   "prev": "26.4"
+   "now": "31.5",
+   "prev": "25.8"
   },
   {
-   "avg": "900",
+   "avg": "842",
    "key": "스타 증가",
-   "now": "698",
-   "prev": "816"
+   "now": "628",
+   "prev": "698"
   },
   {
-   "avg": "4",
+   "avg": "2",
    "key": "머지 PR",
-   "now": "1",
-   "prev": "3"
+   "now": "5",
+   "prev": "1"
   },
   {
    "avg": "2",
    "key": "PR 작성자",
-   "now": "1",
-   "prev": "2"
+   "now": "2",
+   "prev": "1"
   },
   {
-   "avg": "1",
+   "avg": "0",
    "key": "닫힌 이슈",
-   "now": "1",
-   "prev": "0"
+   "now": "3",
+   "prev": "1"
   },
   {
    "avg": "0",
@@ -397,16 +410,16 @@
    "prev": "0"
   },
   {
-   "avg": "2,875",
+   "avg": "2,906",
    "key": "포크 (누적)",
-   "now": "2,947",
-   "prev": "2,925"
+   "now": "2,977",
+   "prev": "2,947"
   },
   {
-   "avg": "33",
+   "avg": "31",
    "key": "포크 증가",
-   "now": "22",
-   "prev": "37"
+   "now": "30",
+   "prev": "22"
   }
  ]
 }

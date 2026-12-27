@@ -248,7 +248,7 @@
   "status": "ok"
  },
  "1063641074": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-27",
   "full_name": "a2ui-project/a2ui",
   "packages": [],
   "status": "ok"
@@ -342,7 +342,7 @@
   "status": "ok"
  },
  "1079560616": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-27",
   "full_name": "anthropics/sandbox-runtime",
   "packages": [
    [
@@ -481,6 +481,17 @@
   "packages": [],
   "status": "ok"
  },
+ "1121759870": {
+  "checked": "2026-12-27",
+  "full_name": "kalil0321/reverse-api-engineer",
+  "packages": [
+   [
+    "pypi",
+    "reverse-api-engineer"
+   ]
+  ],
+  "status": "ok"
+ },
  "1124219907": {
   "checked": "2026-12-12",
   "full_name": "HKUDS/DeepTutor",
@@ -534,7 +545,7 @@
   "status": "ok"
  },
  "1128204614": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-27",
   "full_name": "1jehuang/jcode",
   "packages": [],
   "status": "ok"
@@ -619,6 +630,17 @@
   "packages": [],
   "status": "ok"
  },
+ "1134426800": {
+  "checked": "2026-12-27",
+  "full_name": "sickn33/agentic-awesome-skills",
+  "packages": [
+   [
+    "npm",
+    "agentic-awesome-skills"
+   ]
+  ],
+  "status": "ok"
+ },
  "1134543109": {
   "checked": "2026-12-12",
   "full_name": "vercel-labs/skills",
@@ -672,7 +694,7 @@
   "status": "ok"
  },
  "1137078255": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-27",
   "full_name": "colbymchenry/codegraph",
   "packages": [
    [
@@ -939,7 +961,7 @@
   "status": "ok"
  },
  "1162410458": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-27",
   "full_name": "Thysrael/Horizon",
   "packages": [],
   "status": "ok"
@@ -1346,6 +1368,12 @@
   ],
   "status": "ok"
  },
+ "1189671154": {
+  "checked": "2026-12-27",
+  "full_name": "google/GNM",
+  "packages": [],
+  "status": "ok"
+ },
  "1189825116": {
   "checked": "2026-12-20",
   "full_name": "GoogleChrome/modern-web-guidance",
@@ -1434,7 +1462,7 @@
   "status": "ok"
  },
  "1197652028": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-27",
   "full_name": "google/skills",
   "packages": [],
   "status": "ok"
@@ -1468,7 +1496,7 @@
   "status": "ok"
  },
  "1198306812": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-27",
   "full_name": "HKUDS/Vibe-Trading",
   "packages": [
    [
@@ -1639,7 +1667,7 @@
   "status": "ok"
  },
  "1210670063": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-27",
   "full_name": "sergebulaev/linkedin-skills",
   "packages": [],
   "status": "ok"
@@ -1741,6 +1769,12 @@
  "1219042200": {
   "checked": "2026-11-13",
   "full_name": "op7418/guizang-ppt-skill",
+  "packages": [],
+  "status": "ok"
+ },
+ "1219087723": {
+  "checked": "2026-12-27",
+  "full_name": "future-agi/future-agi",
   "packages": [],
   "status": "ok"
  },
@@ -2034,6 +2068,17 @@
   "checked": "2026-11-13",
   "full_name": "akitaonrails/ai-memory",
   "packages": [],
+  "status": "ok"
+ },
+ "1247321833": {
+  "checked": "2026-12-27",
+  "full_name": "openhackai/OpenHack",
+  "packages": [
+   [
+    "pypi",
+    "openhack"
+   ]
+  ],
   "status": "ok"
  },
  "1248716248": {
@@ -2552,6 +2597,12 @@
   ],
   "status": "ok"
  },
+ "1308157901": {
+  "checked": "2026-12-27",
+  "full_name": "NVIDIA/NOCA",
+  "packages": [],
+  "status": "ok"
+ },
  "1308234922": {
   "checked": "2026-11-13",
   "full_name": "Tiger3807861189/J-Space-Cognition-Suite",
@@ -2851,7 +2902,7 @@
   "status": "ok"
  },
  "1331882604": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-27",
   "full_name": "scenario-labs/skills",
   "packages": [],
   "status": "ok"
@@ -2875,7 +2926,7 @@
   "status": "ok"
  },
  "1333111893": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-27",
   "full_name": "ccch1mneyyy/dsh-TUI",
   "packages": [
    [
@@ -2909,7 +2960,7 @@
   "status": "ok"
  },
  "1333399642": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-27",
   "full_name": "google/artemis",
   "packages": [],
   "status": "ok"
@@ -3388,6 +3439,12 @@
  "1368596582": {
   "checked": "2026-12-12",
   "full_name": "google/elephant-goldfish-model",
+  "packages": [],
+  "status": "ok"
+ },
+ "1370660373": {
+  "checked": "2026-12-27",
+  "full_name": "HuskerMinion/techo5",
   "packages": [],
   "status": "ok"
  },
@@ -3983,6 +4040,12 @@
   "packages": [],
   "status": "ok"
  },
+ "1427352205": {
+  "checked": "2026-12-27",
+  "full_name": "KettuAI/Kettu",
+  "packages": [],
+  "status": "ok"
+ },
  "1429303647": {
   "checked": "2026-12-20",
   "full_name": "anomalyco/rune",
@@ -4031,7 +4094,7 @@
   "status": "ok"
  },
  "1435695423": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-27",
   "full_name": "anhao/ai-pose-gallery-zh",
   "packages": [],
   "status": "ok"
@@ -4085,9 +4148,14 @@
   "status": "ok"
  },
  "1440971520": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-27",
   "full_name": "Lee-xeo/Claude-Cage",
-  "packages": [],
+  "packages": [
+   [
+    "npm",
+    "claude-cage"
+   ]
+  ],
   "status": "ok"
  },
  "1441494479": {
@@ -4149,7 +4217,7 @@
   "status": "ok"
  },
  "1449548089": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-27",
   "full_name": "ersinkoc/phonebox",
   "packages": [],
   "status": "ok"
@@ -4185,7 +4253,7 @@
   "status": "ok"
  },
  "1455066549": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-27",
   "full_name": "ZiChuanLan/freebie-radar",
   "packages": [],
   "status": "ok"
@@ -4340,6 +4408,12 @@
   ],
   "status": "ok"
  },
+ "1475266930": {
+  "checked": "2026-12-27",
+  "full_name": "codeWithNitish01/OpenUltron",
+  "packages": [],
+  "status": "ok"
+ },
  "1480724426": {
   "checked": "2026-12-20",
   "full_name": "mrnote-ai/MRNote",
@@ -4357,9 +4431,27 @@
   ],
   "status": "ok"
  },
+ "1483717271": {
+  "checked": "2026-12-27",
+  "full_name": "NVlabs/nanolize",
+  "packages": [],
+  "status": "ok"
+ },
  "1485412935": {
   "checked": "2026-12-12",
   "full_name": "HKUDS/Game-Anything",
+  "packages": [],
+  "status": "ok"
+ },
+ "1485695793": {
+  "checked": "2026-12-27",
+  "full_name": "doorlessai/explainer-video",
+  "packages": [],
+  "status": "ok"
+ },
+ "1486665636": {
+  "checked": "2026-12-27",
+  "full_name": "sai2fast/zword",
   "packages": [],
   "status": "ok"
  },
@@ -4370,6 +4462,17 @@
    [
     "pypi",
     "simbox"
+   ]
+  ],
+  "status": "ok"
+ },
+ "1490952445": {
+  "checked": "2026-12-27",
+  "full_name": "future-agi/omega",
+  "packages": [
+   [
+    "npm",
+    "@future-agi/omega"
    ]
   ],
   "status": "ok"
@@ -4389,6 +4492,30 @@
  "1496974666": {
   "checked": "2026-12-20",
   "full_name": "saadkamal/opensky",
+  "packages": [],
+  "status": "ok"
+ },
+ "1497050842": {
+  "checked": "2026-12-27",
+  "full_name": "walidboulanouar/freefall",
+  "packages": [],
+  "status": "ok"
+ },
+ "1497571407": {
+  "checked": "2026-12-27",
+  "full_name": "lymvista/DeskDive",
+  "packages": [],
+  "status": "ok"
+ },
+ "1505220364": {
+  "checked": "2026-12-27",
+  "full_name": "21ar/open-ui",
+  "packages": [],
+  "status": "ok"
+ },
+ "1510069953": {
+  "checked": "2026-12-27",
+  "full_name": "yetone/alma",
   "packages": [],
   "status": "ok"
  },
@@ -4576,6 +4703,17 @@
   "packages": [],
   "status": "ok"
  },
+ "646426100": {
+  "checked": "2026-12-27",
+  "full_name": "pydantic/monty",
+  "packages": [
+   [
+    "npm",
+    "@pydantic/monty"
+   ]
+  ],
+  "status": "ok"
+ },
  "652712035": {
   "checked": "2026-11-13",
   "full_name": "lyogavin/airllm",
@@ -4631,6 +4769,12 @@
     "cognee"
    ]
   ],
+  "status": "ok"
+ },
+ "695864515": {
+  "checked": "2026-12-27",
+  "full_name": "hacksider/Deep-Live-Cam",
+  "packages": [],
   "status": "ok"
  },
  "701547123": {

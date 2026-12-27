@@ -41,35 +41,48 @@
    "index": 45.25,
    "rank": 122,
    "week": "2026-11-08"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 20.83,
+    "s2": 0.0,
+    "s3": 28.78,
+    "s4": 0.0,
+    "s5": 12.95
+   },
+   "index": 62.56,
+   "rank": 48,
+   "week": "2026-12-19"
   }
  ],
  "insights": [
   {
-   "big": "누적 포크 2,087",
+   "big": "누적 포크 2,713",
    "id": "I3",
    "signal": "s2",
    "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 5명",
+   "big": "PR 작성자 11명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 0명 — 기여하는 사람이 늘고 있습니다.",
+   "text": "11주 첫 주 0명 — 기여하는 사람이 늘고 있습니다.",
    "title": "기여 폭"
   },
   {
-   "big": "5주 언급 0건",
+   "big": "11주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "87위 → 122위",
+   "big": "48위 (처음)",
    "id": "I7",
    "signal": "index",
-   "text": "5주 최고 87위(11-01 주), 최저 180위(10-11 주).",
+   "text": "11주 최고 48위(이번 주), 최저 180위(10-11 주).",
    "title": "순위 이동"
   }
  ],
@@ -79,34 +92,34 @@
   "backfilled": false,
   "category": "AI 앱·서비스",
   "contrib": {
-   "s1": 11.24,
+   "s1": 20.83,
    "s2": 0.0,
-   "s3": 21.47,
+   "s3": 28.78,
    "s4": 0.0,
-   "s5": 12.54
+   "s5": 12.95
   },
   "full_name": "Thysrael/Horizon",
-  "index": 45.25,
+  "index": 62.56,
   "missing": [
    "s2",
    "s4"
   ],
   "pct": {
-   "s1": 41.21,
+   "s1": 76.38,
    "s2": null,
-   "s3": 47.24,
+   "s3": 63.32,
    "s4": null,
-   "s5": 45.98
+   "s5": 47.49
   },
-  "prev_rank": 87,
-  "rank": 122,
+  "prev_rank": null,
+  "rank": 48,
   "raw": {
-   "s1_stars_gain": 1337,
+   "s1_stars_gain": 2516,
    "s2_fork_delta": null,
-   "s2_forks": 2087,
-   "s3_closed_issues": 2,
-   "s3_merged_prs": 16,
-   "s3_pr_authors": 5,
+   "s2_forks": 2713,
+   "s3_closed_issues": 7,
+   "s3_merged_prs": 21,
+   "s3_pr_authors": 11,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -116,14 +129,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1162410458,
-  "star_rank": 118,
+  "star_rank": 48,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-11-08"
+  "week": "2026-12-19"
  },
  "mentions": {
   "week": {
@@ -137,7 +150,7 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 5
+   "weeks": 11
   }
  },
  "repo_id": 1162410458,
@@ -153,52 +166,52 @@
  ],
  "trend": [
   {
-   "avg": "134위",
+   "avg": "—",
    "key": "종합 순위",
-   "now": "122위",
-   "prev": "87위"
+   "now": "48위",
+   "prev": "—"
   },
   {
-   "avg": "40.1",
+   "avg": "—",
    "key": "지수",
-   "now": "45.2",
-   "prev": "51.6"
+   "now": "62.6",
+   "prev": "—"
   },
   {
-   "avg": "1,526",
+   "avg": "—",
    "key": "스타 증가",
-   "now": "1,337",
-   "prev": "1,965"
+   "now": "2,516",
+   "prev": "—"
   },
   {
-   "avg": "10",
+   "avg": "—",
    "key": "머지 PR",
-   "now": "16",
-   "prev": "20"
+   "now": "21",
+   "prev": "—"
   },
   {
-   "avg": "2",
+   "avg": "—",
    "key": "PR 작성자",
-   "now": "5",
-   "prev": "5"
+   "now": "11",
+   "prev": "—"
   },
   {
-   "avg": "1",
+   "avg": "—",
    "key": "닫힌 이슈",
-   "now": "2",
-   "prev": "1"
+   "now": "7",
+   "prev": "—"
   },
   {
-   "avg": "0",
+   "avg": "—",
    "key": "HN·GeekNews 글",
    "now": "0",
-   "prev": "0"
+   "prev": "—"
   },
   {
    "avg": "—",
    "key": "포크 (누적)",
-   "now": "2,087",
-   "prev": "2,001"
+   "now": "2,713",
+   "prev": "—"
   }
  ]
 }

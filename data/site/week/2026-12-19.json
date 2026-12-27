@@ -1,0 +1,617 @@
+{
+ "angles": {
+  "A": {
+   "items": [
+    {
+     "evidence": {
+      "s1": 19.1,
+      "use": 94.74,
+      "use_basis": "s3·s4"
+     },
+     "full_name": "openclaw/openclaw",
+     "repo_id": 1103012935
+    },
+    {
+     "evidence": {
+      "s1": 6.53,
+      "use": 80.65,
+      "use_basis": "s2·s3"
+     },
+     "full_name": "tw93/Mole",
+     "repo_id": 1062356571
+    },
+    {
+     "evidence": {
+      "s1": 30.65,
+      "use": 84.19,
+      "use_basis": "s3·s4"
+     },
+     "full_name": "vercel-labs/skills",
+     "repo_id": 1134543109
+    },
+    {
+     "evidence": {
+      "s1": 33.67,
+      "use": 81.66,
+      "use_basis": "s2·s3"
+     },
+     "full_name": "HuskerMinion/techo5",
+     "repo_id": 1370660373
+    },
+    {
+     "evidence": {
+      "s1": 38.19,
+      "use": 82.93,
+      "use_basis": "s3·s4"
+     },
+     "full_name": "n8n-io/n8n",
+     "repo_id": 193215554
+    }
+   ],
+   "status": "ok"
+  },
+  "B": {
+   "items": [
+    {
+     "evidence": {
+      "s1": 91.96,
+      "s5": 96.61,
+      "use": 15.41
+     },
+     "full_name": "21ar/open-ui",
+     "repo_id": 1505220364
+    },
+    {
+     "evidence": {
+      "s1": 96.98,
+      "s5": 96.61,
+      "use": 27.14
+     },
+     "full_name": "google/GNM",
+     "repo_id": 1189671154
+    },
+    {
+     "evidence": {
+      "s1": 92.46,
+      "s5": 47.49,
+      "use": 27.97
+     },
+     "full_name": "yetone/alma",
+     "repo_id": 1510069953
+    }
+   ],
+   "status": "ok"
+  },
+  "C": {
+   "items": [
+    {
+     "evidence": {
+      "index": [
+       71.34,
+       72.12,
+       72.96,
+       76.86,
+       89.21
+      ]
+     },
+     "full_name": "anomalyco/opencode",
+     "repo_id": 975734319
+    },
+    {
+     "evidence": {
+      "index": [
+       33.81,
+       38.73,
+       40.02,
+       41.72,
+       47.19
+      ]
+     },
+     "full_name": "citrolabs/ego-lite",
+     "repo_id": 1212503250
+    },
+    {
+     "evidence": {
+      "index": [
+       65.83,
+       67.09,
+       69.35,
+       72.97,
+       73.57
+      ]
+     },
+     "full_name": "ccch1mneyyy/dsh-Go",
+     "repo_id": 1432967563
+    }
+   ],
+   "status": "ok"
+  },
+  "D": {
+   "items": [
+    {
+     "evidence": {
+      "attention_share": [
+       37.5,
+       24.8
+      ],
+      "use_share": [
+       38.8,
+       74.8
+      ]
+     },
+     "full_name": "zhouxiaoka/autoclip",
+     "repo_id": 1015815983
+    },
+    {
+     "evidence": {
+      "attention_share": [
+       60.4,
+       32.8
+      ],
+      "use_share": [
+       39.5,
+       67.2
+      ]
+     },
+     "full_name": "ZiChuanLan/freebie-radar",
+     "repo_id": 1455066549
+    },
+    {
+     "evidence": {
+      "attention_share": [
+       46.5,
+       32.6
+      ],
+      "use_share": [
+       37.6,
+       61.6
+      ]
+     },
+     "full_name": "KnowifyLab/Understand-Anything",
+     "repo_id": 1182081931
+    },
+    {
+     "evidence": {
+      "attention_share": [
+       30.9,
+       19.0
+      ],
+      "use_share": [
+       50.8,
+       73.4
+      ]
+     },
+     "full_name": "D4Vinci/Scrapling",
+     "repo_id": 872119017
+    },
+    {
+     "evidence": {
+      "attention_share": [
+       46.8,
+       33.8
+      ],
+      "use_share": [
+       22.1,
+       44.6
+      ]
+     },
+     "full_name": "Anil-matcha/Open-Generative-AI",
+     "repo_id": 638513786
+    }
+   ],
+   "status": "ok"
+  }
+ },
+ "backfilled": false,
+ "by_signal": {
+  "s1": [
+   {
+    "full_name": "stablyai/orca",
+    "pct": 100.0,
+    "repo_id": 1183888342
+   },
+   {
+    "full_name": "ccch1mneyyy/dsh-Go",
+    "pct": 99.5,
+    "repo_id": 1432967563
+   },
+   {
+    "full_name": "NVIDIA/NOCA",
+    "pct": 98.99,
+    "repo_id": 1308157901
+   },
+   {
+    "full_name": "walidboulanouar/freefall",
+    "pct": 98.49,
+    "repo_id": 1497050842
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "pct": 97.99,
+    "repo_id": 1393935935
+   }
+  ],
+  "s2": [
+   {
+    "full_name": "BaaRai/ARTEX",
+    "pct": 100.0,
+    "repo_id": 1410961834
+   },
+   {
+    "full_name": "stablyai/orca",
+    "pct": 99.37,
+    "repo_id": 1183888342
+   },
+   {
+    "full_name": "pingdotgg/t3code",
+    "pct": 98.74,
+    "repo_id": 1153130349
+   },
+   {
+    "full_name": "morluto/rea",
+    "pct": 97.8,
+    "repo_id": 1209966933
+   },
+   {
+    "full_name": "ccch1mneyyy/dsh-Go",
+    "pct": 97.8,
+    "repo_id": 1432967563
+   }
+  ],
+  "s3": [
+   {
+    "full_name": "pingdotgg/t3code",
+    "pct": 99.25,
+    "repo_id": 1153130349
+   },
+   {
+    "full_name": "tangency-labs/solidcraft",
+    "pct": 97.57,
+    "repo_id": 1409246014
+   },
+   {
+    "full_name": "stablyai/orca",
+    "pct": 96.65,
+    "repo_id": 1183888342
+   },
+   {
+    "full_name": "openclaw/openclaw",
+    "pct": 96.48,
+    "repo_id": 1103012935
+   },
+   {
+    "full_name": "NousResearch/hermes-agent",
+    "pct": 95.81,
+    "repo_id": 1024554267
+   }
+  ],
+  "s4": [
+   {
+    "full_name": "anthropics/claude-code",
+    "pct": 97.0,
+    "repo_id": 937253475
+   },
+   {
+    "full_name": "openai/codex",
+    "pct": 96.0,
+    "repo_id": 965415649
+   },
+   {
+    "full_name": "remotion-dev/remotion",
+    "pct": 94.0,
+    "repo_id": 274495425
+   },
+   {
+    "full_name": "openclaw/openclaw",
+    "pct": 93.0,
+    "repo_id": 1103012935
+   },
+   {
+    "full_name": "microsoft/markitdown",
+    "pct": 92.0,
+    "repo_id": 888092115
+   }
+  ],
+  "s5": [
+   {
+    "full_name": "NVIDIA/NOCA",
+    "pct": 99.75,
+    "repo_id": 1308157901
+   },
+   {
+    "full_name": "openai/codex",
+    "pct": 99.75,
+    "repo_id": 965415649
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "pct": 98.12,
+    "repo_id": 1481116531
+   },
+   {
+    "full_name": "anomalyco/opencode",
+    "pct": 97.49,
+    "repo_id": 975734319
+   },
+   {
+    "full_name": "HuskerMinion/techo5",
+    "pct": 97.49,
+    "repo_id": 1370660373
+   }
+  ]
+ },
+ "issue": 8,
+ "stats": {
+  "candidates": 200,
+  "star_top_in_index_top": 5,
+  "with_packages": 51
+ },
+ "top10": [
+  {
+   "category": "코딩 에이전트·IDE",
+   "contrib": {
+    "s1": 15.94,
+    "s2": 19.81,
+    "s3": 32.57,
+    "s4": 0.0,
+    "s5": 20.89
+   },
+   "full_name": "anomalyco/opencode",
+   "index": 89.21,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 74.37,
+    "s2": 92.45,
+    "s3": 91.21,
+    "s4": null,
+    "s5": 97.49
+   },
+   "prev_rank": 13,
+   "rank": 1,
+   "repo_id": 975734319,
+   "star_rank": 52
+  },
+  {
+   "category": "코딩 에이전트·IDE",
+   "contrib": {
+    "s1": 20.89,
+    "s2": 21.16,
+    "s3": 35.45,
+    "s4": 0.0,
+    "s5": 10.18
+   },
+   "full_name": "pingdotgg/t3code",
+   "index": 87.67,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 97.49,
+    "s2": 98.74,
+    "s3": 99.25,
+    "s4": null,
+    "s5": 47.49
+   },
+   "prev_rank": 6,
+   "rank": 2,
+   "repo_id": 1153130349,
+   "star_rank": 6
+  },
+  {
+   "category": "코딩 에이전트·IDE",
+   "contrib": {
+    "s1": 21.43,
+    "s2": 21.29,
+    "s3": 34.52,
+    "s4": 0.0,
+    "s5": 10.18
+   },
+   "full_name": "stablyai/orca",
+   "index": 87.42,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 100.0,
+    "s2": 99.37,
+    "s3": 96.65,
+    "s4": null,
+    "s5": 47.49
+   },
+   "prev_rank": 4,
+   "rank": 3,
+   "repo_id": 1183888342,
+   "star_rank": 1
+  },
+  {
+   "category": "에이전트 프레임워크",
+   "contrib": {
+    "s1": 20.57,
+    "s2": 21.43,
+    "s3": 32.72,
+    "s4": 0.0,
+    "s5": 10.18
+   },
+   "full_name": "BaaRai/ARTEX",
+   "index": 84.89,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 95.98,
+    "s2": 100.0,
+    "s3": 91.62,
+    "s4": null,
+    "s5": 47.49
+   },
+   "prev_rank": 1,
+   "rank": 4,
+   "repo_id": 1410961834,
+   "star_rank": 9
+  },
+  {
+   "category": "브라우저·컴퓨터 사용 자동화",
+   "contrib": {
+    "s1": 27.0,
+    "s2": 0.0,
+    "s3": 27.71,
+    "s4": 0.0,
+    "s5": 27.2
+   },
+   "full_name": "NVIDIA/NOCA",
+   "index": 81.92,
+   "missing": [
+    "s2",
+    "s4"
+   ],
+   "pct": {
+    "s1": 98.99,
+    "s2": null,
+    "s3": 60.97,
+    "s4": null,
+    "s5": 99.75
+   },
+   "prev_rank": null,
+   "rank": 5,
+   "repo_id": 1308157901,
+   "star_rank": 3
+  },
+  {
+   "category": "MCP 서버·도구",
+   "contrib": {
+    "s1": 14.47,
+    "s2": 14.67,
+    "s3": 23.43,
+    "s4": 21.9,
+    "s5": 7.12
+   },
+   "full_name": "morluto/rea",
+   "index": 81.59,
+   "missing": [],
+   "pct": {
+    "s1": 96.48,
+    "s2": 97.8,
+    "s3": 93.72,
+    "s4": 73.0,
+    "s5": 47.49
+   },
+   "prev_rank": 9,
+   "rank": 6,
+   "repo_id": 1209966933,
+   "star_rank": 8
+  },
+  {
+   "category": "AI 앱·서비스",
+   "contrib": {
+    "s1": 15.4,
+    "s2": 20.62,
+    "s3": 34.22,
+    "s4": 0.0,
+    "s5": 10.18
+   },
+   "full_name": "NousResearch/hermes-agent",
+   "index": 80.41,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 71.86,
+    "s2": 96.23,
+    "s3": 95.81,
+    "s4": null,
+    "s5": 47.49
+   },
+   "prev_rank": 7,
+   "rank": 7,
+   "repo_id": 1024554267,
+   "star_rank": 57
+  },
+  {
+   "category": "멀티모달(이미지·음성·영상)",
+   "contrib": {
+    "s1": 20.03,
+    "s2": 20.08,
+    "s3": 30.12,
+    "s4": 0.0,
+    "s5": 10.18
+   },
+   "full_name": "debpalash/VoiceStudio",
+   "index": 80.41,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 93.47,
+    "s2": 93.71,
+    "s3": 84.34,
+    "s4": null,
+    "s5": 47.49
+   },
+   "prev_rank": 24,
+   "rank": 8,
+   "repo_id": 1206390571,
+   "star_rank": 14
+  },
+  {
+   "category": "멀티모달(이미지·음성·영상)",
+   "contrib": {
+    "s1": 13.34,
+    "s2": 14.15,
+    "s3": 18.95,
+    "s4": 25.2,
+    "s5": 7.12
+   },
+   "full_name": "heygen-com/hyperframes",
+   "index": 78.76,
+   "missing": [],
+   "pct": {
+    "s1": 88.94,
+    "s2": 94.34,
+    "s3": 75.8,
+    "s4": 84.0,
+    "s5": 47.49
+   },
+   "prev_rank": 8,
+   "rank": 9,
+   "repo_id": 1177402105,
+   "star_rank": 23
+  },
+  {
+   "category": "로컬 LLM 실행",
+   "contrib": {
+    "s1": 18.41,
+    "s2": 19.27,
+    "s3": 28.51,
+    "s4": 0.0,
+    "s5": 10.18
+   },
+   "full_name": "Niko1221/Strata",
+   "index": 76.37,
+   "missing": [
+    "s4"
+   ],
+   "pct": {
+    "s1": 85.93,
+    "s2": 89.94,
+    "s3": 79.82,
+    "s4": null,
+    "s5": 47.49
+   },
+   "prev_rank": 16,
+   "rank": 10,
+   "repo_id": 1385946301,
+   "star_rank": 29
+  }
+ ],
+ "week": "2026-12-19",
+ "weights": {
+  "s1": 15,
+  "s2": 15,
+  "s3": 25,
+  "s4": 30,
+  "s5": 15
+ },
+ "weights_version": 1
+}

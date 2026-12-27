@@ -145,35 +145,48 @@
    "index": 60.23,
    "rank": 52,
    "week": "2026-12-12"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 7.48,
+    "s2": 8.02,
+    "s3": 33.23,
+    "s4": 0.0,
+    "s5": 10.18
+   },
+   "index": 58.91,
+   "rank": 57,
+   "week": "2026-12-19"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 12.3개",
+   "big": "스타 100개당 포크 9.0개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 163개 중 60위.",
+   "text": "포크 증가가 있는 후보 160개 중 74위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 36명",
+   "big": "PR 작성자 26명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 45명, 11주 첫 주 173명 — 기여하는 사람이 줄었습니다.",
+   "text": "4주 전 33명, 12주 첫 주 173명 — 기여하는 사람이 줄었습니다.",
    "title": "기여 폭"
   },
   {
    "big": "이번 주 언급 0건",
    "id": "I5",
    "signal": "s5",
-   "text": "11주 동안 글 4건 · 159점 — 이번 주는 조용했습니다.",
+   "text": "12주 동안 글 4건 · 159점 — 이번 주는 조용했습니다.",
    "title": "언급"
   },
   {
-   "big": "17위 → 52위",
+   "big": "52위 → 57위",
    "id": "I7",
    "signal": "index",
-   "text": "11주 최고 1위(10-04 주), 최저 52위(이번 주).",
+   "text": "12주 최고 1위(10-04 주), 최저 57위(이번 주).",
    "title": "순위 이동"
   }
  ],
@@ -183,33 +196,33 @@
   "backfilled": false,
   "category": "MCP 서버·도구",
   "contrib": {
-   "s1": 7.97,
-   "s2": 8.8,
-   "s3": 33.56,
+   "s1": 7.48,
+   "s2": 8.02,
+   "s3": 33.23,
    "s4": 0.0,
-   "s5": 9.91
+   "s5": 10.18
   },
   "full_name": "storytold/photocraft",
-  "index": 60.23,
+  "index": 58.91,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 37.19,
-   "s2": 41.05,
-   "s3": 93.97,
+   "s1": 34.92,
+   "s2": 37.42,
+   "s3": 93.05,
    "s4": null,
-   "s5": 46.23
+   "s5": 47.49
   },
-  "prev_rank": 17,
-  "rank": 52,
+  "prev_rank": 52,
+  "rank": 57,
   "raw": {
-   "s1_stars_gain": 1023,
-   "s2_fork_delta": 126,
-   "s2_forks": 14783,
-   "s3_closed_issues": 823,
-   "s3_merged_prs": 644,
-   "s3_pr_authors": 36,
+   "s1_stars_gain": 1025,
+   "s2_fork_delta": 92,
+   "s2_forks": 14875,
+   "s3_closed_issues": 942,
+   "s3_merged_prs": 963,
+   "s3_pr_authors": 26,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -219,14 +232,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1398080271,
-  "star_rank": 126,
+  "star_rank": 131,
   "status": {
    "s2_status": "ok",
    "s3_status": "partial",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-12-12"
+  "week": "2026-12-19"
  },
  "mentions": {
   "week": {
@@ -240,7 +253,7 @@
    "gn_topics": 1,
    "hn_points": 150,
    "hn_stories": 3,
-   "weeks": 11
+   "weeks": 12
   }
  },
  "repo_id": 1398080271,
@@ -255,58 +268,58 @@
  ],
  "trend": [
   {
-   "avg": "34위",
+   "avg": "39위",
    "key": "종합 순위",
-   "now": "52위",
-   "prev": "17위"
+   "now": "57위",
+   "prev": "52위"
   },
   {
-   "avg": "65.8",
+   "avg": "64.0",
    "key": "지수",
-   "now": "60.2",
-   "prev": "71.1"
+   "now": "58.9",
+   "prev": "60.2"
   },
   {
-   "avg": "1,355",
+   "avg": "1,200",
    "key": "스타 증가",
-   "now": "1,023",
-   "prev": "1,313"
+   "now": "1,025",
+   "prev": "1,023"
   },
   {
-   "avg": "601",
+   "avg": "672",
    "key": "머지 PR",
-   "now": "644",
-   "prev": "719"
+   "now": "963",
+   "prev": "644"
   },
   {
-   "avg": "43",
+   "avg": "41",
    "key": "PR 작성자",
-   "now": "36",
-   "prev": "38"
+   "now": "26",
+   "prev": "36"
   },
   {
-   "avg": "534",
+   "avg": "673",
    "key": "닫힌 이슈",
-   "now": "823",
-   "prev": "637"
+   "now": "942",
+   "prev": "823"
   },
   {
    "avg": "0",
    "key": "HN·GeekNews 글",
    "now": "0",
-   "prev": "1"
+   "prev": "0"
   },
   {
-   "avg": "14,466",
+   "avg": "14,602",
    "key": "포크 (누적)",
-   "now": "14,783",
-   "prev": "14,657"
+   "now": "14,875",
+   "prev": "14,783"
   },
   {
-   "avg": "144",
+   "avg": "136",
    "key": "포크 증가",
-   "now": "126",
-   "prev": "99"
+   "now": "92",
+   "prev": "126"
   }
  ]
 }

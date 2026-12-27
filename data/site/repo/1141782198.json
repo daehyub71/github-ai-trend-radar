@@ -158,35 +158,48 @@
    "index": 40.88,
    "rank": 140,
    "week": "2026-12-05"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 0.27,
+    "s2": 0.0,
+    "s3": 7.0,
+    "s4": 0.0,
+    "s5": 12.95
+   },
+   "index": 20.23,
+   "rank": 198,
+   "week": "2026-12-19"
   }
  ],
  "insights": [
   {
-   "big": "누적 포크 7,978",
+   "big": "누적 포크 8,111",
    "id": "I3",
    "signal": "s2",
    "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 1명",
+   "big": "PR 작성자 0명",
    "id": "I4",
    "signal": "s3",
-   "text": "12주 첫 주 0명 — 기여하는 사람이 늘고 있습니다.",
+   "text": "11주 첫 주 0명.",
    "title": "기여 폭"
   },
   {
-   "big": "12주 언급 0건",
+   "big": "11주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "140위 (처음)",
+   "big": "198위 (처음)",
    "id": "I7",
    "signal": "index",
-   "text": "12주 최고 140위(이번 주), 최저 197위(09-20 주).",
+   "text": "11주 최고 140위(12-05 주), 최저 198위(이번 주).",
    "title": "순위 이동"
   }
  ],
@@ -196,34 +209,34 @@
   "backfilled": false,
   "category": "멀티모달(이미지·음성·영상)",
   "contrib": {
-   "s1": 5.34,
+   "s1": 0.27,
    "s2": 0.0,
-   "s3": 22.65,
+   "s3": 7.0,
    "s4": 0.0,
-   "s5": 12.88
+   "s5": 12.95
   },
   "full_name": "jamiepine/voicebox",
-  "index": 40.88,
+  "index": 20.23,
   "missing": [
    "s2",
    "s4"
   ],
   "pct": {
-   "s1": 19.6,
+   "s1": 1.01,
    "s2": null,
-   "s3": 49.83,
+   "s3": 15.41,
    "s4": null,
-   "s5": 47.24
+   "s5": 47.49
   },
   "prev_rank": null,
-  "rank": 140,
+  "rank": 198,
   "raw": {
-   "s1_stars_gain": 873,
+   "s1_stars_gain": 532,
    "s2_fork_delta": null,
-   "s2_forks": 7978,
-   "s3_closed_issues": 10,
-   "s3_merged_prs": 32,
-   "s3_pr_authors": 1,
+   "s2_forks": 8111,
+   "s3_closed_issues": 0,
+   "s3_merged_prs": 0,
+   "s3_pr_authors": 0,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -233,14 +246,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1141782198,
-  "star_rank": 161,
+  "star_rank": 198,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-12-05"
+  "week": "2026-12-19"
  },
  "mentions": {
   "week": {
@@ -254,7 +267,7 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 12
+   "weeks": 11
   }
  },
  "repo_id": 1141782198,
@@ -272,37 +285,37 @@
   {
    "avg": "—",
    "key": "종합 순위",
-   "now": "140위",
+   "now": "198위",
    "prev": "—"
   },
   {
    "avg": "—",
    "key": "지수",
-   "now": "40.9",
+   "now": "20.2",
    "prev": "—"
   },
   {
    "avg": "—",
    "key": "스타 증가",
-   "now": "873",
+   "now": "532",
    "prev": "—"
   },
   {
    "avg": "—",
    "key": "머지 PR",
-   "now": "32",
+   "now": "0",
    "prev": "—"
   },
   {
    "avg": "—",
    "key": "PR 작성자",
-   "now": "1",
+   "now": "0",
    "prev": "—"
   },
   {
    "avg": "—",
    "key": "닫힌 이슈",
-   "now": "10",
+   "now": "0",
    "prev": "—"
   },
   {
@@ -314,7 +327,7 @@
   {
    "avg": "—",
    "key": "포크 (누적)",
-   "now": "7,978",
+   "now": "8,111",
    "prev": "—"
   }
  ]

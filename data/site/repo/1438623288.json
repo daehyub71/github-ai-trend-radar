@@ -106,35 +106,48 @@
    "index": 57.21,
    "rank": 66,
    "week": "2026-12-12"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 15.51,
+    "s2": 11.32,
+    "s3": 5.5,
+    "s4": 0.0,
+    "s5": 10.18
+   },
+   "index": 42.51,
+   "rank": 129,
+   "week": "2026-12-19"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 7.3개",
+   "big": "스타 100개당 포크 5.6개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 163개 중 113위.",
+   "text": "포크 증가가 있는 후보 160개 중 122위.",
    "title": "포크 비율"
   },
   {
-   "big": "PR 작성자 5명",
+   "big": "PR 작성자 0명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 5명, 8주 첫 주 0명.",
+   "text": "4주 전 0명, 9주 첫 주 0명.",
    "title": "기여 폭"
   },
   {
-   "big": "8주 언급 0건",
+   "big": "9주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "95위 → 66위",
+   "big": "66위 → 129위",
    "id": "I7",
    "signal": "index",
-   "text": "8주 최고 42위(11-28 주), 최저 140위(10-25 주).",
+   "text": "9주 최고 42위(11-28 주), 최저 140위(10-25 주).",
    "title": "순위 이동"
   }
  ],
@@ -144,33 +157,33 @@
   "backfilled": false,
   "category": "에이전트 스킬·프롬프트",
   "contrib": {
-   "s1": 16.26,
-   "s2": 12.17,
-   "s3": 18.87,
+   "s1": 15.51,
+   "s2": 11.32,
+   "s3": 5.5,
    "s4": 0.0,
-   "s5": 9.91
+   "s5": 10.18
   },
   "full_name": "heydamir/unslop",
-  "index": 57.21,
+  "index": 42.51,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 75.88,
-   "s2": 56.79,
-   "s3": 52.85,
+   "s1": 72.36,
+   "s2": 52.83,
+   "s3": 15.41,
    "s4": null,
-   "s5": 46.23
+   "s5": 47.49
   },
-  "prev_rank": 95,
-  "rank": 66,
+  "prev_rank": 66,
+  "rank": 129,
   "raw": {
-   "s1_stars_gain": 2435,
-   "s2_fork_delta": 177,
-   "s2_forks": 2165,
-   "s3_closed_issues": 11,
-   "s3_merged_prs": 6,
-   "s3_pr_authors": 5,
+   "s1_stars_gain": 2257,
+   "s2_fork_delta": 127,
+   "s2_forks": 2292,
+   "s3_closed_issues": 0,
+   "s3_merged_prs": 0,
+   "s3_pr_authors": 0,
    "s4_dependents": null,
    "s4_downloads": null,
    "s4_packages": null,
@@ -180,14 +193,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1438623288,
-  "star_rank": 49,
+  "star_rank": 56,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-12-12"
+  "week": "2026-12-19"
  },
  "mentions": {
   "week": {
@@ -201,47 +214,47 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 8
+   "weeks": 9
   }
  },
  "repo_id": 1438623288,
  "topics": [],
  "trend": [
   {
-   "avg": "75위",
+   "avg": "77위",
    "key": "종합 순위",
-   "now": "66위",
-   "prev": "95위"
+   "now": "129위",
+   "prev": "66위"
   },
   {
-   "avg": "54.7",
+   "avg": "54.0",
    "key": "지수",
-   "now": "57.2",
-   "prev": "49.3"
+   "now": "42.5",
+   "prev": "57.2"
   },
   {
-   "avg": "3,424",
+   "avg": "3,117",
    "key": "스타 증가",
-   "now": "2,435",
-   "prev": "3,076"
+   "now": "2,257",
+   "prev": "2,435"
   },
   {
    "avg": "4",
    "key": "머지 PR",
-   "now": "6",
-   "prev": "0"
+   "now": "0",
+   "prev": "6"
   },
   {
    "avg": "3",
    "key": "PR 작성자",
-   "now": "5",
-   "prev": "0"
+   "now": "0",
+   "prev": "5"
   },
   {
-   "avg": "2",
+   "avg": "4",
    "key": "닫힌 이슈",
-   "now": "11",
-   "prev": "0"
+   "now": "0",
+   "prev": "11"
   },
   {
    "avg": "0",
@@ -250,16 +263,16 @@
    "prev": "0"
   },
   {
-   "avg": "1,596",
+   "avg": "1,836",
    "key": "포크 (누적)",
-   "now": "2,165",
-   "prev": "1,988"
+   "now": "2,292",
+   "prev": "2,165"
   },
   {
-   "avg": "252",
+   "avg": "240",
    "key": "포크 증가",
-   "now": "177",
-   "prev": "257"
+   "now": "127",
+   "prev": "177"
   }
  ]
 }

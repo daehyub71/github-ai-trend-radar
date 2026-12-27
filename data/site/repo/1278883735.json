@@ -119,35 +119,48 @@
    "index": 49.23,
    "rank": 96,
    "week": "2026-12-12"
+  },
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 13.14,
+    "s2": 15.97,
+    "s3": 11.79,
+    "s4": 0.0,
+    "s5": 10.18
+   },
+   "index": 51.07,
+   "rank": 87,
+   "week": "2026-12-19"
   }
  ],
  "insights": [
   {
-   "big": "스타 100개당 포크 12.9개",
+   "big": "스타 100개당 포크 11.4개",
    "id": "I3",
    "signal": "s2",
-   "text": "포크 증가가 있는 후보 163개 중 56위.",
+   "text": "포크 증가가 있는 후보 160개 중 51위.",
    "title": "포크 비율"
   },
   {
    "big": "PR 작성자 1명",
    "id": "I4",
    "signal": "s3",
-   "text": "4주 전 0명, 9주 첫 주 2명.",
+   "text": "4주 전 0명, 10주 첫 주 2명.",
    "title": "기여 폭"
   },
   {
-   "big": "9주 언급 0건",
+   "big": "10주 언급 0건",
    "id": "I5",
    "signal": "s5",
    "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
    "title": "언급"
   },
   {
-   "big": "143위 → 96위",
+   "big": "96위 → 87위",
    "id": "I7",
    "signal": "index",
-   "text": "9주 최고 94위(10-18 주), 최저 182위(11-14 주).",
+   "text": "10주 최고 87위(이번 주), 최저 182위(11-14 주).",
    "title": "순위 이동"
   }
  ],
@@ -157,32 +170,32 @@
   "backfilled": false,
   "category": "에이전트 스킬·프롬프트",
   "contrib": {
-   "s1": 12.81,
-   "s2": 14.81,
-   "s3": 11.7,
+   "s1": 13.14,
+   "s2": 15.97,
+   "s3": 11.79,
    "s4": 0.0,
-   "s5": 9.91
+   "s5": 10.18
   },
   "full_name": "gamedev-skills/awesome-gamedev-agent-skills",
-  "index": 49.23,
+  "index": 51.07,
   "missing": [
    "s4"
   ],
   "pct": {
-   "s1": 59.8,
-   "s2": 69.14,
-   "s3": 32.75,
+   "s1": 61.31,
+   "s2": 74.53,
+   "s3": 33.0,
    "s4": null,
-   "s5": 46.23
+   "s5": 47.49
   },
-  "prev_rank": 143,
-  "rank": 96,
+  "prev_rank": 96,
+  "rank": 87,
   "raw": {
-   "s1_stars_gain": 1725,
-   "s2_fork_delta": 223,
-   "s2_forks": 1789,
+   "s1_stars_gain": 1740,
+   "s2_fork_delta": 199,
+   "s2_forks": 1988,
    "s3_closed_issues": 0,
-   "s3_merged_prs": 14,
+   "s3_merged_prs": 5,
    "s3_pr_authors": 1,
    "s4_dependents": null,
    "s4_downloads": null,
@@ -193,14 +206,14 @@
    "s5_hn_stories": 0
   },
   "repo_id": 1278883735,
-  "star_rank": 81,
+  "star_rank": 78,
   "status": {
    "s2_status": "ok",
    "s3_status": "ok",
    "s4_status": "none",
    "s5_status": "ok"
   },
-  "week": "2026-12-12"
+  "week": "2026-12-19"
  },
  "mentions": {
   "week": {
@@ -214,7 +227,7 @@
    "gn_topics": 0,
    "hn_points": 0,
    "hn_stories": 0,
-   "weeks": 9
+   "weeks": 10
   }
  },
  "repo_id": 1278883735,
@@ -242,31 +255,31 @@
  ],
  "trend": [
   {
-   "avg": "147위",
+   "avg": "125위",
    "key": "종합 순위",
-   "now": "96위",
-   "prev": "143위"
+   "now": "87위",
+   "prev": "96위"
   },
   {
-   "avg": "39.1",
+   "avg": "44.3",
    "key": "지수",
-   "now": "49.2",
-   "prev": "40.7"
+   "now": "51.1",
+   "prev": "49.2"
   },
   {
-   "avg": "1,508",
+   "avg": "1,709",
    "key": "스타 증가",
-   "now": "1,725",
-   "prev": "1,392"
+   "now": "1,740",
+   "prev": "1,725"
   },
   {
-   "avg": "2",
+   "avg": "6",
    "key": "머지 PR",
-   "now": "14",
-   "prev": "1"
+   "now": "5",
+   "prev": "14"
   },
   {
-   "avg": "0",
+   "avg": "1",
    "key": "PR 작성자",
    "now": "1",
    "prev": "1"
@@ -284,16 +297,16 @@
    "prev": "0"
   },
   {
-   "avg": "1,322",
+   "avg": "1,511",
    "key": "포크 (누적)",
-   "now": "1,789",
-   "prev": "1,566"
+   "now": "1,988",
+   "prev": "1,789"
   },
   {
-   "avg": "163",
+   "avg": "189",
    "key": "포크 증가",
-   "now": "223",
-   "prev": "136"
+   "now": "199",
+   "prev": "223"
   }
  ]
 }

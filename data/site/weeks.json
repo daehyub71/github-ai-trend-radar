@@ -2,6 +2,13 @@
  {
   "backfilled": false,
   "candidates": 200,
+  "issue": 8,
+  "top1": "anomalyco/opencode",
+  "week": "2026-12-19"
+ },
+ {
+  "backfilled": false,
+  "candidates": 200,
   "issue": 7,
   "top1": "BaaRai/ARTEX",
   "week": "2026-12-12"

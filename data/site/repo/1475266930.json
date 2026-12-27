@@ -1,0 +1,190 @@
+{
+ "category": "AI 앱·서비스",
+ "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
+ "full_name": "codeWithNitish01/OpenUltron",
+ "history": [
+  {
+   "backfilled": false,
+   "contrib": {
+    "s1": 22.48,
+    "s2": 0.0,
+    "s3": 36.81,
+    "s4": 0.0,
+    "s5": 12.95
+   },
+   "index": 72.24,
+   "rank": 20,
+   "week": "2026-12-19"
+  }
+ ],
+ "insights": [
+  {
+   "big": "누적 포크 776",
+   "id": "I3",
+   "signal": "s2",
+   "text": "주간 포크 증가는 6~8일 간격 스냅샷이 두 번 쌓인 뒤부터 나옵니다.",
+   "title": "포크 비율"
+  },
+  {
+   "big": "PR 작성자 28명",
+   "id": "I4",
+   "signal": "s3",
+   "text": "",
+   "title": "기여 폭"
+  },
+  {
+   "big": "1주 언급 0건",
+   "id": "I5",
+   "signal": "s5",
+   "text": "언급 점수 합이 10 미만 — 커뮤니티 화제가 거의 없었습니다.",
+   "title": "언급"
+  },
+  {
+   "big": "20위 (처음)",
+   "id": "I7",
+   "signal": "index",
+   "text": "",
+   "title": "순위 이동"
+  }
+ ],
+ "insights_version": 1,
+ "language": "Python",
+ "latest": {
+  "backfilled": false,
+  "category": "AI 앱·서비스",
+  "contrib": {
+   "s1": 22.48,
+   "s2": 0.0,
+   "s3": 36.81,
+   "s4": 0.0,
+   "s5": 12.95
+  },
+  "full_name": "codeWithNitish01/OpenUltron",
+  "index": 72.24,
+  "missing": [
+   "s2",
+   "s4"
+  ],
+  "pct": {
+   "s1": 82.41,
+   "s2": null,
+   "s3": 80.99,
+   "s4": null,
+   "s5": 47.49
+  },
+  "prev_rank": null,
+  "rank": 20,
+  "raw": {
+   "s1_stars_gain": 2883,
+   "s2_fork_delta": null,
+   "s2_forks": 776,
+   "s3_closed_issues": 24,
+   "s3_merged_prs": 101,
+   "s3_pr_authors": 28,
+   "s4_dependents": null,
+   "s4_downloads": null,
+   "s4_packages": null,
+   "s5_gn_points": 0,
+   "s5_gn_topics": 0,
+   "s5_hn_points": 0,
+   "s5_hn_stories": 0
+  },
+  "repo_id": 1475266930,
+  "star_rank": 36,
+  "status": {
+   "s2_status": "ok",
+   "s3_status": "ok",
+   "s4_status": "none",
+   "s5_status": "ok"
+  },
+  "week": "2026-12-19"
+ },
+ "mentions": {
+  "week": {
+   "gn_points": 0,
+   "gn_topics": 0,
+   "hn_points": 0,
+   "hn_stories": 0
+  },
+  "window": {
+   "gn_points": 0,
+   "gn_topics": 0,
+   "hn_points": 0,
+   "hn_stories": 0,
+   "weeks": 1
+  }
+ },
+ "repo_id": 1475266930,
+ "topics": [
+  "ai-agent",
+  "ai-assistant",
+  "android",
+  "computer-use",
+  "jarvis",
+  "llm",
+  "local-first",
+  "nemotron",
+  "ollama",
+  "openjarvis",
+  "openrouter",
+  "privacy",
+  "python",
+  "react",
+  "speech-recognition",
+  "ultron",
+  "voice-assistant",
+  "wake-word",
+  "whisper",
+  "windows"
+ ],
+ "trend": [
+  {
+   "avg": "—",
+   "key": "종합 순위",
+   "now": "20위",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "지수",
+   "now": "72.2",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "스타 증가",
+   "now": "2,883",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "머지 PR",
+   "now": "101",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "PR 작성자",
+   "now": "28",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "닫힌 이슈",
+   "now": "24",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "HN·GeekNews 글",
+   "now": "0",
+   "prev": "—"
+  },
+  {
+   "avg": "—",
+   "key": "포크 (누적)",
+   "now": "776",
+   "prev": "—"
+  }
+ ]
+}
